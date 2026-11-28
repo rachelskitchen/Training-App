@@ -1,5 +1,5 @@
 # Build State
 
 - **Status**: in-progress
-- **Last completed phase**: 2.5 (data source setup recorded — both sources are manual for V1)
+- **Last completed phase**: 3 (design approved, saved to project-plan/project-design.md)
 - **Workflow name**: employee-training-app (working name)
