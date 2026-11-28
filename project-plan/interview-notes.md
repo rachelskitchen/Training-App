@@ -27,9 +27,11 @@ Why: the content already exists, it's the part replacing Kiwi, and the logins/la
 - **B – daily use first**: clock-in exercise + ops Q&A helper. Used every shift, but Kiwi would still be needed and content must be written from scratch.
 - **C – thin slice of all four**: whole app feels real, but nothing is finished enough to replace Kiwi.
 
-## Still to ask
-- How many employees / restaurants.
-- How employees sign in (phone number, email, PIN?).
-- How tests work (passing score, retakes, question types).
-- What "enhancing" the training means.
-- What kind of files Kiwi exports (videos, documents, tests).
+## More answers
+- **Kiwi export format**: not yet nailed down, but will be some mix of videos, slides, and quiz questions.
+- **Scale**: initial deployment is 2 restaurants, about 20 employees each (~40 people).
+
+- **Sign-in**: email + PIN.
+- **Passing**: must retake the test until they score 100% — no partial pass.
+- **"Enhancing" the content means**: the existing scenarios lack depth — too basic. Needs richer, more realistic scenarios, not just a reformat of what Kiwi has.
+- **Correction**: don't build the content-depth fix into V1 — ship with what Kiwi already has as-is. What V1 should prioritize instead is making it easy for the head-office team to add new content themselves going forward.
