@@ -35,3 +35,7 @@ Why: the content already exists, it's the part replacing Kiwi, and the logins/la
 - **Passing**: must retake the test until they score 100% — no partial pass.
 - **"Enhancing" the content means**: the existing scenarios lack depth — too basic. Needs richer, more realistic scenarios, not just a reformat of what Kiwi has.
 - **Correction**: don't build the content-depth fix into V1 — ship with what Kiwi already has as-is. What V1 should prioritize instead is making it easy for the head-office team to add new content themselves going forward.
+
+## Data sources (Phase 2.5)
+- **Kiwi export**: no connector exists; content (videos/slides/quiz questions) is exported manually and added to the app. Documented in `project-plan/data-source-setup.md`.
+- **Employee accounts**: no roster system to pull from — each employee is added manually (by head office/managers) rather than synced from anywhere.
