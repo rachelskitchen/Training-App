@@ -1,0 +1,133 @@
+# Setup - Validate Environment
+
+Validate that the environment is properly configured for [WORKFLOW_NAME].
+
+## Overview
+
+This command checks:
+1. Git availability
+2. Required MCP servers
+3. File structure
+4. Security issues
+5. Environment configuration
+6. Local permissions configuration
+
+## Instructions
+
+### 1. Git Status
+
+Check git is available:
+```bash
+git --version
+```
+
+If git not available:
+- Explain why git is needed (version control, collaboration, history)
+- Offer to help install
+- Provide installation instructions for their OS
+
+### 2. Connectors
+
+Connectors this workflow needs:
+[MCP_LIST]
+
+Connectors are attached to the person's account, not to this project, so this step
+**verifies** rather than installs.
+
+Use `ListMcpResourcesTool()` to check what's connected:
+- Call without parameters to list everything available
+- For each connector above, check it appears and is responding
+- Report status
+
+**Example output**:
+```
+Checking connectors...
+✅ notion - connected (12 resources available)
+❌ google-drive - not connected
+
+   To add it: Claude Desktop → Settings → Connectors, find it in the list and
+   sign in. If it isn't listed, use "Add custom connector" with the vendor's
+   remote MCP URL. In Claude Code, /mcp does the same job.
+
+   Note: on a Team or Enterprise plan, custom connectors are added by an
+   Organization Owner under Organization settings → Connectors.
+```
+
+**Never block on a missing connector.** If this workflow supports a manual
+alternative, say so and let the user continue.
+
+**Note**: Project permissions live in `.claude/settings.json`, which is committed to git. Section 6 below verifies it.
+
+### 3. File Structure
+
+Verify expected directories exist:
+- `.claude/commands/`
+- `.claude/[agents|skills]/`
+- `.claude/knowledge/`
+- `project-plan/`
+- `[WORKFLOW_SESSIONS_DIR]/`
+
+### 4. Security Check
+
+Scan for security issues:
+- Hardcoded secrets in code
+- Missing .gitignore patterns
+- Sensitive files accidentally committed
+
+### 5. Environment Variables
+
+[ENV_VARS_SECTION]
+
+### 6. Permissions Configuration
+
+Project permissions live in `.claude/settings.json`. It uses project-relative
+patterns (`Read(**)`, not `/Users/you/...`), so it works on any machine and is
+committed to git along with the rest of the project.
+
+**Check it exists**:
+```bash
+ls -la .claude/settings.json
+```
+
+**If it's missing**, recreate it from the toolkit template:
+```bash
+cp .claude/knowledge/templates/settings.template.json .claude/settings.json
+```
+
+No editing required - there are no machine-specific paths to fill in.
+
+**What it does**: pre-approves reading and writing files inside this project plus
+a handful of safe shell commands, so you aren't prompted on every single step.
+Anything genuinely risky (deleting files, force-pushing) still asks first.
+
+**If you ever need a machine-specific override** (a local-only MCP path, an
+experiment you don't want committed), put it in `.claude/settings.local.json`.
+That file IS gitignored. Most workflows never need one.
+
+[ADDITIONAL_LOCAL_SETTINGS]
+
+### Report
+
+Show comprehensive status:
+```
+🔧 Environment Setup Status
+
+Git: ✅ version 2.39.0
+Connectors: [STATUS]
+Files: ✅ All directories present
+Security: ✅ No issues found
+Environment: [STATUS]
+Permissions: [STATUS]
+
+[ACTION_ITEMS]
+
+Once complete, run your workflow: /[WORKFLOW_NAME]
+```
+
+## Troubleshooting
+
+[TROUBLESHOOTING_TIPS]
+
+## User Experience
+
+This is a diagnostic command that helps troubleshoot setup issues. Be helpful and specific about how to fix problems.

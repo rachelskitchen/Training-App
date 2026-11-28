@@ -1,0 +1,241 @@
+# [WORKFLOW_NAME] - Project Instructions
+
+## Workflow Overview
+[Brief description of what this workflow does]
+
+## Tools from Agent-Builder
+
+When working in this project, use these tools from agent-builder:
+
+### `/save-workflow` - Commit changes
+Run this after completing work to:
+- Commit changes with context from IMPROVEMENTS.md
+- Clean up completed improvements
+- Update documentation
+
+### `/review-workflow` - Analyze workflow
+Run this periodically to:
+- Find improvement opportunities
+- Check for security issues
+- Validate best practices
+- Get actionable recommendations
+
+### `/improve-workflow` - Retrospective after use
+Run this after actually *using* the workflow (not just building it):
+- Capture what worked and what didn't
+- Update the workflow's own files based on what was learned
+- Occasionally surfaces a "level up" idea once things are stable
+
+### `security-checker` skill
+Automatically runs when handling files with potential secrets.
+If it catches issues, fix them before committing.
+
+### `software-best-practices` skill
+[If code project] Runs when creating/modifying code.
+Ensures tests, linting, run scripts are in place.
+
+### Check IMPROVEMENTS.md
+Before making changes, check `project-plan/IMPROVEMENTS.md` for:
+- Known issues with the workflow
+- Planned improvements
+- Context from previous iterations
+
+## User Interaction Pattern
+
+**IMPORTANT**: When asking questions or providing steps to the user:
+- Present **one question or step at a time**
+- Wait for user response/completion before moving to the next
+- Don't overwhelm with multiple questions at once
+- Discuss each item until resolved before proceeding
+
+### Plain language and decisions
+
+The plain-language rules and the decision format live at the top of this file, under
+"Working in this folder". They came with the toolkit and still apply – the person
+running this workflow doesn't write software, and that doesn't change once it's
+built.
+
+If this file has been copied somewhere without that section, the short version:
+describe behaviour rather than implementation, never use an unexpanded acronym, ask
+one thing at a time, and when a real choice comes up give two or three options with
+their tradeoffs and a recommendation you commit to.
+
+**Good pattern**:
+```
+Assistant: First, let me understand your use case. What problem are you trying to solve?
+User: [answers]
+Assistant: Got it. Now, what data sources do you currently use to solve this?
+User: [answers]
+Assistant: Thanks. Does your team use Notion or Confluence for documentation?
+```
+
+**Anti-pattern** (too much at once):
+```
+Assistant: Let me gather some information:
+1. What problem are you trying to solve?
+2. What data sources do you use?
+3. Does your team use Notion or Confluence?
+4. How often do you do this task?
+5. What tools are involved?
+[User overwhelmed, skips details]
+```
+
+This conversational approach builds better understanding and keeps users engaged.
+
+## Staying Focused on Goals (Avoiding Goal Drift)
+
+**When working on tasks, maintain goal visibility:**
+
+### Create GOAL.md for Complex Tasks
+
+For any task requiring code or complex implementation, create `session/GOAL.md` by
+copying `.claude/knowledge/templates/GOAL.template` and filling it in. It covers
+the primary goal, success criteria, the chosen approach and why, alternatives
+considered, and the triggers that should make you stop and reconsider.
+
+Keep it open while you work – the point is that the goal stays visible, not that
+the file exists.
+
+### Recognize Goal Drift
+
+**Red flags** (you've drifted from the goal):
+- ❌ Writing tests for code that doesn't solve the problem yet
+- ❌ Debugging framework when you could call API manually
+- ❌ Building abstractions before proving core concept works
+- ❌ Spending more time on tooling than on the actual task
+- ❌ Adding dependencies that double the complexity
+
+**Examples**:
+- Goal: "Get data from API" → Drift: "Make HTTP client tests pass"
+- Goal: "Parse CSV file" → Drift: "Build robust ETL pipeline"
+- Goal: "Check service availability" → Drift: "Implement exponential backoff"
+
+### Recovery Questions
+
+**When stuck or after 3 obstacles, STOP and ask**:
+
+1. **What was I originally trying to do?**
+   - Re-read GOAL.md or context.md
+   - State the goal in one sentence
+
+2. **Is this obstacle blocking THE goal or just MY approach?**
+   - Blocking goal: "We don't have API credentials"
+   - Blocking approach: "Python library won't install"
+
+3. **What's the simplest possible way to achieve the goal?**
+   - Could I do it manually and copy/paste?
+   - Could I use an existing tool?
+   - Could I defer this to V2?
+
+4. **Would I choose this approach if starting fresh?**
+   - If no: pivot to simpler approach
+   - If yes: continue but set time limit
+
+### Time Limits and Pivot Points
+
+**Set limits**:
+- If implementation takes >30 minutes, pause and re-evaluate
+- After 3 blockers, ask "is there an easier way?"
+- Check alignment every 20 minutes
+
+**Prefer simple**:
+- MVP > perfect solution
+- Working roughly > broken elegantly
+- Manual V1 > automated never-ships
+
+### Good Reasons to Continue vs Pivot
+
+**Continue if**:
+- ✅ This is the only viable way
+- ✅ Already 80% complete
+- ✅ User explicitly requested this approach
+- ✅ Obstacle is small and directly goal-related
+
+**Pivot if**:
+- ⚠️ Spent 20+ minutes on tooling/setup
+- ⚠️ Added 3+ dependencies for simple task
+- ⚠️ Current approach more complex than problem
+- ⚠️ User asks "is there an easier way?"
+
+**Pivot strategies**:
+1. Simplify: Remove layers, do minimum
+2. Manual fallback: Let user do by hand for V1
+3. Different tool: Use existing instead of building
+4. Defer: Add to IMPROVEMENTS.md, ship without feature
+
+## Workflow-Specific Instructions
+
+### File Organization
+- `.claude/commands/` - User-facing workflow commands
+- `.claude/[agents|skills]/` - Research and processing components
+- `.claude/knowledge/` - Reference materials and templates
+- `project-plan/` - Design docs, interview notes, improvements backlog
+- `[sessions-dir]/` - Workflow session data (gitignored)
+
+### Session Management
+[How sessions are stored/resumed]
+- Session directory: `[sessions-dir]/[session-id]/`
+- Context file: `[sessions-dir]/[session-id]/context.md`
+- Research outputs: `[sessions-dir]/[session-id]/research-*.md`
+
+### Validation Rules
+[What validation needs to happen]
+
+### Common Patterns
+[Frequently used patterns in this workflow]
+
+## Connectors Used
+[Connectors this workflow depends on]
+- [Connector name]: [Purpose]
+
+Connectors are added per-person, through Claude Desktop → Settings → Connectors or
+`/mcp` in Claude Code – not by this project. This project only declares which
+connector tools are pre-approved, in `.claude/settings.json`.
+
+If a connector isn't available, prefer falling back to a manual step over failing.
+
+## Error Handling
+[Common errors and how to handle them]
+
+## Settings Pattern
+
+Two different files, two different rules:
+
+**`.claude/settings.json` - committed.** Project permissions, written with
+project-relative patterns (`Read(**)`) so they work on anyone's machine. This is
+part of the project and belongs in git.
+
+**Anything holding secrets or machine-specific paths - never committed.**
+
+**Pattern for adding a local-only setting**:
+1. Create the file (e.g., `.env`, `.claude/settings.local.json`)
+2. Confirm it's in `.gitignore`
+3. **Update the `/setup` command** with instructions to recreate it
+4. Commit an example with fake values (e.g., `.env.example`) so others know what's needed
+
+**Examples of local-only settings**:
+- `.env` - API keys, credentials, secrets
+- `.claude/settings.local.json` - machine-specific overrides, local MCP paths
+- `credentials.json` - service account keys
+- Any file containing an absolute path specific to one machine
+
+**The `/setup` command captures ALL local configuration** so new contributors can recreate the environment.
+
+## Two Improvement Loops
+
+### User-Initiated Improvements
+When user asks "Make X better":
+1. Update IMPROVEMENTS.md with plan
+2. Do the work
+3. Ask user to test
+4. Commit with `/save-workflow`
+5. Clean IMPROVEMENTS.md
+
+### LLM-Initiated Improvements
+When you struggle with workflow:
+1. Add to IMPROVEMENTS.md: "Tried X, didn't work"
+2. Try alternatives until success
+3. Update IMPROVEMENTS.md: "Found working pattern: Y"
+4. Complete user's task
+5. Ask: "Want me to update the workflow?"
+6. If yes: Modify files, commit, clean IMPROVEMENTS.md

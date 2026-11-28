@@ -1,0 +1,226 @@
+# [WORKFLOW_NAME]
+
+[One-line description of what this workflow does]
+
+## Features
+
+- [Key feature 1]
+- [Key feature 2]
+- [Key feature 3]
+- Time savings: [X minutes/hours saved per use]
+
+## Installation
+
+### Prerequisites
+
+**Connectors this workflow uses**:
+- [Connector 1] - [What it's used for]
+- [Connector 2] - [What it's used for]
+
+Add these in **Claude Desktop → Settings → Connectors** (or `/mcp` in Claude Code).
+They're linked to your account rather than to this folder, so each person using this
+workflow adds them once for themselves. `/setup` will tell you if any are missing.
+
+**Manual steps** (no connector needed):
+- [What you paste in or export by hand, if anything]
+
+**Optional, for later**:
+- [Connector 3] - [What it would enable]
+
+### Setup
+
+If you built this workflow on this machine, it's already set up – skip to Usage.
+These steps are for getting it running somewhere else, or after a fresh start.
+
+1. **Open this folder in Claude Code.**
+
+2. **Install any required MCPs** (only if the Prerequisites above list some).
+   Each MCP has its own install instructions; ask Claude to help if unsure.
+
+3. **Configure secrets** (only if this workflow uses a `.env` file):
+   ```bash
+   cp .env.example .env
+   ```
+   Then edit `.env` and fill in your real values. Never commit `.env`.
+
+4. **Verify everything**, by typing this in Claude Code:
+   ```
+   /setup
+   ```
+   It checks git, MCPs, file structure and permissions, and tells you what's
+   missing. Project permissions live in `.claude/settings.json`, which is already
+   committed – nothing to configure by hand.
+
+## Usage
+
+### Basic Workflow
+
+```
+/[workflow-name] [arguments]
+```
+
+**Example**:
+```
+/[workflow-name] [example-input]
+```
+
+**What it does**:
+1. [Step 1]
+2. [Step 2]
+3. [Step 3]
+
+**Output**:
+- [Where output goes]
+- [What gets created]
+
+### Interactive vs One-Shot
+
+**Interactive Mode** (default):
+- Claude asks questions
+- You provide context as you go
+- More control, slower
+
+**One-Shot Mode** (if supported):
+- Provide all context upfront
+- Claude runs autonomously
+- Faster, less control
+
+### Session Management
+
+Sessions are stored in `[sessions-dir]/`:
+- Each session has unique ID
+- Context and research preserved
+- Can resume interrupted workflows
+
+## Architecture
+
+### Components
+
+**Commands**:
+- `/[workflow-name]` - Main workflow entry point
+
+**[Agents|Skills]**:
+- `[component-1]` - [What it does]
+- `[component-2]` - [What it does]
+
+**Knowledge Files**:
+- `[reference-1].md` - [What guidance it provides]
+
+### Workflow Flow
+
+```
+Phase 1: [Phase name] ([timing])
+  ├─ [Step 1]
+  └─ [Step 2]
+
+Phase 2: [Phase name] ([timing])
+  ├─ [Step 1] (parallel)
+  ├─ [Step 2] (parallel)
+  └─ [Step 3]
+
+Phase 3: [Phase name] ([timing])
+  └─ [Step 1]
+```
+
+## Tips
+
+### Best Practices
+- [Tip 1]
+- [Tip 2]
+- [Tip 3]
+
+### Common Issues
+
+**Issue**: [Common problem]
+**Solution**: [How to fix it]
+
+**Issue**: [Another problem]
+**Solution**: [How to fix it]
+
+### Improving the Workflow
+
+This workflow uses agent-builder's improvement loops:
+
+**After actually using the workflow** (the habit worth building):
+```
+/improve-workflow
+```
+
+**To check code quality, security, and best practices**:
+```
+/review-workflow
+```
+
+**To save improvements**:
+```
+/save-workflow
+```
+
+**To check what's planned**:
+- See `project-plan/IMPROVEMENTS.md`
+
+## Examples
+
+### Example 1: [Use case]
+```
+/[workflow-name] [example-input-1]
+```
+
+Result: [What happened]
+
+### Example 2: [Use case]
+```
+/[workflow-name] [example-input-2]
+```
+
+Result: [What happened]
+
+## Development
+
+### Project Structure
+```
+.
+├── .claude/
+│   ├── commands/          # User-facing commands
+│   ├── [agents|skills]/   # Processing components
+│   └── knowledge/         # Reference materials
+├── project-plan/          # Design and improvements
+├── [sessions-dir]/        # Session data (gitignored)
+├── CLAUDE.md             # Project instructions for Claude
+└── README.md             # This file
+```
+
+### Iteration Roadmap
+
+**V1** (Current):
+- [Feature 1]
+- [Feature 2]
+
+**V2** (Planned):
+- [Improvement 1]
+- [Improvement 2]
+
+See `project-plan/IMPROVEMENTS.md` for details.
+
+## Contributing
+
+[If open to contributions]
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+[License type - typically MIT]
+
+## Support
+
+- **Issues**: [GitHub issues link or contact]
+- **Questions**: [How to get help]
+
+## Acknowledgments
+
+Built using [agent-builder](https://github.com/anutron/agent-builder-plugin) for Claude Code.

@@ -1,0 +1,22 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(**)",
+      "Write(**)",
+      "Edit(**)",
+      "Glob(**)",
+      "Grep(**)",
+      "Bash(bash .claude/scripts/toolkit.sh:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File .claude/scripts/toolkit.ps1:*)",
+      "Bash(powershell -ExecutionPolicy Bypass -File .claude\\scripts\\toolkit.ps1:*)",
+      "Bash(git status:*)",
+      "Bash(git diff:*)",
+      "Bash(git log:*)",
+      "Bash(tree:*)",
+      "Bash(ls:*)",
+      "Bash(cat:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
