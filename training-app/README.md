@@ -5,6 +5,9 @@ Replaces Kiwi for new-hire training: employees watch a video and pass a quiz
 Head office adds and manages the content and employee accounts, and sees who's
 completed and passed each training module.
 
+**Live**: https://training-app-kappa-nine.vercel.app (hosted on Vercel, database
+on Neon). Sign in with the admin email + PIN you set up.
+
 ## Running it locally
 
 You need [Node.js](https://nodejs.org) installed (v20 or newer).
@@ -57,18 +60,19 @@ module, with a Passed / Retake needed / Not started status for each.
 ## What's under the hood
 
 - **Next.js** (React) for the app itself
-- **SQLite**, via Prisma, for the database — the file lives at
-  `prisma/dev.db` and isn't committed to git
+- **Postgres** (hosted on [Neon](https://neon.tech)), via Prisma, for the
+  database — local dev and the live site share the same database
 - **Tailwind CSS** for the mobile-first layout
 - Sessions and PINs are handled with `iron-session` and `bcryptjs` — PINs are
   never stored in plain text
+- Deployed on [Vercel](https://vercel.com); redeploy any time with
+  `npx vercel --prod` from inside `training-app/`
 
 ## Going live on phones
 
-Running locally (above) is for testing. See `project-plan/project-design.md`
-for the plan, and ask in Claude Code when you're ready to pick a hosting
-option and move this online for the two restaurants — that's meant to happen
-right after local testing, not as a someday task.
+Done — see the **Live** link at the top. Local testing (above) still works the
+same way and talks to the same database, so anything added locally (a new
+employee, a new module) shows up live immediately too.
 
 ## What's deliberately not in V1
 

@@ -86,15 +86,24 @@ examples — it's a standalone, mobile-first web app, in `training-app/`, that
 employees and managers log into directly in a browser. Claude Code is the tool
 used to build and maintain it, not something end users ever open.
 
-- **Stack**: Next.js + Tailwind CSS + SQLite (via Prisma). Runs locally with
-  `npm run dev` inside `training-app/` — see `training-app/README.md`.
+- **Stack**: Next.js + Tailwind CSS + Postgres on Neon (via Prisma). Runs
+  locally with `npm run dev` inside `training-app/` — see `training-app/README.md`.
+- **Live**: https://training-app-kappa-nine.vercel.app, deployed on Vercel.
+  Local dev and the live site share the same Neon database.
+- **Branding**: pulled from rachelskitchen.com (logo, orange/green palette,
+  Rubik font) — see `training-app/public/rk-logo.png` and `globals.css`.
 - **Two kinds of accounts**: Employee (watches videos, takes quizzes) and Admin
   (manager/head office — adds employees, adds training content, views results).
   Sign-in is email + PIN, both roles.
+- **Training modules** are grouped by category (Onboarding, FOH, etc., matching
+  the real Kiwi structure) and can hold multiple videos each, each with its own
+  label — not just one video per module.
 - **Adding new content** (the priority for V1) happens through the admin site
   itself — a form, no code, no file formats. See `training-app/README.md`.
-- **Database**: `training-app/prisma/dev.db`, a local SQLite file — not
-  committed to git. Seed sample data with `npm run db:seed` inside
-  `training-app/`.
+- **Video hosting**: videos are pasted in as links (unlisted YouTube), never
+  uploaded into the app — large video files don't belong in the deployment.
+- **Database**: Postgres on Neon — connection strings live in
+  `training-app/.env` (gitignored) and as Vercel environment variables, never
+  committed. Seed baseline data with `npm run db:seed` inside `training-app/`.
 - **V2+ ideas and known trade-offs**: `project-plan/IMPROVEMENTS.md`.
 
