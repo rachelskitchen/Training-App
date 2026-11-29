@@ -36,10 +36,12 @@ export default async function ModulesPage() {
                   <p className="font-medium">{m.title}</p>
                   <p className="text-xs text-gray-500">
                     {m.content
-                      .map(
-                        (c) =>
-                          `${c.language === "EN" ? "English" : "Spanish"}: ${c.videos.length} video(s), ${c.questions.length} question(s)`
-                      )
+                      .map((c) => {
+                        const parts = [];
+                        if (c.readingContent) parts.push("reading");
+                        if (c.videos.length > 0) parts.push(`${c.videos.length} video(s)`);
+                        return `${c.language === "EN" ? "English" : "Spanish"}: ${parts.join(", ")}, ${c.questions.length} question(s)`;
+                      })
                       .join(" · ")}
                   </p>
                 </li>

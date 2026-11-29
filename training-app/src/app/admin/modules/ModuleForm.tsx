@@ -11,10 +11,14 @@ import { VideosEditor, emptyVideo, type VideoDraft } from "./VideosEditor";
 
 const initialState: ModuleFormState = {};
 
-type LanguageDraft = { videos: VideoDraft[]; questions: QuestionDraft[] };
+type LanguageDraft = {
+  readingContent: string;
+  videos: VideoDraft[];
+  questions: QuestionDraft[];
+};
 
 function emptyLanguageDraft(): LanguageDraft {
-  return { videos: [emptyVideo()], questions: [emptyQuestion()] };
+  return { readingContent: "", videos: [emptyVideo()], questions: [emptyQuestion()] };
 }
 
 export function ModuleForm({
@@ -97,8 +101,19 @@ export function ModuleForm({
         ))}
       </div>
 
+      <label className="flex flex-col gap-1 text-sm">
+        {tab === "EN" ? "English" : "Spanish"} reading content (optional)
+        <textarea
+          value={active.readingContent}
+          onChange={(e) => setActive({ ...active, readingContent: e.target.value })}
+          placeholder="Paste or write the text employees should read. Leave blank for a video-only module."
+          rows={6}
+          className="rounded-lg border border-gray-300 px-3 py-2"
+        />
+      </label>
+
       <div className="flex flex-col gap-1 text-sm">
-        {tab === "EN" ? "English" : "Spanish"} videos
+        {tab === "EN" ? "English" : "Spanish"} videos (optional if there's reading content)
         <VideosEditor
           videos={active.videos}
           onChange={(videos) => setActive({ ...active, videos })}

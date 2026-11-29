@@ -16,6 +16,7 @@ export type VideoInput = {
 };
 
 export type LanguageContentInput = {
+  readingContent: string;
   videos: VideoInput[];
   questions: QuestionInput[];
 };
@@ -27,8 +28,8 @@ function validateLanguageContent(
   content: LanguageContentInput
 ): string | null {
   const videos = content.videos.filter((v) => v.url.trim().length > 0);
-  if (videos.length === 0) {
-    return `${label}: add at least one video link.`;
+  if (videos.length === 0 && !content.readingContent.trim()) {
+    return `${label}: add at least one video link, or some reading content.`;
   }
   if (content.questions.length === 0) {
     return `${label}: add at least one quiz question.`;
@@ -93,6 +94,7 @@ export async function createModule(
         create: [
           {
             language: "EN",
+            readingContent: en.readingContent.trim() || null,
             videos: { create: videosToCreate(en.videos) },
             questions: {
               create: en.questions.map((q, order) => ({
@@ -105,6 +107,7 @@ export async function createModule(
           },
           {
             language: "ES",
+            readingContent: es.readingContent.trim() || null,
             videos: { create: videosToCreate(es.videos) },
             questions: {
               create: es.questions.map((q, order) => ({

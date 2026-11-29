@@ -49,6 +49,7 @@ export default async function TrainingDetailPage({
 
       <QuizPlayer
         moduleId={module.id}
+        readingContent={content.readingContent}
         videos={content.videos.map((v) => ({
           label: v.label,
           url: v.url,

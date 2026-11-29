@@ -48,12 +48,13 @@ enum Language {
 }
 
 model ModuleContent {
-  id        String         @id @default(cuid())
-  module    TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
-  moduleId  String
-  language  Language
-  videos    Video[]
-  questions Question[]
+  id             String         @id @default(cuid())
+  module         TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  moduleId       String
+  language       Language
+  readingContent String?
+  videos         Video[]
+  questions      Question[]
 
   @@unique([moduleId, language])
 }

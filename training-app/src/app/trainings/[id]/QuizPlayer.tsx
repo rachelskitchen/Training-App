@@ -17,11 +17,13 @@ type Video = {
 
 export function QuizPlayer({
   moduleId,
+  readingContent,
   videos,
   questions,
   passedAlready,
 }: {
   moduleId: string;
+  readingContent: string | null;
   videos: Video[];
   questions: Question[];
   passedAlready: boolean;
@@ -46,6 +48,14 @@ export function QuizPlayer({
 
   return (
     <div className="flex flex-col gap-6 p-4">
+      {readingContent && (
+        <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
+          {readingContent.split(/\n\s*\n/).map((paragraph, i) => (
+            <p key={i}>{paragraph.trim()}</p>
+          ))}
+        </div>
+      )}
+
       <div className="flex flex-col gap-4">
         {videos.map((video, i) => (
           <div key={i} className="flex flex-col gap-1">
