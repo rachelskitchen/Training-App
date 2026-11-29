@@ -1,0 +1,43 @@
+import { logout } from "@/app/login/actions";
+import { setLanguage } from "@/app/language/actions";
+
+export function TopBar({
+  title,
+  language,
+  name,
+}: {
+  title: string;
+  language: "EN" | "ES";
+  name: string;
+}) {
+  const other = language === "EN" ? "ES" : "EN";
+  const otherLabel = language === "EN" ? "Español" : "English";
+
+  return (
+    <header className="flex items-center justify-between border-b border-gray-200 px-4 py-3">
+      <div>
+        <p className="text-base font-semibold">{title}</p>
+        <p className="text-xs text-gray-500">{name}</p>
+      </div>
+      <div className="flex items-center gap-2">
+        <form action={setLanguage}>
+          <input type="hidden" name="language" value={other} />
+          <button
+            type="submit"
+            className="rounded-full border border-gray-300 px-3 py-1 text-xs font-medium"
+          >
+            {otherLabel}
+          </button>
+        </form>
+        <form action={logout}>
+          <button
+            type="submit"
+            className="rounded-full border border-gray-300 px-3 py-1 text-xs font-medium text-gray-600"
+          >
+            Sign out
+          </button>
+        </form>
+      </div>
+    </header>
+  );
+}

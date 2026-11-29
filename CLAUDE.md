@@ -77,4 +77,24 @@ under Preferences below – respect it and don't raise it again.
 - **Users**: employees on their own phones. Content maintained by a small head-office team.
 - **Toast**: clock-in happens in Toast, with no technical link to the app.
 - Full interview notes: `project-plan/interview-notes.md`.
+- Full design: `project-plan/project-design.md`.
+
+## What got built
+
+This isn't a Claude Code slash-command workflow like the toolkit's other
+examples — it's a standalone, mobile-first web app, in `training-app/`, that
+employees and managers log into directly in a browser. Claude Code is the tool
+used to build and maintain it, not something end users ever open.
+
+- **Stack**: Next.js + Tailwind CSS + SQLite (via Prisma). Runs locally with
+  `npm run dev` inside `training-app/` — see `training-app/README.md`.
+- **Two kinds of accounts**: Employee (watches videos, takes quizzes) and Admin
+  (manager/head office — adds employees, adds training content, views results).
+  Sign-in is email + PIN, both roles.
+- **Adding new content** (the priority for V1) happens through the admin site
+  itself — a form, no code, no file formats. See `training-app/README.md`.
+- **Database**: `training-app/prisma/dev.db`, a local SQLite file — not
+  committed to git. Seed sample data with `npm run db:seed` inside
+  `training-app/`.
+- **V2+ ideas and known trade-offs**: `project-plan/IMPROVEMENTS.md`.
 

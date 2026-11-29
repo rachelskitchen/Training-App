@@ -1,0 +1,79 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+enum Role {
+  EMPLOYEE
+  ADMIN
+}
+
+model Restaurant {
+  id        String     @id @default(cuid())
+  name      String
+  employees Employee[]
+  createdAt DateTime   @default(now())
+}
+
+model Employee {
+  id           String     @id @default(cuid())
+  name         String
+  email        String     @unique
+  pinHash      String
+  role         Role       @default(EMPLOYEE)
+  restaurant   Restaurant @relation(fields: [restaurantId], references: [id])
+  restaurantId String
+  attempts     Attempt[]
+  createdAt    DateTime   @default(now())
+}
+
+model TrainingModule {
+  id        String             @id @default(cuid())
+  title     String
+  createdAt DateTime           @default(now())
+  content   ModuleContent[]
+  attempts  Attempt[]
+}
+
+enum Language {
+  EN
+  ES
+}
+
+model ModuleContent {
+  id        String         @id @default(cuid())
+  module    TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  moduleId  String
+  language  Language
+  videoUrl  String
+  questions Question[]
+
+  @@unique([moduleId, language])
+}
+
+model Question {
+  id              String        @id @default(cuid())
+  content         ModuleContent @relation(fields: [contentId], references: [id], onDelete: Cascade)
+  contentId       String
+  text            String
+  choices         String // JSON-encoded array of choice strings
+  correctIndex    Int
+  order           Int           @default(0)
+}
+
+model Attempt {
+  id         String         @id @default(cuid())
+  employee   Employee       @relation(fields: [employeeId], references: [id])
+  employeeId String
+  module     TrainingModule @relation(fields: [moduleId], references: [id])
+  moduleId   String
+  language   Language
+  score      Int // percent, 0-100
+  passed     Boolean
+  answers    String // JSON-encoded array of chosen indices
+  createdAt  DateTime       @default(now())
+}

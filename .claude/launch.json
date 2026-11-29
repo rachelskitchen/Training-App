@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "training-app",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["--prefix", "training-app", "run", "dev"],
+      "port": 3000
+    }
+  ]
+}
