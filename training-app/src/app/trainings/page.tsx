@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { requireEmployee } from "@/lib/auth";
 import { getSession } from "@/lib/session";
 import { prisma } from "@/lib/prisma";
@@ -42,7 +41,7 @@ export default async function TrainingsPage() {
 
                 return (
                   <li key={module.id}>
-                    <Link
+                    <a
                       href={hasContent ? `/trainings/${module.id}` : "#"}
                       aria-disabled={!hasContent}
                       className={`flex items-center justify-between rounded-xl border border-gray-200 px-4 py-4 ${
@@ -61,7 +60,7 @@ export default async function TrainingsPage() {
                       >
                         {passed ? "Passed" : attempted ? "Retake needed" : "Not started"}
                       </span>
-                    </Link>
+                    </a>
                   </li>
                 );
               })}

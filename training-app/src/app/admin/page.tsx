@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 export default function AdminHome() {
   const links = [
     { href: "/admin/employees", label: "Add or view employees" },
@@ -11,12 +9,12 @@ export default function AdminHome() {
     <ul className="flex flex-col gap-3">
       {links.map((link) => (
         <li key={link.href}>
-          <Link
+          <a
             href={link.href}
             className="block rounded-xl border border-gray-200 px-4 py-4 text-base font-medium"
           >
             {link.label}
-          </Link>
+          </a>
         </li>
       ))}
     </ul>

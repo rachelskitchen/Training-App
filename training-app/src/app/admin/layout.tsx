@@ -1,5 +1,4 @@
 import Image from "next/image";
-import Link from "next/link";
 import { requireAdmin } from "@/lib/auth";
 import { logout } from "@/app/login/actions";
 
@@ -31,9 +30,9 @@ export default async function AdminLayout({
       </header>
 
       <nav className="flex gap-4 border-b border-gray-200 px-4 py-2 text-sm font-medium">
-        <Link href="/admin/employees">Employees</Link>
-        <Link href="/admin/modules">Training content</Link>
-        <Link href="/admin/results">Results</Link>
+        <a href="/admin/employees">Employees</a>
+        <a href="/admin/modules">Training content</a>
+        <a href="/admin/results">Results</a>
       </nav>
 
       <div className="p-4">{children}</div>

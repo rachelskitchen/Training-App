@@ -1,4 +1,3 @@
-import Link from "next/link";
 import { notFound } from "next/navigation";
 import { requireEmployee } from "@/lib/auth";
 import { getSession } from "@/lib/session";
@@ -42,9 +41,9 @@ export default async function TrainingDetailPage({
   return (
     <main className="mx-auto min-h-dvh max-w-sm">
       <header className="flex items-center gap-3 border-b border-gray-200 px-4 py-3">
-        <Link href="/trainings" className="text-sm text-brand">
+        <a href="/trainings" className="text-sm text-brand">
           ← Back
-        </Link>
+        </a>
         <h1 className="text-base font-semibold">{module.title}</h1>
       </header>
 
