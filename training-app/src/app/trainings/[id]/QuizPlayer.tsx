@@ -148,7 +148,7 @@ export function QuizPlayer({
                 <label
                   key={choiceIndex}
                   className={`flex items-center gap-3 rounded-lg border px-4 py-3 text-sm ${
-                    showFeedback && isCorrect
+                    showFeedback && isChosen && isCorrect
                       ? "border-green-400 bg-green-50"
                       : showFeedback && isChosen && !isCorrect
                         ? "border-red-400 bg-red-50"
