@@ -88,6 +88,7 @@ export function QuestionsEditor({
                 checked={question.correctIndex === cIndex}
                 onChange={() => updateQuestion(qIndex, { correctIndex: cIndex })}
                 title="Correct answer"
+                className="accent-brand"
               />
               <input
                 value={choice}
@@ -110,7 +111,7 @@ export function QuestionsEditor({
           <button
             type="button"
             onClick={() => addChoice(qIndex)}
-            className="self-start text-xs text-blue-600"
+            className="self-start text-xs text-brand"
           >
             + Add a choice
           </button>
@@ -120,7 +121,7 @@ export function QuestionsEditor({
       <button
         type="button"
         onClick={addQuestion}
-        className="self-start text-sm font-medium text-blue-600"
+        className="self-start text-sm font-medium text-brand"
       >
         + Add a question
       </button>

@@ -56,7 +56,7 @@ export function QuizPlayer({
           href={videoUrl}
           target="_blank"
           rel="noreferrer"
-          className="rounded-xl border border-gray-300 px-4 py-3 text-center text-sm text-blue-600"
+          className="rounded-xl border border-gray-300 px-4 py-3 text-center text-sm text-brand"
         >
           Watch the training video
         </a>
@@ -95,6 +95,7 @@ export function QuizPlayer({
                     name={question.id}
                     disabled={result !== null}
                     checked={isChosen}
+                    className="accent-brand"
                     onChange={() =>
                       setAnswers((prev) => ({ ...prev, [question.id]: choiceIndex }))
                     }
@@ -112,7 +113,7 @@ export function QuizPlayer({
           type="button"
           onClick={handleSubmit}
           disabled={!allAnswered || pending}
-          className="rounded-lg bg-blue-600 px-4 py-3 text-base font-medium text-white disabled:opacity-50"
+          className="rounded-lg bg-brand px-4 py-3 text-base font-medium text-white disabled:opacity-50"
         >
           {pending ? "Checking…" : "Submit answers"}
         </button>

@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useActionState } from "react";
 import { login, type LoginState } from "./actions";
 
@@ -11,7 +12,15 @@ export default function LoginPage() {
   return (
     <main className="mx-auto flex min-h-dvh max-w-sm flex-col justify-center gap-6 px-6 py-10">
       <div className="text-center">
-        <h1 className="text-2xl font-semibold">Team Training</h1>
+        <Image
+          src="/rk-logo.png"
+          alt="Rachel's Kitchen"
+          width={140}
+          height={154}
+          className="mx-auto mb-2 h-auto w-[140px]"
+          priority
+        />
+        <h1 className="text-2xl font-semibold">Rachel's Kitchen Training</h1>
         <p className="mt-1 text-sm text-gray-500">Sign in to continue</p>
       </div>
 
@@ -49,7 +58,7 @@ export default function LoginPage() {
         <button
           type="submit"
           disabled={pending}
-          className="mt-2 rounded-lg bg-blue-600 px-4 py-3 text-base font-medium text-white disabled:opacity-60"
+          className="mt-2 rounded-lg bg-brand px-4 py-3 text-base font-medium text-white disabled:opacity-60"
         >
           {pending ? "Signing in…" : "Sign in"}
         </button>

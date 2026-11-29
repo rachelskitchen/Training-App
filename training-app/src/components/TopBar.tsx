@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { logout } from "@/app/login/actions";
 import { setLanguage } from "@/app/language/actions";
 
@@ -15,9 +16,12 @@ export function TopBar({
 
   return (
     <header className="flex items-center justify-between border-b border-gray-200 px-4 py-3">
-      <div>
-        <p className="text-base font-semibold">{title}</p>
-        <p className="text-xs text-gray-500">{name}</p>
+      <div className="flex items-center gap-2">
+        <Image src="/rk-logo.png" alt="" width={32} height={32} className="h-8 w-8" />
+        <div>
+          <p className="text-base font-semibold">{title}</p>
+          <p className="text-xs text-gray-500">{name}</p>
+        </div>
       </div>
       <div className="flex items-center gap-2">
         <form action={setLanguage}>

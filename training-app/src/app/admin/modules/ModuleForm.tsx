@@ -64,7 +64,7 @@ export function ModuleForm() {
             onClick={() => setTab(lang)}
             className={`rounded-full px-3 py-1 text-xs font-semibold ${
               tab === lang
-                ? "bg-blue-600 text-white"
+                ? "bg-brand text-white"
                 : "border border-gray-300 text-gray-600"
             }`}
           >
@@ -105,7 +105,7 @@ export function ModuleForm() {
       <button
         type="submit"
         disabled={pending}
-        className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-medium text-white disabled:opacity-60"
+        className="rounded-lg bg-brand px-4 py-2 text-sm font-medium text-white disabled:opacity-60"
       >
         {pending ? "Saving…" : "Save training module"}
       </button>
