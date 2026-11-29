@@ -16,6 +16,14 @@
   Prisma's own CLI config tooling (`@prisma/config`). This is a dev-time
   dependency of the Prisma CLI, not something that ships to end users or runs
   against untrusted input — revisit when Prisma publishes a fix on the 6.x line.
-- No visibility yet into the real format of the Kiwi export (videos/slides/quiz
-  questions) — the content-adding screens were tested with placeholder data and
-  may need small tweaks once a real export is in hand.
+- Resolved: Kiwi's real content turned out to be a mix of videos, PDFs/slide
+  decks, and a recipe-card library — the app now supports both video and
+  "reading" (text) content per module to match, plus multiple videos per
+  module. Recipe PDFs and Kiwi slide decks are transcribed into the admin
+  form by hand (copy the text in, paste video links) rather than uploaded as
+  files — no PDF/slide viewer is built.
+- `package.json`'s `build` script runs `prisma generate` explicitly before
+  `next build`. Without it, Vercel can restore a cached `node_modules` and
+  skip regenerating the Prisma client, so a schema change silently fails to
+  type-check on deploy even though it works locally. Keep this in mind if a
+  future schema change causes a Vercel-only build failure.
