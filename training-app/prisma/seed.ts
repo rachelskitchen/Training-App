@@ -94,15 +94,21 @@ async function main() {
     "Who We Are",
     "Onboarding",
     {
-      readingContent: `Rachel's Kitchen was founded in 2006, when Debbie Roxarzade opened the first location in Las Vegas — a quaint café serving fresh, high quality, great tasting food with a gourmet touch at affordable prices.
+      readingContent: `Welcome to Rachel's Kitchen — here's who we are, where we came from, and what we stand for.
 
-Debbie named the restaurant after her daughter, Rachel. Before Las Vegas, she built her reputation in the culinary circles of Beverly Hills and Los Angeles, including her restaurant Debbie's Bistro, once named one of LA's Best New Restaurants.
+The first Rachel's Kitchen was opened in Las Vegas in 2006. Rachel's Kitchen fulfills a niche segment in the restaurant space, transforming fast casual into fresh casual by focusing on wholesome food, with fresh ingredients, often locally sourced. Most establishments only have a passing interest in food quality and focus instead on table turnover and their bottom lines. Rachel's Kitchen is here to redefine what it means to be a local restaurant, including not just serving food but also serving the community, and it's never looked or tasted better.
 
-Seven years after that first café, Rachel's Kitchen grew to eight locations across the Las Vegas Valley, including a spot inside McCarran International Airport, introducing nearly 50 million travelers a year to the brand.
+We may be Nevada-based now, but our roots stretch all the way across the majestic California desert to the lap of luxury and taste: Beverly Hills. It's here that Rachel's Kitchen founder, Debbie Roxarzade first made a name for herself in the culinary circles of the star-studded City of Angels, creating a number of celebrated restaurant concepts including Debbie's Bistro — once recognized as one of LA's Big 10 Best New Restaurants by Los Angeles magazine.
 
-Giving back is part of who we are. Through Friends of Rachel's, we support charities across the communities we serve — including Catholic Charities, Vegas Strong, the Leukemia & Lymphoma Society, Communities in Schools, the UNLV Rebel Athletic Fund, Friends for Life Humane Society, the American Lung Association, the Colon Cancer Coalition, the National MS Society, CASA, the American Heart Association, and Foundation Fighting Blindness.
+At Rachel's Kitchen, we are dedicated to supporting charitable efforts in the communities we serve. When Debbie opened the doors of her first Rachel's Kitchen, her goal was to serve fresh, high quality and great tasting food at affordable prices. If you've ever eaten at one of our locations, you know that she's succeeded! What you may not know is that Rachel's Kitchen is also dedicated to giving back to the communities they serve through charitable giving at all levels of the company, from the corporate office to the franchise level. Friends of Rachel's is how we give back to our neighbors and our little contribution to making the world a better place, one neighborhood at a time.
 
-Rachel's Kitchen keeps growing: Rachel's Kitchen Express, our new drive-through concept, opened December 1, 2023. And our first Texas location is under construction in Frisco, set to open June 2024.`,
+Friends of Rachel's Kitchen partners with organizations like Catholic Charities, Vegas Strong, the Leukemia & Lymphoma Society, Communities in Schools, the UNLV Rebel Athletic Fund, Friends for Life Humane Society, the American Lung Association, the Colon Cancer Coalition, Girls on the Run, the National MS Society, the American Heart Association, and Foundation Fighting Blindness.
+
+While the background of Rachel's Kitchen is both important and interesting, the real story is the food. Influenced by the California cuisine she specialized in during her years in Beverly Hills, Debbie developed a chef-driven, inspired menu that is both casual and carefully crafted, using the freshest ingredients available, often locally sourced. The result is a collection of items driven by her desire to create food that she could proudly and confidently serve her daughter Rachel.
+
+December 1st 2023 was the Grand Opening for the drive-through dining concept: Rachel's Kitchen Express, revolutionizing the way we enjoy salads, Grain Bowls and sandwiches on the move. Construction is also underway on our very first Texas location, in Frisco — opening June 2024 at 3620 Star Blvd., Ste. 1200, with plans to expand through franchising within the state.
+
+"After the great success and notoriety of what were ultimately seven restaurants in Los Angeles, I made the decision to relocate to the newest culinary capital of the world, Las Vegas. Named after my daughter, the first Rachel's Kitchen was opened in 2006 — a quaint café featuring delicious and reasonably priced bistro fare, serving fresh, high quality and great tasting food with a gourmet touch at affordable prices. Seventeen years later, that single location has blossomed to eight unique locations around the Las Vegas Valley, including a coveted spot inside McCarran International Airport where nearly 50 million visitors from all over the world are introduced to the Rachel's Kitchen brand every year. If you haven't tried our food yet, please do! We're excited to share our fresh, delicious food with everyone!" — Debbie Roxarzade`,
       questions: [
         {
           text: "What year did Debbie Roxarzade open the first Rachel's Kitchen?",
@@ -152,15 +158,21 @@ Rachel's Kitchen keeps growing: Rachel's Kitchen Express, our new drive-through 
       ],
     },
     {
-      readingContent: `Rachel's Kitchen fue fundada en 2006, cuando Debbie Roxarzade abrió el primer local en Las Vegas, un acogedor café que servía comida fresca, de alta calidad y con un toque gourmet a precios accesibles.
+      readingContent: `Bienvenido a Rachel's Kitchen — aquí te contamos quiénes somos, de dónde venimos y qué representamos.
 
-Debbie nombró el restaurante en honor a su hija, Rachel. Antes de Las Vegas, se labró su reputación en los círculos culinarios de Beverly Hills y Los Ángeles, incluyendo su restaurante Debbie's Bistro, una vez nombrado uno de los mejores restaurantes nuevos de Los Ángeles.
+El primer Rachel's Kitchen abrió en Las Vegas en 2006. Rachel's Kitchen llena un segmento único en el espacio de los restaurantes, transformando la comida rápida casual en algo fresco y casual, enfocándose en comida saludable, con ingredientes frescos, a menudo de origen local. La mayoría de los establecimientos solo tienen un interés pasajero en la calidad de la comida y se enfocan en cambio en la rotación de mesas y sus resultados financieros. Rachel's Kitchen está aquí para redefinir lo que significa ser un restaurante local, incluyendo no solo servir comida sino también servir a la comunidad, y nunca se ha visto ni sabido mejor.
 
-Siete años después de ese primer café, Rachel's Kitchen creció a ocho locales en todo el Valle de Las Vegas, incluyendo uno dentro del Aeropuerto Internacional McCarran, dando a conocer la marca a casi 50 millones de viajeros al año.
+Puede que ahora tengamos base en Nevada, pero nuestras raíces se extienden por todo el majestuoso desierto de California hasta el regazo del lujo y el buen gusto: Beverly Hills. Fue ahí donde la fundadora de Rachel's Kitchen, Debbie Roxarzade, se labró un nombre en los círculos culinarios de la estelar Ciudad de los Ángeles, creando varios conceptos de restaurante aclamados, incluyendo Debbie's Bistro — una vez reconocido como uno de los 10 Mejores Restaurantes Nuevos de LA por la revista Los Angeles.
 
-Retribuir es parte de quiénes somos. A través de Friends of Rachel's, apoyamos obras de caridad en las comunidades a las que servimos, incluyendo Catholic Charities, Vegas Strong, la Sociedad de Leucemia y Linfoma, Communities in Schools, el Fondo Atlético Rebel de UNLV, Friends for Life Humane Society, la Asociación Americana del Pulmón, la Coalición contra el Cáncer de Colon, la Sociedad Nacional de Esclerosis Múltiple, CASA, la Asociación Americana del Corazón y Foundation Fighting Blindness.
+En Rachel's Kitchen, estamos dedicados a apoyar esfuerzos caritativos en las comunidades a las que servimos. Cuando Debbie abrió las puertas de su primer Rachel's Kitchen, su meta era servir comida fresca, de alta calidad y con un toque gourmet a precios accesibles. Si alguna vez ha comido en una de nuestras ubicaciones, sabe que lo ha logrado. Lo que quizás no sepa es que Rachel's Kitchen también está dedicada a retribuir a las comunidades a las que sirve mediante donaciones caritativas en todos los niveles de la empresa, desde la oficina corporativa hasta el nivel de franquicia. Friends of Rachel's es cómo retribuimos a nuestros vecinos y nuestra pequeña contribución para hacer del mundo un lugar mejor, un vecindario a la vez.
 
-Rachel's Kitchen sigue creciendo: Rachel's Kitchen Express, nuestro nuevo concepto de autoservicio (drive-through), abrió el 1 de diciembre de 2023. Y nuestro primer local en Texas está en construcción en Frisco, con apertura prevista para junio de 2024.`,
+Friends of Rachel's Kitchen colabora con organizaciones como Catholic Charities, Vegas Strong, la Sociedad de Leucemia y Linfoma, Communities in Schools, el Fondo Atlético Rebel de UNLV, Friends for Life Humane Society, la Asociación Americana del Pulmón, la Coalición contra el Cáncer de Colon, Girls on the Run, la Sociedad Nacional de Esclerosis Múltiple, la Asociación Americana del Corazón y Foundation Fighting Blindness.
+
+Aunque la historia detrás de Rachel's Kitchen es importante e interesante, la verdadera historia es la comida. Influenciada por la cocina de California en la que se especializó durante sus años en Beverly Hills, Debbie desarrolló un menú creado por un chef, inspirado, que es tanto casual como cuidadosamente elaborado, usando los ingredientes más frescos disponibles, a menudo de origen local. El resultado es una colección de platillos impulsados por su deseo de crear comida que pudiera servir con orgullo y confianza a su hija Rachel.
+
+El 1 de diciembre de 2023 fue la Gran Apertura del concepto de autoservicio: Rachel's Kitchen Express, revolucionando la forma en que disfrutamos ensaladas, Grain Bowls y sándwiches sobre la marcha. También está en construcción nuestra primera ubicación en Texas, en Frisco — con apertura prevista para junio de 2024 en 3620 Star Blvd., Ste. 1200, con planes de expandirse mediante franquicias dentro del estado.
+
+"Después del gran éxito y la notoriedad de lo que llegaron a ser siete restaurantes en Los Ángeles, tomé la decisión de mudarme a la nueva capital culinaria del mundo, Las Vegas. Nombrado en honor a mi hija, el primer Rachel's Kitchen abrió en 2006 — un acogedor café con comida bistro deliciosa y a precios razonables, sirviendo comida fresca, de alta calidad y con un toque gourmet a precios accesibles. Diecisiete años después, ese único local se ha convertido en ocho ubicaciones únicas alrededor del Valle de Las Vegas, incluyendo un codiciado espacio dentro del Aeropuerto Internacional McCarran donde casi 50 millones de visitantes de todo el mundo conocen la marca Rachel's Kitchen cada año. Si todavía no ha probado nuestra comida, ¡hágalo! Estamos emocionados de compartir nuestra comida fresca y deliciosa con todos." — Debbie Roxarzade`,
       questions: [
         {
           text: "¿En qué año abrió Debbie Roxarzade el primer Rachel's Kitchen?",
@@ -215,7 +227,9 @@ Rachel's Kitchen sigue creciendo: Rachel's Kitchen Express, nuestro nuevo concep
     "Food Safety Guide",
     "Onboarding",
     {
-      readingContent: `Hand Washing: Wash your hands at the beginning of every shift, between position changes, after any cleaning, and as often as necessary to avoid cross-contaminating food. Rub vigorously with soap and hot water for at least 20 seconds, then dry with a clean paper towel — use that same towel to turn off the faucet if needed.
+      readingContent: `A quick guide to staying safe and keeping food safe, from hand washing to storage.
+
+Hand Washing: Wash your hands at the beginning of every shift, between position changes, after any cleaning, and as often as necessary to avoid cross-contaminating food. Rub vigorously with soap and hot water for at least 20 seconds, then dry with a clean paper towel — use that same towel to turn off the faucet if needed.
 
 Uniforms: Hair should be properly restrained or tied back, away from your face and neck. Clothes should be neat and clean. Jewelry is limited — no bracelets, long necklaces, dangling earrings, or large rings; only plain band rings are permitted. Nails must be kept short and clean, and any exposed cuts or scrapes must be bandaged and covered with a finger cot or glove.
 
@@ -289,7 +303,9 @@ F.I.F.O.: Follow the "First In, First Out" rule for every product — newest sto
       ],
     },
     {
-      readingContent: `Lavado de manos: Lávate las manos al comienzo de cada turno, entre cambios de posición, después de cualquier limpieza y con la frecuencia necesaria para evitar la contaminación cruzada de los alimentos. Frótate vigorosamente con jabón y agua caliente durante al menos 20 segundos, luego sécate con una toalla de papel limpia — usa esa misma toalla para cerrar el grifo si es necesario.
+      readingContent: `Una guía rápida para mantenerte seguro y mantener la comida segura, desde el lavado de manos hasta el almacenamiento.
+
+Lavado de manos: Lávate las manos al comienzo de cada turno, entre cambios de posición, después de cualquier limpieza y con la frecuencia necesaria para evitar la contaminación cruzada de los alimentos. Frótate vigorosamente con jabón y agua caliente durante al menos 20 segundos, luego sécate con una toalla de papel limpia — usa esa misma toalla para cerrar el grifo si es necesario.
 
 Uniformes: El cabello debe estar bien sujeto o recogido, lejos de la cara y el cuello. La ropa debe estar limpia y ordenada. Las joyas son limitadas: no se permiten pulseras, collares largos, aretes colgantes ni anillos grandes; solo se permiten anillos de banda lisos. Las uñas deben mantenerse cortas y limpias, y cualquier corte o raspón expuesto debe estar vendado y cubierto con un dedil o guante.
 
