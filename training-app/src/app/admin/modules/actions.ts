@@ -1,6 +1,7 @@
 "use server";
 
 import { revalidatePath } from "next/cache";
+import { put } from "@vercel/blob";
 import { requireAdmin } from "@/lib/auth";
 import { prisma } from "@/lib/prisma";
 
@@ -86,6 +87,26 @@ export async function createModule(
       }));
   }
 
+  async function imagesToCreate(files: FormDataEntryValue[]) {
+    const uploads = files.filter(
+      (f): f is File => f instanceof File && f.size > 0
+    );
+    const results = await Promise.all(
+      uploads.map((file) =>
+        put(`modules/${crypto.randomUUID()}-${file.name}`, file, {
+          access: "public",
+          addRandomSuffix: false,
+        })
+      )
+    );
+    return results.map((blob, order) => ({ url: blob.url, order }));
+  }
+
+  const [enImages, esImages] = await Promise.all([
+    imagesToCreate(formData.getAll("en-images")),
+    imagesToCreate(formData.getAll("es-images")),
+  ]);
+
   await prisma.trainingModule.create({
     data: {
       title,
@@ -95,6 +116,7 @@ export async function createModule(
           {
             language: "EN",
             readingContent: en.readingContent.trim() || null,
+            images: { create: enImages },
             videos: { create: videosToCreate(en.videos) },
             questions: {
               create: en.questions.map((q, order) => ({
@@ -108,6 +130,7 @@ export async function createModule(
           {
             language: "ES",
             readingContent: es.readingContent.trim() || null,
+            images: { create: esImages },
             videos: { create: videosToCreate(es.videos) },
             questions: {
               create: es.questions.map((q, order) => ({

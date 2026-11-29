@@ -8,17 +8,24 @@ import {
   type QuestionDraft,
 } from "./QuestionsEditor";
 import { VideosEditor, emptyVideo, type VideoDraft } from "./VideosEditor";
+import { ImagesEditor, type ImageDraft } from "./ImagesEditor";
 
 const initialState: ModuleFormState = {};
 
 type LanguageDraft = {
   readingContent: string;
+  images: ImageDraft[];
   videos: VideoDraft[];
   questions: QuestionDraft[];
 };
 
 function emptyLanguageDraft(): LanguageDraft {
-  return { readingContent: "", videos: [emptyVideo()], questions: [emptyQuestion()] };
+  return {
+    readingContent: "",
+    images: [],
+    videos: [emptyVideo()],
+    questions: [emptyQuestion()],
+  };
 }
 
 export function ModuleForm({
@@ -111,6 +118,24 @@ export function ModuleForm({
           className="rounded-lg border border-gray-300 px-3 py-2"
         />
       </label>
+
+      <div className="flex flex-col gap-1 text-sm">
+        {tab === "EN" ? "English" : "Spanish"} slide images (optional)
+        <div className={tab === "EN" ? "" : "hidden"}>
+          <ImagesEditor
+            name="en-images"
+            images={en.images}
+            onChange={(images) => setEn({ ...en, images })}
+          />
+        </div>
+        <div className={tab === "ES" ? "" : "hidden"}>
+          <ImagesEditor
+            name="es-images"
+            images={es.images}
+            onChange={(images) => setEs({ ...es, images })}
+          />
+        </div>
+      </div>
 
       <div className="flex flex-col gap-1 text-sm">
         {tab === "EN" ? "English" : "Spanish"} videos (optional if there's reading content)

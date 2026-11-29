@@ -18,12 +18,14 @@ type Video = {
 export function QuizPlayer({
   moduleId,
   readingContent,
+  images,
   videos,
   questions,
   passedAlready,
 }: {
   moduleId: string;
   readingContent: string | null;
+  images: string[];
   videos: Video[];
   questions: Question[];
   passedAlready: boolean;
@@ -48,6 +50,20 @@ export function QuizPlayer({
 
   return (
     <div className="flex flex-col gap-6 p-4">
+      {images.length > 0 && (
+        <div className="flex flex-col gap-3">
+          {images.map((url, i) => (
+            // eslint-disable-next-line @next/next/no-img-element
+            <img
+              key={i}
+              src={url}
+              alt=""
+              className="w-full rounded-xl border border-gray-200"
+            />
+          ))}
+        </div>
+      )}
+
       {readingContent && (
         <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
           {readingContent.split(/\n\s*\n/).map((paragraph, i) => (

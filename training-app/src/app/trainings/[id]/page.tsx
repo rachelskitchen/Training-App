@@ -23,6 +23,7 @@ export default async function TrainingDetailPage({
       include: {
         questions: { orderBy: { order: "asc" } },
         videos: { orderBy: { order: "asc" } },
+        images: { orderBy: { order: "asc" } },
       },
     }),
     prisma.attempt.findMany({ where: { employeeId: employee.id, moduleId: id } }),
@@ -50,6 +51,7 @@ export default async function TrainingDetailPage({
       <QuizPlayer
         moduleId={module.id}
         readingContent={content.readingContent}
+        images={content.images.map((i) => i.url)}
         videos={content.videos.map((v) => ({
           label: v.label,
           url: v.url,
