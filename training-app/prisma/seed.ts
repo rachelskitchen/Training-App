@@ -199,118 +199,160 @@ async function main() {
     {
       questions: [
         {
-          text: "How long should you wash your hands for?",
-          choices: ["5 seconds", "10 seconds", "20 seconds", "60 seconds"],
-          correctIndex: 2,
-        },
-        {
-          text: "Which of these is allowed under the uniform policy?",
+          text: "How do you wash your hands?",
           choices: [
-            "Dangling earrings",
-            "A plain band ring",
-            "Long necklaces",
-            "Bracelets",
+            "Soap, wet hands, rub vigorously for 10 seconds, rinse and dry",
+            "Wet hands with warm water, use soap, rub vigorously for 20 seconds, rinse, dry and turn off the water with a paper towel",
+            "Wet hands, soap, rinse, dry and turn off water",
+            "All of the above",
           ],
           correctIndex: 1,
         },
         {
-          text: "Which symptom must you report to your employer before working?",
-          choices: ["A headache", "Vomiting", "Being tired", "A minor bruise"],
+          text: "Hot food must be kept at or above ___, and cold foods must be kept at or below ___.",
+          choices: ["150° and 33° F", "145° and 38° F", "140° and 42° F", "135° and 41° F"],
+          correctIndex: 3,
+        },
+        {
+          text: "Is it safe to thaw food on the counter?",
+          choices: ["Yes", "No"],
           correctIndex: 1,
         },
         {
-          text: "What's the maximum safe temperature for refrigeration?",
-          choices: ["32°F", "41°F", "50°F", "70°F"],
-          correctIndex: 1,
+          text: "What is the minimum internal cooking temperature for chicken?",
+          choices: ["165° F", "135° F", "70° F", "41° F"],
+          correctIndex: 0,
         },
         {
-          text: "How should you handle ready-to-eat foods?",
+          text: "Sanitizer water should be changed every __ hours.",
+          choices: ["4", "2", "3", "5"],
+          correctIndex: 0,
+        },
+        {
+          text: "What are the steps for cleaning and sanitizing?",
           choices: [
-            "Bare hands are fine if you washed them",
-            "Never with bare hands — use gloves or utensils",
-            "Only after putting on jewelry",
-            "It doesn't matter",
+            "Spray with water, wash, sanitize",
+            "Rinse, wash, sanitize",
+            "Wash, rinse, sanitize",
+            "Wash, sanitize, dry",
           ],
+          correctIndex: 2,
+        },
+        {
+          text: "An example of cross-contamination is:",
+          choices: [
+            "It happens when harmful germs are spread onto food, surfaces, hands, or equipment",
+            "Changing gloves without washing hands",
+            "When raw chicken is mixed with ready-to-eat food",
+            "When chemicals touch food",
+            "All of the above",
+          ],
+          correctIndex: 4,
+        },
+        {
+          text: "True or False: I can change a label that is expired, so I can use the item for a few more days.",
+          choices: ["True", "False"],
           correctIndex: 1,
         },
         {
-          text: "What PPM should a sanitizer bucket read on a test strip?",
-          choices: ["50 PPM", "100 PPM", "200 PPM", "500 PPM"],
-          correctIndex: 2,
-        },
-        {
-          text: "How far off the ground must food be stored in the walk-in or freezer?",
-          choices: ["2 inches", "4 inches", "6 inches", "12 inches"],
-          correctIndex: 2,
-        },
-        {
-          text: "What does F.I.F.O. mean for stocking shelves?",
+          text: "What is the correct order to store food in the refrigerator from top to bottom?",
           choices: [
-            "First In, First Out — newest in the back, oldest in front",
-            "Fresh Items, Fast Out — sell perishables first",
-            "Food Inventory, Fast Ordering",
-            "First In, Forgotten Out",
+            "Ready to Eat Foods - Unwashed Fruit and Vegetables - Raw Chicken",
+            "Ready to Eat Foods - Raw Chicken - Unwashed Fruit and Vegetables",
+            "Unwashed Fruit and Vegetables - Ready to Eat Foods - Raw Chicken",
+            "All of the above",
           ],
           correctIndex: 0,
+        },
+        {
+          text: "How should products be rotated?",
+          choices: [
+            "Put whatever looks good in the front",
+            "We don't rotate products",
+            "Newest in the back, oldest in the front (f.i.f.o)",
+            "Just grab a new label for whatever's expiring",
+          ],
+          correctIndex: 2,
         },
       ],
     },
     {
       questions: [
         {
-          text: "¿Durante cuánto tiempo debes lavarte las manos?",
-          choices: ["5 segundos", "10 segundos", "20 segundos", "60 segundos"],
-          correctIndex: 2,
-        },
-        {
-          text: "¿Cuál de estas joyas está permitida según la política de uniformes?",
+          text: "¿Cómo te lavas las manos?",
           choices: [
-            "Aretes colgantes",
-            "Un anillo de banda liso",
-            "Collares largos",
-            "Pulseras",
+            "Jabón, mojar las manos, frotar vigorosamente por 10 segundos, enjuagar y secar",
+            "Mojar las manos con agua tibia, usar jabón, frotar vigorosamente por 20 segundos, enjuagar, secar y cerrar el agua con una toalla de papel",
+            "Mojar las manos, jabón, enjuagar, secar y cerrar el agua",
+            "Todas las anteriores",
           ],
           correctIndex: 1,
         },
         {
-          text: "¿Qué síntoma debes reportar a tu empleador antes de trabajar?",
-          choices: ["Un dolor de cabeza", "Vómito", "Cansancio", "Un moretón menor"],
+          text: "La comida caliente debe mantenerse a o por encima de ___, y la comida fría debe mantenerse a o por debajo de ___.",
+          choices: ["150° y 33° F", "145° y 38° F", "140° y 42° F", "135° y 41° F"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Es seguro descongelar comida en el mostrador?",
+          choices: ["Sí", "No"],
           correctIndex: 1,
         },
         {
-          text: "¿Cuál es la temperatura máxima segura para la refrigeración?",
-          choices: ["32°F", "41°F", "50°F", "70°F"],
-          correctIndex: 1,
+          text: "¿Cuál es la temperatura interna mínima de cocción para el pollo?",
+          choices: ["165° F", "135° F", "70° F", "41° F"],
+          correctIndex: 0,
         },
         {
-          text: "¿Cómo debes manejar los alimentos listos para comer?",
+          text: "El agua del sanitizante debe cambiarse cada __ horas.",
+          choices: ["4", "2", "3", "5"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Cuáles son los pasos para limpiar y sanitizar?",
           choices: [
-            "Con las manos desnudas está bien si te las lavaste",
-            "Nunca con las manos desnudas: usa guantes o utensilios",
-            "Solo después de ponerte joyas",
-            "No importa",
+            "Rociar con agua, lavar, sanitizar",
+            "Enjuagar, lavar, sanitizar",
+            "Lavar, enjuagar, sanitizar",
+            "Lavar, sanitizar, secar",
           ],
+          correctIndex: 2,
+        },
+        {
+          text: "Un ejemplo de contaminación cruzada es:",
+          choices: [
+            "Ocurre cuando gérmenes dañinos se propagan a la comida, superficies, manos o equipo",
+            "Cambiar guantes sin lavarse las manos",
+            "Cuando el pollo crudo se mezcla con comida lista para comer",
+            "Cuando los químicos tocan la comida",
+            "Todas las anteriores",
+          ],
+          correctIndex: 4,
+        },
+        {
+          text: "Verdadero o Falso: Puedo cambiar una etiqueta vencida para poder usar el artículo unos días más.",
+          choices: ["Verdadero", "Falso"],
           correctIndex: 1,
         },
         {
-          text: "¿Qué PPM debe marcar un balde de sanitizante en una tira de prueba?",
-          choices: ["50 PPM", "100 PPM", "200 PPM", "500 PPM"],
-          correctIndex: 2,
-        },
-        {
-          text: "¿A qué distancia del suelo debe almacenarse la comida en el walk-in o congelador?",
-          choices: ["2 pulgadas", "4 pulgadas", "6 pulgadas", "12 pulgadas"],
-          correctIndex: 2,
-        },
-        {
-          text: "¿Qué significa F.I.F.O. para surtir los estantes?",
+          text: "¿Cuál es el orden correcto para almacenar comida en el refrigerador de arriba hacia abajo?",
           choices: [
-            "Primero en Entrar, Primero en Salir — lo nuevo atrás, lo viejo al frente",
-            "Artículos Frescos, Salida Rápida — vender perecederos primero",
-            "Inventario de Alimentos, Pedido Rápido",
-            "Primero en Entrar, Olvidado al Salir",
+            "Comida Lista para Comer - Frutas y Verduras Sin Lavar - Pollo Crudo",
+            "Comida Lista para Comer - Pollo Crudo - Frutas y Verduras Sin Lavar",
+            "Frutas y Verduras Sin Lavar - Comida Lista para Comer - Pollo Crudo",
+            "Todas las anteriores",
           ],
           correctIndex: 0,
+        },
+        {
+          text: "¿Cómo se deben rotar los productos?",
+          choices: [
+            "Poner lo que se vea mejor al frente",
+            "No rotamos productos",
+            "Lo más nuevo atrás, lo más viejo al frente (f.i.f.o)",
+            "Solo tomar una etiqueta nueva para lo que esté por vencer",
+          ],
+          correctIndex: 2,
         },
       ],
     }
@@ -339,77 +381,122 @@ Bagging Take-Out Orders: Check items thoroughly against the ticket. Ask pick-up 
 Lobby Checks: Do lobby checks at least every 30 minutes, including restocking, cleaning drink stations, bussing tables, spot sweeping, and table touches. Clear and clean tables immediately after guests leave, using a clean and properly sanitized towel. Make sure seats are clean and in place, sweep up any trash or crumbs, and always wash your hands after cleaning.`,
       questions: [
         {
-          text: "What's the standard greeting when answering the phone for an order?",
+          text: "What is the correct way to answer a phone call?",
           choices: [
-            "Just say \"hello\"",
-            "Identify your restaurant and your first name (e.g. \"Rachel's Kitchen at Express, this is Jennifer, how can I help you?\")",
-            "Ask for a credit card first",
-            "Transfer the call to a manager",
+            "Put a customer on hold right away",
+            "Answer the phone with a simple \"Hi, how are you?\"",
+            "Answer the phone with \"Thank you for calling Rachel's Kitchen. This is Ryan, how can I help you?\"",
+            "Answer the phone with \"Rachel's Kitchen\"",
           ],
-          correctIndex: 1,
-        },
-        {
-          text: "How should you address a guest?",
-          choices: [
-            "With a nickname like \"dude\" or \"honey\"",
-            "As \"Sir\", \"Ma'am\", or \"Miss\"",
-            "However they introduce themselves",
-            "You shouldn't address them directly",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "When a guest asks for directions to the restroom, what should you do?",
-          choices: [
-            "Point directly with your finger",
-            "Gesture with an open hand and use landmarks",
-            "Walk them there personally every time",
-            "Tell them to ask someone else",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "How many ketchup packets come with a take-out order of Fries or Sweet Potato Tots?",
-          choices: ["1", "2", "3", "5"],
           correctIndex: 2,
         },
         {
-          text: "How often should Lobby Checks be done?",
+          text: "Do we need to repeat an order to the guest even if the order is for Take-Out?",
+          choices: ["Yes, always", "No, never", "Yes, if you couldn't hear them properly", "No, only if they ask"],
+          correctIndex: 0,
+        },
+        {
+          text: "What is the best way to guide a guest to the restroom?",
           choices: [
-            "Once per shift",
-            "Every 30 minutes",
-            "Only when a manager asks",
-            "Once an hour",
+            "I'm not sure",
+            "\"Restroom is around the corner dude.\"",
+            "Show them the way with an open hand gesture",
+            "Point to the restroom",
+          ],
+          correctIndex: 2,
+        },
+        {
+          text: "How long should it take for a smoothie, juice, or espresso drink to be made?",
+          choices: ["5-7 minutes", "12-15 minutes", "3-5 minutes", "30 seconds"],
+          correctIndex: 2,
+        },
+        {
+          text: "Why is it important to do table touches?",
+          choices: [
+            "To see if they're enjoying their meals and drinks",
+            "To see if they need anything else like condiments or extra napkins",
+            "To see if they have any feedback",
+            "All of the above",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "What is the proper way to deliver food to a table?",
+          choices: [
+            "Drop off the dishes in the middle of the table and walk away",
+            "Say hello, put down the food, then leave",
+            "Put down the food and double check that there are no tips on the table",
+            "Let the guests know the name of each dish and ask if they need anything else",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "If a guest asks you a question and you don't have an answer, what should you do?",
+          choices: [
+            "Be honest and say \"I don't know the answer, but let me find out for you\"",
+            "Just smile and walk away",
+            "Don't answer",
+            "\"I don't know, sorry\"",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "What should you do if a guest has a complaint?",
+          choices: [
+            "Listen and apologize",
+            "Just say \"sorry\"",
+            "Have another team member handle it",
+            "Walk away and get a manager or supervisor",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "What's a good example of Suggestive Selling?",
+          choices: [
+            "If a guest asks for water, ask if they'd like bottled water",
+            "If a guest orders a drink, ask if they'd like a large",
+            "When a guest orders a smoothie, ask if they'd like to add protein",
+            "All of the above",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "If the restaurant is empty, what is the best thing to do?",
+          choices: [
+            "Sit at a table and relax",
+            "Call a friend and talk about your day",
+            "Go Home",
+            "Look for side work that needs to be done",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "What's the correct order to bus a table?",
+          choices: [
+            "Clear away plates/utensils/cups, wipe the table down, then clean crumbs off the seats and floor",
+            "Wipe the table down, clear away plates/utensils/cups, then clean crumbs off the seats and floor",
+            "Clean crumbs off the seats and floor, clear away plates/utensils/cups, then wipe the table down",
+            "Wipe the table down, clean crumbs off the seats and floor, then clear away plates/utensils/cups",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "Is Rachel's Kitchen a gluten-free facility?",
+          choices: [
+            "Yes, completely",
+            "No — all items are prepared in a common kitchen, so guests should use their own judgment",
+            "Only on weekends",
+            "Only certain locations are",
           ],
           correctIndex: 1,
         },
         {
-          text: "When delivering food, how soon should you follow up with the table?",
+          text: "What does it mean for a guest to be vegan?",
           choices: [
-            "Immediately, before they start eating",
-            "2-3 minutes after delivering",
-            "Only if they flag you down",
-            "At the end of the meal",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "If a guest's request can't be met exactly as asked, what should you do?",
-          choices: [
-            "Say no and move on",
-            "Offer an alternative to meet their needs",
-            "Ignore the request",
-            "Call a manager immediately every time",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "Before placing a phone caller on hold, what should you do?",
-          choices: [
-            "Nothing, just put them on hold",
-            "Ask permission first",
-            "Transfer them",
-            "Hang up and call back",
+            "They don't eat meat but eat dairy",
+            "They cannot consume any animal products or byproducts",
+            "They avoid gluten only",
+            "They avoid sugar only",
           ],
           correctIndex: 1,
         },
@@ -435,77 +522,122 @@ Empacar pedidos para llevar: Revisa los artículos cuidadosamente contra el tick
 Revisiones del lobby: Haz revisiones del lobby al menos cada 30 minutos, incluyendo reabastecimiento, limpieza de estaciones de bebidas, limpieza de mesas, barrido puntual y toques de mesa. Limpia y despeja las mesas inmediatamente después de que los huéspedes se van, usando un paño limpio y debidamente sanitizado. Asegúrate de que los asientos estén limpios y en su lugar, barre cualquier basura o migajas, y siempre lávate las manos después de limpiar.`,
       questions: [
         {
-          text: "¿Cuál es el saludo estándar al contestar el teléfono para un pedido?",
+          text: "¿Cuál es la forma correcta de contestar una llamada telefónica?",
           choices: [
-            "Solo decir \"hola\"",
-            "Identificar tu restaurante y tu primer nombre (ej. \"Rachel's Kitchen en Express, habla Jennifer, ¿en qué puedo ayudarle?\")",
-            "Pedir una tarjeta de crédito primero",
-            "Transferir la llamada a un gerente",
+            "Poner al cliente en espera de inmediato",
+            "Contestar con un simple \"Hola, ¿cómo estás?\"",
+            "Contestar con \"Gracias por llamar a Rachel's Kitchen. Habla Ryan, ¿en qué puedo ayudarle?\"",
+            "Contestar con \"Rachel's Kitchen\"",
           ],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Cómo debes dirigirte a un huésped?",
-          choices: [
-            "Con un apodo como \"amigo\" o \"cariño\"",
-            "Como \"Señor\", \"Señora\" o \"Señorita\"",
-            "Como sea que se presente",
-            "No debes dirigirte a ellos directamente",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "Cuando un huésped pregunta cómo llegar al baño, ¿qué debes hacer?",
-          choices: [
-            "Señalar directamente con el dedo",
-            "Hacer un gesto con la mano abierta y usar puntos de referencia",
-            "Acompañarlo personalmente siempre",
-            "Decirle que le pregunte a alguien más",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Cuántos paquetes de ketchup vienen con un pedido para llevar de papas fritas o camote frito?",
-          choices: ["1", "2", "3", "5"],
           correctIndex: 2,
         },
         {
-          text: "¿Con qué frecuencia se deben hacer las revisiones del lobby?",
+          text: "¿Necesitamos repetir un pedido al huésped incluso si es para llevar?",
+          choices: ["Sí, siempre", "No, nunca", "Sí, si no se escuchó bien", "No, solo si lo piden"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Cuál es la mejor manera de guiar a un huésped al baño?",
           choices: [
-            "Una vez por turno",
-            "Cada 30 minutos",
-            "Solo cuando un gerente lo pida",
-            "Una vez por hora",
+            "No estoy seguro",
+            "\"El baño está a la vuelta, amigo.\"",
+            "Mostrarle el camino con un gesto de mano abierta",
+            "Señalar el baño",
+          ],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Cuánto tiempo debe tomar preparar un smoothie, jugo o bebida de espresso?",
+          choices: ["5-7 minutos", "12-15 minutos", "3-5 minutos", "30 segundos"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Por qué es importante hacer toques de mesa?",
+          choices: [
+            "Para ver si están disfrutando su comida y bebida",
+            "Para ver si necesitan algo más como condimentos o servilletas extra",
+            "Para ver si tienen algún comentario",
+            "Todas las anteriores",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Cuál es la forma correcta de entregar comida en una mesa?",
+          choices: [
+            "Dejar los platillos en medio de la mesa e irse",
+            "Decir hola, dejar la comida y luego irse",
+            "Dejar la comida y verificar que no haya propinas en la mesa",
+            "Decirle al huésped el nombre de cada platillo y preguntar si necesita algo más",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "Si un huésped te hace una pregunta y no sabes la respuesta, ¿qué debes hacer?",
+          choices: [
+            "Ser honesto y decir \"No sé la respuesta, pero déjeme averiguarlo\"",
+            "Solo sonreír e irte",
+            "No responder",
+            "\"No sé, lo siento\"",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Qué debes hacer si un huésped tiene una queja?",
+          choices: [
+            "Escuchar y disculparte",
+            "Solo decir \"lo siento\"",
+            "Dejar que otro compañero lo resuelva",
+            "Irte y buscar a un gerente o supervisor",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Cuál es un buen ejemplo de venta sugestiva?",
+          choices: [
+            "Si un huésped pide agua, preguntar si quiere agua embotellada",
+            "Si un huésped pide una bebida, preguntar si la quiere grande",
+            "Cuando un huésped pide un smoothie, preguntar si quiere agregar proteína",
+            "Todas las anteriores",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "Si el restaurante está vacío, ¿cuál es lo mejor que puedes hacer?",
+          choices: [
+            "Sentarte en una mesa y relajarte",
+            "Llamar a un amigo y platicar sobre tu día",
+            "Irte a casa",
+            "Buscar trabajo adicional que se pueda hacer",
+          ],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Cuál es el orden correcto para limpiar una mesa?",
+          choices: [
+            "Quitar platos/utensilios/vasos, limpiar la mesa con un paño, luego limpiar migajas de los asientos y el piso",
+            "Limpiar la mesa con un paño, quitar platos/utensilios/vasos, luego limpiar migajas de los asientos y el piso",
+            "Limpiar migajas de los asientos y el piso, quitar platos/utensilios/vasos, luego limpiar la mesa con un paño",
+            "Limpiar la mesa con un paño, limpiar migajas de los asientos y el piso, luego quitar platos/utensilios/vasos",
+          ],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Rachel's Kitchen es una instalación libre de gluten?",
+          choices: [
+            "Sí, completamente",
+            "No — todos los alimentos se preparan en una cocina común, así que los huéspedes deben usar su propio criterio",
+            "Solo los fines de semana",
+            "Solo algunas ubicaciones",
           ],
           correctIndex: 1,
         },
         {
-          text: "Al entregar comida, ¿cuánto tiempo después debes dar seguimiento a la mesa?",
+          text: "¿Qué significa que un huésped sea vegano?",
           choices: [
-            "Inmediatamente, antes de que empiecen a comer",
-            "2-3 minutos después de la entrega",
-            "Solo si te hacen una seña",
-            "Al final de la comida",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "Si no puedes cumplir exactamente con la solicitud de un huésped, ¿qué debes hacer?",
-          choices: [
-            "Decir que no y seguir adelante",
-            "Ofrecer una alternativa que satisfaga su necesidad",
-            "Ignorar la solicitud",
-            "Llamar a un gerente de inmediato siempre",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "Antes de poner a un huésped en espera por teléfono, ¿qué debes hacer?",
-          choices: [
-            "Nada, solo ponerlo en espera",
-            "Pedir permiso primero",
-            "Transferirlo",
-            "Colgar y volver a llamar",
+            "No come carne pero sí lácteos",
+            "No puede consumir ningún producto animal ni derivado",
+            "Solo evita el gluten",
+            "Solo evita el azúcar",
           ],
           correctIndex: 1,
         },
@@ -534,74 +666,45 @@ Food Allergies: if a guest tells you about a food allergy, let them know you'll 
 Entree Selections: guests have choices to make depending on the order. Wraps come in a tortilla specific to each recipe (options include Flour, Spinach, or Whole Wheat Tortilla), and tortillas can also be used instead of bread for a sandwich. Guests who'd rather avoid bread or tortilla can choose Gluten Free Bread or a Lettuce Wrap instead. Most entrees come with a choice of side (exceptions: select breakfast items, salads, and pastas) — breakfast sides include Fresh Fruit Salad or Breakfast Potatoes, while entree sides include French Fries, Sweet Potato Fries, Mixed Green Salad, Fresh Fruit Salad, Kettle Chips, or Breakfast Potatoes (onion rings are only available as a separate side, not a side swap). Pastas come with noodles specific to each recipe, with options like Fettuccine, Penne, or Elbow Pasta, and Gluten Free Pasta as an alternative.`,
       questions: [
         {
-          text: "What does it mean if a guest says they are vegan?",
+          text: "Which of these is NOT a bread type we carry?",
+          choices: ["French", "Ciabatta", "Brioche", "Wheat"],
+          correctIndex: 2,
+        },
+        {
+          text: "What is the proper action when a guest informs you of an allergy?",
           choices: [
-            "They don't eat meat but eat dairy",
-            "They don't eat any food derived from animals",
-            "They avoid gluten only",
-            "They avoid sugar only",
+            "Let your kitchen manager know",
+            "Write a note on the ticket",
+            "Double check modifications were followed accurately",
+            "Press the *ALLERGY* button when modifying the order",
+            "All of the above",
           ],
+          correctIndex: 4,
+        },
+        {
+          text: "Which of our Smoothies is Dairy Free without modifying?",
+          choices: ["Incredible Hulk", "Acai Berry Smoothie", "Green Smoothie", "Wilshire Smoothie"],
+          correctIndex: 2,
+        },
+        {
+          text: "Which of these is NOT a tortilla type we carry?",
+          choices: ["Whole Wheat", "Tomato Basil", "Flour", "Spinach"],
           correctIndex: 1,
         },
         {
-          text: "Which menu item can be made vegetarian with NO modifications?",
-          choices: [
-            "Chinese Chicken Salad",
-            "Vegetarian Sandwich",
-            "Protein Lovers Scramble",
-            "Signature Pasta",
-          ],
-          correctIndex: 1,
+          text: "Which of these is NOT offered as a side for an entree?",
+          choices: ["Fries", "Kettle Chips", "Onion Rings", "Breakfast Potato"],
+          correctIndex: 2,
         },
         {
-          text: "Is Rachel's Kitchen a certified gluten-free facility?",
-          choices: [
-            "Yes, completely gluten-free",
-            "No - all items are prepared in a common kitchen",
-            "Only some locations are",
-            "Only the bread is gluten-free",
-          ],
-          correctIndex: 1,
+          text: "Which of these is NOT in a Smoked Turkey & Avocado?",
+          choices: ["Turkey", "Swiss Cheese", "Cheddar Cheese", "Avocado"],
+          correctIndex: 2,
         },
         {
-          text: "If a guest wants a Gluten Free or Vegan menu, what should you do?",
-          choices: [
-            "Guess at what's safe",
-            "Direct them to rachelskitchen.com/menu to filter by dietary need",
-            "Tell them nothing is available",
-            "Only offer salads",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "What should you do if a guest informs you of a food allergy?",
-          choices: [
-            "Ignore it, the kitchen will figure it out",
-            "Write it in the order notes and select \"ALLERGY\" under Kitchen Recall",
-            "Tell them to order something else",
-            "Just tell the cook verbally and move on",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "What's a Keto-friendly modification for the 440 Sandwich?",
-          choices: [
-            "Add extra bread",
-            "Lettuce wrap with a side of mixed green salad",
-            "Add a side of fries",
-            "No modification needed",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "What bread/wrap alternatives are available for guests avoiding wheat?",
-          choices: [
-            "None available",
-            "Gluten Free Bread or Lettuce Wrap",
-            "Only a smaller portion",
-            "White bread only",
-          ],
-          correctIndex: 1,
+          text: "Which of these is NOT in a Protein Lovers Scramble?",
+          choices: ["Egg", "Bacon", "Goat Cheese", "Chicken"],
+          correctIndex: 2,
         },
       ],
     },
@@ -623,74 +726,45 @@ Alergias Alimenticias: si un huésped te informa de una alergia alimenticia, haz
 Selecciones de Platillos Principales: los huéspedes tienen opciones según el pedido. Los wraps vienen en una tortilla específica para cada receta (las opciones incluyen tortilla de Harina, Espinaca o Trigo Integral), y las tortillas también pueden usarse en lugar de pan para un sándwich. Los huéspedes que prefieran evitar el pan o la tortilla pueden elegir Pan Sin Gluten o un Lettuce Wrap en su lugar. La mayoría de los platillos principales incluyen una guarnición a elegir (excepciones: ciertos platillos de desayuno, ensaladas y pastas) — las guarniciones de desayuno incluyen Ensalada de Fruta Fresca o Papas de Desayuno, mientras que las guarniciones de platillos principales incluyen Papas Fritas, Papas Fritas de Camote, Ensalada Verde Mixta, Ensalada de Fruta Fresca, Kettle Chips o Papas de Desayuno (los aros de cebolla solo están disponibles como guarnición por separado, no como sustitución). Las pastas vienen con la pasta específica de cada receta, con opciones como Fettuccine, Penne o Pasta Codo, y Pasta Sin Gluten como alternativa.`,
       questions: [
         {
-          text: "¿Qué significa que un huésped diga que es vegano?",
+          text: "¿Cuál de estos NO es un tipo de pan que tenemos?",
+          choices: ["Francés", "Ciabatta", "Brioche", "Trigo"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Cuál es la acción correcta cuando un huésped te informa de una alergia?",
           choices: [
-            "No come carne pero sí lácteos",
-            "No come ningún alimento derivado de animales",
-            "Solo evita el gluten",
-            "Solo evita el azúcar",
+            "Avisarle a tu gerente de cocina",
+            "Escribir una nota en el ticket",
+            "Verificar que las modificaciones se hayan seguido correctamente",
+            "Presionar el botón *ALLERGY* al modificar el pedido",
+            "Todas las anteriores",
           ],
+          correctIndex: 4,
+        },
+        {
+          text: "¿Cuál de nuestros Smoothies es Sin Lácteos sin modificarlo?",
+          choices: ["Incredible Hulk", "Acai Berry Smoothie", "Green Smoothie", "Wilshire Smoothie"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Cuál de estas NO es una tortilla que tenemos?",
+          choices: ["Trigo Integral", "Tomate y Albahaca", "Harina", "Espinaca"],
           correctIndex: 1,
         },
         {
-          text: "¿Qué platillo puede hacerse vegetariano SIN modificaciones?",
-          choices: [
-            "Ensalada China de Pollo",
-            "Sándwich Vegetariano",
-            "Protein Lovers Scramble",
-            "Pasta Signature",
-          ],
-          correctIndex: 1,
+          text: "¿Cuál de estos NO se ofrece como guarnición para un platillo principal?",
+          choices: ["Papas Fritas", "Kettle Chips", "Aros de Cebolla", "Papas de Desayuno"],
+          correctIndex: 2,
         },
         {
-          text: "¿Rachel's Kitchen es una instalación certificada libre de gluten?",
-          choices: [
-            "Sí, completamente libre de gluten",
-            "No - todos los alimentos se preparan en una cocina común",
-            "Solo algunas sucursales lo son",
-            "Solo el pan es sin gluten",
-          ],
-          correctIndex: 1,
+          text: "¿Cuál de estos NO está en un Smoked Turkey & Avocado?",
+          choices: ["Pavo", "Queso Suizo", "Queso Cheddar", "Aguacate"],
+          correctIndex: 2,
         },
         {
-          text: "Si un huésped quiere un menú sin gluten o vegano, ¿qué debes hacer?",
-          choices: [
-            "Adivinar qué es seguro",
-            "Dirigirlo a rachelskitchen.com/menu para filtrar por necesidad alimenticia",
-            "Decirle que no hay nada disponible",
-            "Solo ofrecer ensaladas",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Qué debes hacer si un huésped te informa de una alergia alimenticia?",
-          choices: [
-            "Ignorarla, la cocina lo resolverá",
-            "Escribirla en las notas del pedido y seleccionar \"ALLERGY\" bajo Kitchen Recall",
-            "Decirle que pida otra cosa",
-            "Solo decírselo al cocinero verbalmente",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Cuál es una modificación Keto para el Sándwich 440?",
-          choices: [
-            "Agregar pan extra",
-            "Lettuce wrap con una porción de ensalada verde mixta",
-            "Agregar una porción de papas fritas",
-            "No necesita modificación",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Qué alternativas de pan/wrap hay disponibles para huéspedes que evitan el trigo?",
-          choices: [
-            "Ninguna disponible",
-            "Pan Sin Gluten o Lettuce Wrap",
-            "Solo una porción más pequeña",
-            "Solo pan blanco",
-          ],
-          correctIndex: 1,
+          text: "¿Cuál de estos NO está en un Protein Lovers Scramble?",
+          choices: ["Huevo", "Tocino", "Queso de Cabra", "Pollo"],
+          correctIndex: 2,
         },
       ],
     }
@@ -719,63 +793,18 @@ Reading Tickets: extra ingredients appear listed below the original menu item on
 Closing Procedure: open the POS menu and select "Cash Drawers," then press "Close" on the correct POS. Count each bill and coin and enter the total, which should match the Expected Balance (starting cash plus cash received during the day). Once everything is counted, press "Done Counting," then "Close Drawer." Return to the main POS menu, select "Close Out Day," and follow the prompts: Capture Manually, Print Report, and End Day.`,
       questions: [
         {
-          text: "What should you ask every guest before checking out?",
-          choices: [
-            "Nothing, just complete the sale",
-            "If they have a Preferred Guest Account",
-            "For a tip",
-            "Their phone number only if paying by card",
-          ],
+          text: "How many points do you need to redeem a Bakery Item?",
+          choices: ["50", "100", "150", "75"],
           correctIndex: 1,
         },
         {
-          text: "How many points does a guest earn per dollar spent?",
-          choices: [
-            "1 point per dollar",
-            "5 points per dollar",
-            "10 points per dollar",
-            "0.5 points per dollar",
-          ],
-          correctIndex: 0,
-        },
-        {
-          text: "How many points are needed to redeem a Fresh Juice or Smoothie?",
-          choices: ["50 points", "100 points", "150 points", "300 points"],
+          text: "What can you redeem for 150 points?",
+          choices: ["Anything", "An Entree", "A Juice or Smoothie", "A Coffee"],
           correctIndex: 2,
         },
         {
-          text: "After how many months of inactivity do Preferred Guest points expire?",
-          choices: ["3 months", "6 months", "12 months", "They never expire"],
-          correctIndex: 1,
-        },
-        {
-          text: "What's the first step to process a refund?",
-          choices: [
-            "Call the guest's bank",
-            "Locate the order and select \"Update Check\"",
-            "Give cash from the register immediately",
-            "Delete the order",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "If you need to find a Pick-Up order that still needs payment, where do you look?",
-          choices: [
-            "The \"Open Orders\" tab under \"All Checks\"",
-            "The kitchen printer",
-            "Ask another employee",
-            "It can't be found once placed",
-          ],
-          correctIndex: 0,
-        },
-        {
-          text: "At closing, after counting all cash and coins, what should you press?",
-          choices: ["Nothing further is needed", "\"Done Counting\"", "\"Cancel\"", "\"Refund\""],
-          correctIndex: 1,
-        },
-        {
-          text: "What's the correct dining option for an order picked up by DoorDash or Uber Eats?",
-          choices: ["Eat In", "To-Go", "Rails", "Online Pick-Up"],
+          text: "If a Guest would like to use points to pay for a Caesar Salad, how many do they need?",
+          choices: ["200", "500", "300", "150"],
           correctIndex: 2,
         },
       ],
@@ -800,63 +829,18 @@ Lectura de Tickets: los ingredientes extra aparecen listados debajo del artícul
 Procedimiento de Cierre: abre el menú del POS y selecciona "Cash Drawers", luego presiona "Close" en el POS correcto. Cuenta cada billete y moneda e ingresa el total, que debe coincidir con el Saldo Esperado (efectivo inicial más el efectivo recibido durante el día). Una vez contado todo, presiona "Done Counting", luego "Close Drawer". Regresa al menú principal del POS, selecciona "Close Out Day" y sigue las indicaciones: Capture Manually, Print Report y End Day.`,
       questions: [
         {
-          text: "¿Qué debes preguntarle a cada huésped antes de cobrarle?",
-          choices: [
-            "Nada, solo completa la venta",
-            "Si tiene una Cuenta de Huésped Preferido",
-            "Por una propina",
-            "Su número de teléfono solo si paga con tarjeta",
-          ],
+          text: "¿Cuántos puntos necesitas para canjear un producto de panadería?",
+          choices: ["50", "100", "150", "75"],
           correctIndex: 1,
         },
         {
-          text: "¿Cuántos puntos gana un huésped por cada dólar gastado?",
-          choices: [
-            "1 punto por dólar",
-            "5 puntos por dólar",
-            "10 puntos por dólar",
-            "0.5 puntos por dólar",
-          ],
-          correctIndex: 0,
-        },
-        {
-          text: "¿Cuántos puntos se necesitan para canjear un Jugo Fresco o Smoothie?",
-          choices: ["50 puntos", "100 puntos", "150 puntos", "300 puntos"],
+          text: "¿Qué puedes canjear por 150 puntos?",
+          choices: ["Cualquier cosa", "Un platillo principal", "Un jugo o smoothie", "Un café"],
           correctIndex: 2,
         },
         {
-          text: "¿Después de cuántos meses de inactividad expiran los puntos de Huésped Preferido?",
-          choices: ["3 meses", "6 meses", "12 meses", "Nunca expiran"],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Cuál es el primer paso para procesar un reembolso?",
-          choices: [
-            "Llamar al banco del huésped",
-            "Localizar el pedido y seleccionar \"Update Check\"",
-            "Dar efectivo de la caja de inmediato",
-            "Eliminar el pedido",
-          ],
-          correctIndex: 1,
-        },
-        {
-          text: "Si necesitas encontrar un pedido Pick-Up que aún necesita pago, ¿dónde buscas?",
-          choices: [
-            "La pestaña \"Open Orders\" bajo \"All Checks\"",
-            "La impresora de cocina",
-            "Preguntarle a otro empleado",
-            "No se puede encontrar una vez realizado",
-          ],
-          correctIndex: 0,
-        },
-        {
-          text: "Al cerrar, después de contar todo el efectivo y monedas, ¿qué debes presionar?",
-          choices: ["No se necesita nada más", "\"Done Counting\"", "\"Cancel\"", "\"Refund\""],
-          correctIndex: 1,
-        },
-        {
-          text: "¿Cuál es la opción de comida correcta para un pedido recogido por DoorDash o Uber Eats?",
-          choices: ["Eat In", "To-Go", "Rails", "Online Pick-Up"],
+          text: "Si un huésped quiere usar puntos para pagar una Ensalada César, ¿cuántos necesita?",
+          choices: ["200", "500", "300", "150"],
           correctIndex: 2,
         },
       ],
@@ -1596,6 +1580,398 @@ Estadísticas de EZ Cater: EZ Cater rastrea métricas operativas para cada ubica
             "Solo una foto del recibo",
           ],
           correctIndex: 1,
+        },
+      ],
+    }
+  );
+
+  await upsertModule(
+    "Juices & Smoothies",
+    "FOH",
+    {
+      readingContent: `Popeye's Secret (16 oz): 2 oz Beet, 1/2 Apple, 1 oz Parsley, 2 oz Spinach, 4 halved celery stalks, 4-5 Carrots.
+
+Energizer (16 oz): 2 oz Beet, 1/2 oz Ginger, 1/4 Lemon, 1/2 Apple, 4-5 Carrots.
+
+Sweet Greens (16 oz): 1 Apple, 1/2 oz Ginger, 1/4 Lemon, 2 oz Spinach, 4 Kale leaves, 6-7 halved celery stalks, 1/2 Cucumber — that's 7 ingredients.
+
+Immune Booster (16 oz): 1 Apple, 1/4 Lemon, 2 Fennel stalks, 4 Kale leaves, 6-7 Carrots.
+
+Carrot (16 oz): 6-7 Carrots — just 1 ingredient. Watermelon (16 oz): 28 oz Watermelon — also just 1 ingredient. Larger (24 oz) portions use proportionally more of each ingredient — see the recipe cards for exact amounts.
+
+Tip: adding beet first helps preserve the color of the beets before the following juices are made. Put ingredients in order as listed — adding ginger and lemon right after the first ingredient keeps them from flying out of the machine. Add carrots and cucumber last, so the final volume measures correctly.
+
+Create Your Own Juice: guests choose a base (Pineapple, Apple, Cucumber, or Carrot) and up to 4 add-in ingredients (Cayenne Pepper, Parsley, Spinach, Ginger, Fennel, Kale, Lemon, Celery, Beet, or more Pineapple/Apple/Cucumber/Carrot). Use the same portion size as our other juices, and top off with more of the base ingredient to complete the portion.
+
+Smoothies: our smoothies can be made Dairy Free by leaving out the Non-Fat Frozen Yogurt, substituting Coconut Milk, or substituting Almond Milk — any of these works. The Green Smoothie is Dairy Free without any modification. Watch for the one ingredient that doesn't belong: a Hawaiian Bliss has no Peach in it, and a Sunrise Smoothie has no Pineapple Juice in it.
+
+Keeping the Juicer Clean: the juicer should be cleaned every 4 hours during normal use. To clean it: empty the waste, clear the basket, take the parts back to get washed, then reassemble.
+
+Ingredient Order Matters: always add ingredients to the blender in the order listed on the recipe card — this keeps the blender from stalling.`,
+      questions: [
+        {
+          text: "How many ingredients come in the Sweet Greens?",
+          choices: ["8", "7", "9", "5"],
+          correctIndex: 1,
+        },
+        {
+          text: "Which ingredient does not belong in the energizer?",
+          choices: ["Beet", "Apple", "Carrot", "Spinach", "Lemon", "Ginger"],
+          correctIndex: 3,
+        },
+        {
+          text: "How many ingredients does both the Watermelon and Carrot Juice each have?",
+          choices: ["1", "2", "3", "4"],
+          correctIndex: 0,
+        },
+        {
+          text: "Why should we add beet first when making juices?",
+          choices: [
+            "To taste better",
+            "To preserve the color of the beets",
+            "To clean the juicer",
+            "To measure correct volume",
+            "Beet shouldn't be added first",
+          ],
+          correctIndex: 1,
+        },
+        {
+          text: "When should ginger and lemon be added to prevent it from flying out of the machine when juicing?",
+          choices: ["First", "Last", "After the first ingredient", "As close to the middle as possible", "Don't use them"],
+          correctIndex: 2,
+        },
+        {
+          text: "Which ingredient(s) should you juice last to have the correct volume measured?",
+          choices: ["Apple & Beet", "Ginger & Lemon", "Carrot & Cucumber", "Spinach & Kale", "Celery"],
+          correctIndex: 2,
+        },
+        {
+          text: "For a Create Your Own Juice, what is the correct portion sizing for each ingredient?",
+          choices: ["1 oz", "Use an equal portion size of each ingredient", "Use the same portion size as other juices", "Eyeball each ingredient portion size"],
+          correctIndex: 2,
+        },
+        {
+          text: "How often should the juicer be cleaned during normal usage?",
+          choices: ["Every 6 hours", "At closing", "At opening", "Every 4 hours"],
+          correctIndex: 3,
+        },
+        {
+          text: "Which ingredient does not belong in the Green Smoothie?",
+          choices: ["Coconut Milk", "Non-Fat Frozen Yogurt", "Honey", "Spinach", "Pineapple", "Banana"],
+          correctIndex: 1,
+        },
+        {
+          text: "Which ingredient does not belong in the Hawaiian Bliss?",
+          choices: ["Pineapple Juice", "Pineapple", "Banana", "Peach", "Coconut", "Non-Fat Frozen Yogurt"],
+          correctIndex: 3,
+        },
+        {
+          text: "What ingredient does not belong in the Sunrise Smoothie?",
+          choices: ["Pineapple Juice", "Strawberry", "Banana", "Orange Juice", "Apple Juice"],
+          correctIndex: 0,
+        },
+      ],
+    },
+    {
+      readingContent: `Popeye's Secret (16 oz): 2 oz de Betabel, 1/2 Manzana, 1 oz de Perejil, 2 oz de Espinaca, 4 tallos de apio partidos a la mitad, 4-5 Zanahorias.
+
+Energizer (16 oz): 2 oz de Betabel, 1/2 oz de Jengibre, 1/4 de Limón, 1/2 Manzana, 4-5 Zanahorias.
+
+Sweet Greens (16 oz): 1 Manzana, 1/2 oz de Jengibre, 1/4 de Limón, 2 oz de Espinaca, 4 hojas de Kale, 6-7 tallos de apio partidos a la mitad, 1/2 Pepino — eso son 7 ingredientes.
+
+Immune Booster (16 oz): 1 Manzana, 1/4 de Limón, 2 tallos de Hinojo, 4 hojas de Kale, 6-7 Zanahorias.
+
+Carrot (16 oz): 6-7 Zanahorias — solo 1 ingrediente. Watermelon (16 oz): 28 oz de Sandía — también solo 1 ingrediente. Las porciones más grandes (24 oz) usan proporcionalmente más de cada ingrediente — consulta las tarjetas de recetas para las cantidades exactas.
+
+Consejo: agregar el betabel primero ayuda a preservar su color antes de hacer los siguientes jugos. Coloca los ingredientes en el orden indicado — agregar jengibre y limón justo después del primer ingrediente evita que salgan volando de la máquina. Agrega la zanahoria y el pepino al final, para que el volumen final se mida correctamente.
+
+Crea Tu Propio Jugo: los huéspedes eligen una base (Piña, Manzana, Pepino o Zanahoria) y hasta 4 ingredientes adicionales (Pimienta Cayena, Perejil, Espinaca, Jengibre, Hinojo, Kale, Limón, Apio, Betabel, o más Piña/Manzana/Pepino/Zanahoria). Usa el mismo tamaño de porción que nuestros otros jugos, y completa la porción con más del ingrediente base.
+
+Smoothies: nuestros smoothies pueden hacerse Sin Lácteos omitiendo el Yogur Congelado Sin Grasa, sustituyendo con Leche de Coco, o sustituyendo con Leche de Almendra — cualquiera de estas opciones funciona. El Green Smoothie es Sin Lácteos sin necesidad de modificarlo. Ten cuidado con el ingrediente que no pertenece: el Hawaiian Bliss no lleva Durazno, y el Sunrise Smoothie no lleva Jugo de Piña.
+
+Mantener el Extractor Limpio: el extractor de jugos debe limpiarse cada 4 horas durante el uso normal. Para limpiarlo: vacía los desechos, retira la canasta, lleva las piezas para que las laven, y luego vuelve a armarlo.
+
+El Orden de los Ingredientes Importa: siempre agrega los ingredientes a la licuadora en el orden indicado en la tarjeta de receta — esto evita que la licuadora se atasque.`,
+      questions: [
+        {
+          text: "¿Cuántos ingredientes lleva el Sweet Greens?",
+          choices: ["8", "7", "9", "5"],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Qué ingrediente no pertenece al Energizer?",
+          choices: ["Betabel", "Manzana", "Zanahoria", "Espinaca", "Limón", "Jengibre"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Cuántos ingredientes lleva cada uno, el Watermelon y el Carrot Juice?",
+          choices: ["1", "2", "3", "4"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Por qué debemos agregar el betabel primero al hacer jugos?",
+          choices: [
+            "Para que sepa mejor",
+            "Para preservar el color del betabel",
+            "Para limpiar el extractor",
+            "Para medir el volumen correcto",
+            "El betabel no debe agregarse primero",
+          ],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Cuándo se deben agregar el jengibre y el limón para evitar que salgan volando de la máquina al extraer el jugo?",
+          choices: ["Primero", "Al final", "Después del primer ingrediente", "Lo más cerca posible de la mitad", "No se deben usar"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Qué ingrediente(s) se deben extraer al final para medir el volumen correcto?",
+          choices: ["Manzana y Betabel", "Jengibre y Limón", "Zanahoria y Pepino", "Espinaca y Kale", "Apio"],
+          correctIndex: 2,
+        },
+        {
+          text: "Para Crea Tu Propio Jugo, ¿cuál es el tamaño de porción correcto para cada ingrediente?",
+          choices: ["1 oz", "Usar una porción igual de cada ingrediente", "Usar el mismo tamaño de porción que otros jugos", "Calcular a ojo cada porción"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Con qué frecuencia se debe limpiar el extractor durante el uso normal?",
+          choices: ["Cada 6 horas", "Al cerrar", "Al abrir", "Cada 4 horas"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Qué ingrediente no pertenece al Green Smoothie?",
+          choices: ["Leche de Coco", "Yogur Congelado Sin Grasa", "Miel", "Espinaca", "Piña", "Plátano"],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Qué ingrediente no pertenece al Hawaiian Bliss?",
+          choices: ["Jugo de Piña", "Piña", "Plátano", "Durazno", "Coco", "Yogur Congelado Sin Grasa"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Qué ingrediente no pertenece al Sunrise Smoothie?",
+          choices: ["Jugo de Piña", "Fresa", "Plátano", "Jugo de Naranja", "Jugo de Manzana"],
+          correctIndex: 0,
+        },
+      ],
+    }
+  );
+
+  await upsertModule(
+    "Recap",
+    "FOH",
+    {
+      readingContent: `This is a cumulative review of everything covered across your FOH training so far — food safety, guest service, the menu, dietary restrictions, the POS, and juices & smoothies. Nothing new here, just a chance to show what's stuck.`,
+      questions: [
+        {
+          text: "Sanitizer water should be changed every __ hours.",
+          choices: ["3", "2", "4", "6"],
+          correctIndex: 2,
+        },
+        {
+          text: "Which of the following is gluten free without modifying?",
+          choices: ["Grilled Vegetable & Chicken Salad", "Chinese Chicken Salad", "Vegetarian Sandwich", "Chicken Caesar Wrap"],
+          correctIndex: 0,
+        },
+        {
+          text: "What can 50 Preferred Guest points redeem?",
+          choices: ["Medium Drink", "Large Drink", "Bakery Item", "Any Entree"],
+          correctIndex: 0,
+        },
+        {
+          text: "Which ingredient is NOT in the Sweet Greens?",
+          choices: ["Apple", "Kale", "Parsley", "Celery"],
+          correctIndex: 2,
+        },
+        {
+          text: "How can we make our smoothies Dairy Free?",
+          choices: ["No Frozen Non-Fat Yogurt", "Sub Coconut Milk", "Sub Almond Milk", "All of the above"],
+          correctIndex: 3,
+        },
+        {
+          text: "How much Kale should go in a Large Create Your Own?",
+          choices: ["4 leaves", "7 leaves", "5 leaves", "8 leaves"],
+          correctIndex: 2,
+        },
+        {
+          text: "How often should you wash your hands?",
+          choices: [
+            "At the start of your shift",
+            "After cleaning",
+            "When changing stations",
+            "Coming back from the bathroom",
+            "After touching your face/hair",
+            "All of the above",
+          ],
+          correctIndex: 5,
+        },
+        {
+          text: "Which of these should you NOT have while working?",
+          choices: ["A friendly approachable attitude", "Long nails", "Teamwork", "Good communication"],
+          correctIndex: 1,
+        },
+        {
+          text: "After how many minutes should you follow up with a table/guest?",
+          choices: ["5-7", "10", "You don't need to", "2-3"],
+          correctIndex: 3,
+        },
+        {
+          text: "What should you do when a guest walks in?",
+          choices: [
+            "Wait for them to come to the register",
+            "Welcome them with \"Hello, welcome to Rachel's Kitchen\"",
+            "Smile and wave",
+            "Welcome them with \"Hey, what's up\"",
+          ],
+          correctIndex: 1,
+        },
+        {
+          text: "Why is the order of ingredients important for making a smoothie?",
+          choices: ["The order changes the flavor", "It's not important", "It keeps the blender from stalling", "The order changes the color"],
+          correctIndex: 2,
+        },
+        {
+          text: "What kind of rag do we use to clean tables?",
+          choices: ["Any used rag from the kitchen", "A clean and properly sanitized rag", "A dry rag", "Any rag we can find"],
+          correctIndex: 1,
+        },
+        {
+          text: "Can items be placed on the floor of the walk in?",
+          choices: ["Yes", "No"],
+          correctIndex: 1,
+        },
+        {
+          text: "When handing out a take out order, you should repeat the order back to the guest.",
+          choices: ["True", "False"],
+          correctIndex: 0,
+        },
+        {
+          text: "How do you clean out the juicer?",
+          choices: [
+            "Empty waste, run water through it",
+            "Run water through the juicer until the water runs clear",
+            "Empty waste, clear basket, take parts back to get washed, reassemble",
+            "Empty waste, clear pulp from the basket",
+          ],
+          correctIndex: 2,
+        },
+        {
+          text: "What kind of order is a \"Rails\" order?",
+          choices: ["Placed on our website", "Placed on the phone", "A 3rd party order (e.g. DoorDash, Uber Eats)", "Placed in store"],
+          correctIndex: 2,
+        },
+        {
+          text: "Hot food must be kept at or above __, and cold foods must be kept at or below __.",
+          choices: ["140° F and 42° F", "150° F and 33° F", "135° F and 41° F", "145° F and 38° F"],
+          correctIndex: 2,
+        },
+      ],
+    },
+    {
+      readingContent: `Este es un repaso acumulativo de todo lo cubierto en tu capacitación de FOH hasta ahora — seguridad alimenticia, servicio al cliente, el menú, restricciones alimenticias, el POS y jugos y smoothies. Nada nuevo aquí, solo una oportunidad de demostrar lo que se te quedó.`,
+      questions: [
+        {
+          text: "El agua del sanitizante debe cambiarse cada __ horas.",
+          choices: ["3", "2", "4", "6"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Cuál de los siguientes es sin gluten sin modificarlo?",
+          choices: ["Grilled Vegetable & Chicken Salad", "Ensalada China de Pollo", "Sándwich Vegetariano", "Chicken Caesar Wrap"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Qué se puede canjear con 50 puntos de Huésped Preferido?",
+          choices: ["Bebida Mediana", "Bebida Grande", "Producto de Panadería", "Cualquier Platillo Principal"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Qué ingrediente NO está en el Sweet Greens?",
+          choices: ["Manzana", "Kale", "Perejil", "Apio"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Cómo podemos hacer nuestros smoothies Sin Lácteos?",
+          choices: ["Sin Yogur Congelado Sin Grasa", "Sustituir con Leche de Coco", "Sustituir con Leche de Almendra", "Todas las anteriores"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Cuánto Kale lleva un Create Your Own grande?",
+          choices: ["4 hojas", "7 hojas", "5 hojas", "8 hojas"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Con qué frecuencia debes lavarte las manos?",
+          choices: [
+            "Al inicio de tu turno",
+            "Después de limpiar",
+            "Al cambiar de estación",
+            "Al regresar del baño",
+            "Después de tocarte la cara/cabello",
+            "Todas las anteriores",
+          ],
+          correctIndex: 5,
+        },
+        {
+          text: "¿Cuál de estos NO debes tener mientras trabajas?",
+          choices: ["Una actitud amigable y accesible", "Uñas largas", "Trabajo en equipo", "Buena comunicación"],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Después de cuántos minutos debes dar seguimiento a una mesa/huésped?",
+          choices: ["5-7", "10", "No es necesario", "2-3"],
+          correctIndex: 3,
+        },
+        {
+          text: "¿Qué debes hacer cuando un huésped entra?",
+          choices: [
+            "Esperar a que se acerque a la caja",
+            "Darle la bienvenida con \"Hola, bienvenido a Rachel's Kitchen\"",
+            "Sonreír y saludar con la mano",
+            "Darle la bienvenida con \"Hey, ¿qué onda?\"",
+          ],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Por qué es importante el orden de los ingredientes al hacer un smoothie?",
+          choices: ["El orden cambia el sabor", "No es importante", "Evita que la licuadora se atasque", "El orden cambia el color"],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Qué tipo de paño usamos para limpiar las mesas?",
+          choices: ["Cualquier paño usado de la cocina", "Un paño limpio y debidamente sanitizado", "Un paño seco", "Cualquier paño que encontremos"],
+          correctIndex: 1,
+        },
+        {
+          text: "¿Se pueden colocar artículos en el piso del walk-in?",
+          choices: ["Sí", "No"],
+          correctIndex: 1,
+        },
+        {
+          text: "Al entregar un pedido para llevar, debes repetirle el pedido al huésped.",
+          choices: ["Verdadero", "Falso"],
+          correctIndex: 0,
+        },
+        {
+          text: "¿Cómo se limpia el extractor de jugos?",
+          choices: [
+            "Vaciar los desechos, pasar agua por él",
+            "Pasar agua por el extractor hasta que salga clara",
+            "Vaciar los desechos, retirar la canasta, llevar las piezas para que las laven, volver a armarlo",
+            "Vaciar los desechos, quitar la pulpa de la canasta",
+          ],
+          correctIndex: 2,
+        },
+        {
+          text: "¿Qué tipo de pedido es un pedido \"Rails\"?",
+          choices: ["Hecho en nuestro sitio web", "Hecho por teléfono", "Un pedido de un tercero (ej. DoorDash, Uber Eats)", "Hecho en la tienda"],
+          correctIndex: 2,
+        },
+        {
+          text: "La comida caliente debe mantenerse a o por encima de __, y la comida fría debe mantenerse a o por debajo de __.",
+          choices: ["140° F y 42° F", "150° F y 33° F", "135° F y 41° F", "145° F y 38° F"],
+          correctIndex: 2,
         },
       ],
     }
