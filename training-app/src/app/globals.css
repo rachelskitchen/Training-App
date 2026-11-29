@@ -24,3 +24,14 @@ body {
   color: var(--foreground);
   font-family: var(--font-rubik), Arial, Helvetica, sans-serif;
 }
+
+/* iOS Safari can swallow a tap on a link that wraps multiple text
+   nodes, treating it as the start of a text selection/callout gesture
+   instead of a tap. This disables that gesture on links so taps always
+   register as navigation. */
+a {
+  -webkit-touch-callout: none;
+  -webkit-user-select: none;
+  user-select: none;
+  touch-action: manipulation;
+}
