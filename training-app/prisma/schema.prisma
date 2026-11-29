@@ -3,8 +3,9 @@ generator client {
 }
 
 datasource db {
-  provider = "postgresql"
-  url      = env("DATABASE_URL")
+  provider  = "postgresql"
+  url       = env("DATABASE_URL")
+  directUrl = env("DIRECT_URL")
 }
 
 enum Role {
@@ -32,9 +33,11 @@ model Employee {
 }
 
 model TrainingModule {
-  id        String             @id @default(cuid())
+  id        String          @id @default(cuid())
   title     String
-  createdAt DateTime           @default(now())
+  category  String          @default("General")
+  order     Int             @default(0)
+  createdAt DateTime        @default(now())
   content   ModuleContent[]
   attempts  Attempt[]
 }

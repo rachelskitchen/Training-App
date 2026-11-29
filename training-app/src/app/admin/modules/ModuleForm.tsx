@@ -16,12 +16,17 @@ function emptyLanguageDraft(): LanguageDraft {
   return { videoUrl: "", questions: [emptyQuestion()] };
 }
 
-export function ModuleForm() {
+export function ModuleForm({
+  existingCategories,
+}: {
+  existingCategories: string[];
+}) {
   const [state, formAction, pending] = useActionState(
     createModule,
     initialState
   );
   const [title, setTitle] = useState("");
+  const [category, setCategory] = useState("");
   const [en, setEn] = useState<LanguageDraft>(emptyLanguageDraft());
   const [es, setEs] = useState<LanguageDraft>(emptyLanguageDraft());
   const [tab, setTab] = useState<"EN" | "ES">("EN");
@@ -32,6 +37,7 @@ export function ModuleForm() {
   useEffect(() => {
     if (state.success) {
       setTitle("");
+      setCategory("");
       setEn(emptyLanguageDraft());
       setEs(emptyLanguageDraft());
       setTab("EN");
@@ -54,6 +60,23 @@ export function ModuleForm() {
           required
           className="rounded-lg border border-gray-300 px-3 py-2"
         />
+      </label>
+
+      <label className="flex flex-col gap-1 text-sm">
+        Category
+        <input
+          value={category}
+          onChange={(e) => setCategory(e.target.value)}
+          name="category"
+          list="existing-categories"
+          placeholder="e.g. Onboarding, FOH"
+          className="rounded-lg border border-gray-300 px-3 py-2"
+        />
+        <datalist id="existing-categories">
+          {existingCategories.map((c) => (
+            <option key={c} value={c} />
+          ))}
+        </datalist>
       </label>
 
       <div className="flex gap-2">

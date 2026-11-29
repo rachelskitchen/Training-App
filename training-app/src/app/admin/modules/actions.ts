@@ -53,6 +53,8 @@ export async function createModule(
     return { error: "Give the module a title." };
   }
 
+  const category = String(formData.get("category") ?? "").trim() || "General";
+
   let en: LanguageContentInput;
   let es: LanguageContentInput;
   try {
@@ -70,6 +72,7 @@ export async function createModule(
   await prisma.trainingModule.create({
     data: {
       title,
+      category,
       content: {
         create: [
           {
