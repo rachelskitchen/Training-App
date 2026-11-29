@@ -20,7 +20,10 @@ export default async function TrainingDetailPage({
     prisma.trainingModule.findUnique({ where: { id } }),
     prisma.moduleContent.findUnique({
       where: { moduleId_language: { moduleId: id, language } },
-      include: { questions: { orderBy: { order: "asc" } } },
+      include: {
+        questions: { orderBy: { order: "asc" } },
+        videos: { orderBy: { order: "asc" } },
+      },
     }),
     prisma.attempt.findMany({ where: { employeeId: employee.id, moduleId: id } }),
   ]);
@@ -46,8 +49,11 @@ export default async function TrainingDetailPage({
 
       <QuizPlayer
         moduleId={module.id}
-        embedUrl={toEmbedUrl(content.videoUrl)}
-        videoUrl={content.videoUrl}
+        videos={content.videos.map((v) => ({
+          label: v.label,
+          url: v.url,
+          embedUrl: toEmbedUrl(v.url),
+        }))}
         questions={questions}
         passedAlready={attempts.some((a) => a.passed)}
       />

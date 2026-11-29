@@ -3,7 +3,7 @@ import { ModuleForm } from "./ModuleForm";
 
 export default async function ModulesPage() {
   const modules = await prisma.trainingModule.findMany({
-    include: { content: { include: { questions: true } } },
+    include: { content: { include: { questions: true, videos: true } } },
     orderBy: [{ category: "asc" }, { order: "asc" }, { createdAt: "asc" }],
   });
 
@@ -38,7 +38,7 @@ export default async function ModulesPage() {
                     {m.content
                       .map(
                         (c) =>
-                          `${c.language === "EN" ? "English" : "Spanish"}: ${c.questions.length} question(s)`
+                          `${c.language === "EN" ? "English" : "Spanish"}: ${c.videos.length} video(s), ${c.questions.length} question(s)`
                       )
                       .join(" · ")}
                   </p>

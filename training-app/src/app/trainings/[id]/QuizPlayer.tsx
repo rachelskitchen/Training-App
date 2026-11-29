@@ -9,16 +9,20 @@ type Question = {
   choices: string[];
 };
 
+type Video = {
+  label: string;
+  url: string;
+  embedUrl: string | null;
+};
+
 export function QuizPlayer({
   moduleId,
-  embedUrl,
-  videoUrl,
+  videos,
   questions,
   passedAlready,
 }: {
   moduleId: string;
-  embedUrl: string | null;
-  videoUrl: string;
+  videos: Video[];
   questions: Question[];
   passedAlready: boolean;
 }) {
@@ -42,25 +46,34 @@ export function QuizPlayer({
 
   return (
     <div className="flex flex-col gap-6 p-4">
-      {embedUrl ? (
-        <div className="aspect-video w-full overflow-hidden rounded-xl bg-black">
-          <iframe
-            src={embedUrl}
-            className="h-full w-full"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowFullScreen
-          />
-        </div>
-      ) : (
-        <a
-          href={videoUrl}
-          target="_blank"
-          rel="noreferrer"
-          className="rounded-xl border border-gray-300 px-4 py-3 text-center text-sm text-brand"
-        >
-          Watch the training video
-        </a>
-      )}
+      <div className="flex flex-col gap-4">
+        {videos.map((video, i) => (
+          <div key={i} className="flex flex-col gap-1">
+            {videos.length > 1 && (
+              <p className="text-sm font-medium text-gray-700">{video.label}</p>
+            )}
+            {video.embedUrl ? (
+              <div className="aspect-video w-full overflow-hidden rounded-xl bg-black">
+                <iframe
+                  src={video.embedUrl}
+                  className="h-full w-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            ) : (
+              <a
+                href={video.url}
+                target="_blank"
+                rel="noreferrer"
+                className="rounded-xl border border-gray-300 px-4 py-3 text-center text-sm text-brand"
+              >
+                Watch: {video.label}
+              </a>
+            )}
+          </div>
+        ))}
+      </div>
 
       {passedAlready && !result && (
         <p className="rounded-lg bg-green-50 px-4 py-2 text-sm text-green-700">

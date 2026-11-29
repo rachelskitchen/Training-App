@@ -10,8 +10,13 @@ export type QuestionInput = {
   correctIndex: number;
 };
 
+export type VideoInput = {
+  label: string;
+  url: string;
+};
+
 export type LanguageContentInput = {
-  videoUrl: string;
+  videos: VideoInput[];
   questions: QuestionInput[];
 };
 
@@ -21,8 +26,9 @@ function validateLanguageContent(
   label: string,
   content: LanguageContentInput
 ): string | null {
-  if (!content.videoUrl.trim()) {
-    return `${label}: a video link is required.`;
+  const videos = content.videos.filter((v) => v.url.trim().length > 0);
+  if (videos.length === 0) {
+    return `${label}: add at least one video link.`;
   }
   if (content.questions.length === 0) {
     return `${label}: add at least one quiz question.`;
@@ -69,6 +75,16 @@ export async function createModule(
   const esError = validateLanguageContent("Spanish", es);
   if (esError) return { error: esError };
 
+  function videosToCreate(videos: VideoInput[]) {
+    return videos
+      .filter((v) => v.url.trim().length > 0)
+      .map((v, order) => ({
+        label: v.label.trim() || `Video ${order + 1}`,
+        url: v.url.trim(),
+        order,
+      }));
+  }
+
   await prisma.trainingModule.create({
     data: {
       title,
@@ -77,7 +93,7 @@ export async function createModule(
         create: [
           {
             language: "EN",
-            videoUrl: en.videoUrl.trim(),
+            videos: { create: videosToCreate(en.videos) },
             questions: {
               create: en.questions.map((q, order) => ({
                 text: q.text.trim(),
@@ -89,7 +105,7 @@ export async function createModule(
           },
           {
             language: "ES",
-            videoUrl: es.videoUrl.trim(),
+            videos: { create: videosToCreate(es.videos) },
             questions: {
               create: es.questions.map((q, order) => ({
                 text: q.text.trim(),

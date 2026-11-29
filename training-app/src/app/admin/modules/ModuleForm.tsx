@@ -7,13 +7,14 @@ import {
   emptyQuestion,
   type QuestionDraft,
 } from "./QuestionsEditor";
+import { VideosEditor, emptyVideo, type VideoDraft } from "./VideosEditor";
 
 const initialState: ModuleFormState = {};
 
-type LanguageDraft = { videoUrl: string; questions: QuestionDraft[] };
+type LanguageDraft = { videos: VideoDraft[]; questions: QuestionDraft[] };
 
 function emptyLanguageDraft(): LanguageDraft {
-  return { videoUrl: "", questions: [emptyQuestion()] };
+  return { videos: [emptyVideo()], questions: [emptyQuestion()] };
 }
 
 export function ModuleForm({
@@ -96,15 +97,13 @@ export function ModuleForm({
         ))}
       </div>
 
-      <label className="flex flex-col gap-1 text-sm">
-        {tab === "EN" ? "English" : "Spanish"} video link
-        <input
-          value={active.videoUrl}
-          onChange={(e) => setActive({ ...active, videoUrl: e.target.value })}
-          placeholder="https://youtu.be/..."
-          className="rounded-lg border border-gray-300 px-3 py-2"
+      <div className="flex flex-col gap-1 text-sm">
+        {tab === "EN" ? "English" : "Spanish"} videos
+        <VideosEditor
+          videos={active.videos}
+          onChange={(videos) => setActive({ ...active, videos })}
         />
-      </label>
+      </div>
 
       <QuestionsEditor
         questions={active.questions}

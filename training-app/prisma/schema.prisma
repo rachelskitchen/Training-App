@@ -52,10 +52,19 @@ model ModuleContent {
   module    TrainingModule @relation(fields: [moduleId], references: [id], onDelete: Cascade)
   moduleId  String
   language  Language
-  videoUrl  String
+  videos    Video[]
   questions Question[]
 
   @@unique([moduleId, language])
+}
+
+model Video {
+  id        String        @id @default(cuid())
+  content   ModuleContent @relation(fields: [contentId], references: [id], onDelete: Cascade)
+  contentId String
+  label     String
+  url       String
+  order     Int           @default(0)
 }
 
 model Question {
