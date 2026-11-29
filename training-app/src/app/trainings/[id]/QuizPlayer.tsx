@@ -48,28 +48,54 @@ export function QuizPlayer({
     setResult(null);
   }
 
+  const paragraphs = readingContent
+    ? readingContent.split(/\n\s*\n/).map((p) => p.trim())
+    : [];
+  const pairedWithImages = images.length > 0 && images.length === paragraphs.length;
+
   return (
     <div className="flex flex-col gap-6 p-4">
-      {images.length > 0 && (
-        <div className="flex flex-col gap-3">
-          {images.map((url, i) => (
-            // eslint-disable-next-line @next/next/no-img-element
-            <img
+      {pairedWithImages ? (
+        <div className="flex flex-col gap-5">
+          {paragraphs.map((paragraph, i) => (
+            <div
               key={i}
-              src={url}
-              alt=""
-              className="w-full rounded-xl border border-gray-200"
-            />
+              className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4"
+            >
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={images[i]}
+                alt=""
+                className="w-full rounded-lg"
+              />
+              <p className="text-sm leading-relaxed text-gray-700">{paragraph}</p>
+            </div>
           ))}
         </div>
-      )}
+      ) : (
+        <>
+          {images.length > 0 && (
+            <div className="flex flex-col gap-3">
+              {images.map((url, i) => (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img
+                  key={i}
+                  src={url}
+                  alt=""
+                  className="w-full rounded-xl border border-gray-200"
+                />
+              ))}
+            </div>
+          )}
 
-      {readingContent && (
-        <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
-          {readingContent.split(/\n\s*\n/).map((paragraph, i) => (
-            <p key={i}>{paragraph.trim()}</p>
-          ))}
-        </div>
+          {readingContent && (
+            <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
+              {paragraphs.map((paragraph, i) => (
+                <p key={i}>{paragraph}</p>
+              ))}
+            </div>
+          )}
+        </>
       )}
 
       <div className="flex flex-col gap-4">
