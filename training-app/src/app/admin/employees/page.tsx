@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { EmployeeForm } from "./EmployeeForm";
+import { ResetPinForm } from "./ResetPinForm";
 
 export default async function EmployeesPage() {
   const [restaurants, employees] = await Promise.all([
@@ -24,6 +25,7 @@ export default async function EmployeesPage() {
                 <th className="px-3 py-2">Email</th>
                 <th className="px-3 py-2">Restaurant</th>
                 <th className="px-3 py-2">Role</th>
+                <th className="px-3 py-2">PIN</th>
               </tr>
             </thead>
             <tbody>
@@ -33,6 +35,9 @@ export default async function EmployeesPage() {
                   <td className="px-3 py-2">{e.email}</td>
                   <td className="px-3 py-2">{e.restaurant.name}</td>
                   <td className="px-3 py-2">{e.role}</td>
+                  <td className="px-3 py-2">
+                    <ResetPinForm employeeId={e.id} />
+                  </td>
                 </tr>
               ))}
             </tbody>

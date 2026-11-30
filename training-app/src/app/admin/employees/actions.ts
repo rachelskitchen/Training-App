@@ -46,3 +46,25 @@ export async function createEmployee(
   revalidatePath("/admin/employees");
   return { success: true };
 }
+
+export async function resetPin(
+  _prevState: EmployeeFormState,
+  formData: FormData
+): Promise<EmployeeFormState> {
+  await requireAdmin();
+
+  const employeeId = String(formData.get("employeeId") ?? "");
+  const pin = String(formData.get("pin") ?? "").trim();
+
+  if (!/^\d{4,6}$/.test(pin)) {
+    return { error: "PIN must be 4–6 digits." };
+  }
+
+  await prisma.employee.update({
+    where: { id: employeeId },
+    data: { pinHash: await hashPin(pin) },
+  });
+
+  revalidatePath("/admin/employees");
+  return { success: true };
+}
