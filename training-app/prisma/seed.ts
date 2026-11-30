@@ -73,18 +73,20 @@ async function main() {
     }),
   ]);
 
+  // Only sets a PIN for a brand-new admin account — never overwrites an
+  // existing one, so re-seeding can't reset someone's real PIN. Set
+  // SEED_ADMIN_PIN in your own .env to pick the PIN for a first-time setup.
   await prisma.employee.upsert({
     where: { email: "kentasaki@rachelskitchen.com" },
     update: {
       name: "Kent Asaki",
-      pinHash: await bcrypt.hash("7698", 10),
       role: "ADMIN",
       restaurantId: trails.id,
     },
     create: {
       name: "Kent Asaki",
       email: "kentasaki@rachelskitchen.com",
-      pinHash: await bcrypt.hash("7698", 10),
+      pinHash: await bcrypt.hash(process.env.SEED_ADMIN_PIN ?? "0000", 10),
       role: "ADMIN",
       restaurantId: trails.id,
     },
@@ -1979,7 +1981,7 @@ El Orden de los Ingredientes Importa: siempre agrega los ingredientes a la licua
 
   console.log("Seed complete.");
   console.log("Restaurants: Trails, Centennial");
-  console.log("Admin login: kentasaki@rachelskitchen.com / PIN 7698");
+  console.log("Admin login: kentasaki@rachelskitchen.com (PIN only set on first-time creation — see SEED_ADMIN_PIN)");
 }
 
 main()
