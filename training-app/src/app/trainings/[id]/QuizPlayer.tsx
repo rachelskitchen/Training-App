@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useState, useTransition } from "react";
+import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import { submitQuiz, type SubmitResult } from "./actions";
 
 type Question = {
@@ -283,6 +283,9 @@ function PageView({ page }: { page: ContentPage }) {
 function ReadAloudButton({ text, lang }: { text: string; lang: string }) {
   const [supported, setSupported] = useState(false);
   const [speaking, setSpeaking] = useState(false);
+  // iOS Safari can silently drop speech if the utterance is garbage-collected
+  // mid-read, since it doesn't hold its own strong reference to it.
+  const utteranceRef = useRef<SpeechSynthesisUtterance | null>(null);
 
   useEffect(() => {
     setSupported(typeof window !== "undefined" && "speechSynthesis" in window);
@@ -307,10 +310,12 @@ function ReadAloudButton({ text, lang }: { text: string; lang: string }) {
       setSpeaking(false);
       return;
     }
+    window.speechSynthesis.cancel();
     const utterance = new SpeechSynthesisUtterance(text);
     utterance.lang = lang;
     utterance.onend = () => setSpeaking(false);
     utterance.onerror = () => setSpeaking(false);
+    utteranceRef.current = utterance;
     window.speechSynthesis.speak(utterance);
     setSpeaking(true);
   }
