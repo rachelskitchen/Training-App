@@ -47,7 +47,7 @@ function buildPages(
 function pageText(page: ContentPage): string {
   if (page.kind === "intro") return page.paragraphs.join(". ");
   if (page.kind === "image") return page.image.caption ?? "";
-  return "";
+  return page.video.label;
 }
 
 export function QuizPlayer({
