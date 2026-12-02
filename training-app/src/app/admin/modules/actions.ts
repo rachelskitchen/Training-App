@@ -87,24 +87,40 @@ export async function createModule(
       }));
   }
 
-  async function imagesToCreate(files: FormDataEntryValue[]) {
-    const uploads = files.filter(
-      (f): f is File => f instanceof File && f.size > 0
-    );
+  async function imagesToCreate(
+    files: FormDataEntryValue[],
+    captions: FormDataEntryValue[]
+  ) {
+    const uploads = files
+      .map((file, i) => ({ file, caption: captions[i] }))
+      .filter(
+        (entry): entry is { file: File; caption: FormDataEntryValue } =>
+          entry.file instanceof File && entry.file.size > 0
+      );
     const results = await Promise.all(
-      uploads.map((file) =>
-        put(`modules/${crypto.randomUUID()}-${file.name}`, file, {
+      uploads.map((u) =>
+        put(`modules/${crypto.randomUUID()}-${u.file.name}`, u.file, {
           access: "public",
           addRandomSuffix: false,
         })
       )
     );
-    return results.map((blob, order) => ({ url: blob.url, order }));
+    return results.map((blob, order) => ({
+      url: blob.url,
+      order,
+      caption: String(uploads[order].caption ?? "").trim() || null,
+    }));
   }
 
   const [enImages, esImages] = await Promise.all([
-    imagesToCreate(formData.getAll("en-images")),
-    imagesToCreate(formData.getAll("es-images")),
+    imagesToCreate(
+      formData.getAll("en-images"),
+      formData.getAll("en-images-captions")
+    ),
+    imagesToCreate(
+      formData.getAll("es-images"),
+      formData.getAll("es-images-captions")
+    ),
   ]);
 
   await prisma.trainingModule.create({

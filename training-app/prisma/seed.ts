@@ -967,10 +967,6 @@ By the end of your fourth day as part of the Rachel's Kitchen Team, you should b
 - How to sign up guests for a Preferred Guest Account
 - How to load gift cards
 
-At the start of your shift the Manager on Duty will guide you through use of the POS. This is where you will spend most of your day. You will eventually be left to take orders on your own, but don't be afraid to ask questions or ask for help. It's the best way to learn!
-
-During slower periods you may be pulled aside or relieved from the POS to assist in other areas, like taking food out to tables, doing lobby checks, or making a juice or smoothie.
-
 Take-Out Orders
 
 Take-Out orders can be taken in many different ways:
@@ -980,127 +976,37 @@ Take-Out orders can be taken in many different ways:
 - Online Delivery: Order is placed on our website to be picked up by a 3rd party
 - Rails: All other 3rd party orders go through Rails; Doordash, Uber Eats and others. These ae usually picked up by 3rd party drivers but can also be guest Pick-Up.
 
-If you need to find a Pick-Up Order that still needs to be paid for, press "All Checks" at the top right of the screen and go to the "Open Orders" tab.
-
 Dining Options
-
-One of the most used functions when taking orders will be the "Dining Option" button. This is where you can change from "Eat In", "Take Out", "Pick Up" and others. If you forget to change to the correct "Dining Option", notify the kitchen and write the correct option on the ticket.
 
 Discounts, Voids and Comps
 
 Below are the ways to discount or void an order or item
 
-Press Discount to apply discounts to a single item or the whole check.
-
 Or
-
-Select the item(s) on the check and press Discount.
 
 Discounts, Voids and Comps
 continued
-
-Step 1: To Void an Item, select it from the left hand screen
-
-Step 2: Press the Void button on the top right
-
-Step 3: Finally, select the reason for the Void
-
-When you begin taking orders, don't forget to smile and be friendly. You are the first representation of the Rachel's Kitchen brand that our guests will see, make a good impression!
-
-Before checking out a guest, ask "Do you have a Preferred Guest Account?"
-
-If the answer is no, follow up with
-"Would you like to sign up for an account?"
 
 Refunds
 
 Processing refunds is a multi-step process; voiding payment, then voiding the order
 
-Step 1: Locate the order you wish to refund and select "Update Check"
-
-Step 2: Confirm you wish to "Edit Check"
-
-Step 3: Press the three drop menu buttons on the top right of the order and select "Void Order"
-
-Step 4: Make sure the payment is highlighted, then select "Void"
-
-Step 5: Confirm by selecting "Process Void"
-
-Step 6: Select the drop menu at the top right of the order and select Void to close out the refunded order
-
 Preferred Guest Program
 
 With our Preferred Guest Program guests can earn points for every order they place, receive exclusive offers, and redeem rewards. One point is earned for every dollar spent and points expire after 6 months of inactivity.
-
-50 Point Redemption — ANY MEDIUM DRINK
-Includes Coffee, Soda, Tea or Fresh Lemonade
-
-100 Point Redemption — Any Bakery Good
-Includes Cookie or Dessert Bar
-
-150 Point Redemption — Any Fresh Juice or Smoothie
-Includes any Medium Juice or Smoothie
-Up To $8
-
-300 Point Redemption — Any Entree
-Includes any Entree or Kids Meal
-Up To $18
 
 Preferred Guest Program
 
 It's very simple to add a guests points for their order. To learn how, follow the step by step instructions below.
 
-Step 1: Select Rewards
-
-Step 2: Look Up Customer
-
-Step 3: Select "Look Up" and enter phone number
-
-Step 4: Select Account
-
-Step 5: Select rewards if the guest chooses to redeem
-
 Preferred Guest Program
-
-If a guest does not have an existing account but would like to register, the steps are the exact same as adding an account to an order. At the end, instead of selecting an existing account, you'll select the one created.
 
 How To Read Tickets
 
-When adding extras of an ingredient, they will appear as pictured. Each item shown below the original menu item is considered an extra.
-
-Pictured left is a ticket with extra items. The Chinese Salad already comes with Chinese Dressing and Grilled Chicken, so we would read this as:
-1 Chinese Salad, Extra Dressing, Extra Grilled Chicken
-
-This ticket would be read as:
-1 Chinese Chicken Salad, 2 Extra Dressings, Extra Grilled Chicken
-
 Closing Procedure
 
-1. Open the POS menu screen and select
-"Cash Drawers"
-
-2. Press "Close" on the POS you're using, make sure it's the correct one.
-
-3. Count each bill and coin and enter each count for the total amount in the till.
-That includes starting cash and cash received throughout the day.
-The total amount should reflect the
-Expected Balance
-
 Closing Procedure
-Continued
-
-4. Once all coins and cash are counted , press "Done Counting".
-
-5. Close Drawer
-
-6. Return to the main POS menu and select
-"Close Out Day"
-
-7. Follow the prompts for each step if necessary. Then:
-
-- Capture Manually
-- Print Report
-- End Day`,
+Continued`,
       questions: [
         {
           text: "How many points do you need to redeem a Bakery Item?",
@@ -1144,10 +1050,6 @@ Al final de tu cuarto día como parte del equipo de Rachel's Kitchen, deberás e
 - Cómo inscribir huéspedes en una Cuenta de Huésped Preferido
 - Cómo cargar tarjetas de regalo
 
-Al inicio de tu turno, el Gerente en Turno te guiará en el uso del POS. Aquí es donde pasarás la mayor parte de tu día. Eventualmente tomarás pedidos por tu cuenta, pero no temas hacer preguntas o pedir ayuda. ¡Es la mejor forma de aprender!
-
-Durante los periodos más tranquilos, es posible que te asignen a otras áreas, como llevar comida a las mesas, hacer revisiones del lobby, o preparar un jugo o smoothie.
-
 Pedidos para Llevar
 
 Los pedidos para llevar pueden tomarse de muchas formas distintas:
@@ -1157,127 +1059,37 @@ Los pedidos para llevar pueden tomarse de muchas formas distintas:
 - Online Delivery: el pedido se hace en nuestro sitio web para que lo recoja un tercero
 - Rails: todos los demás pedidos de terceros pasan por Rails; DoorDash, Uber Eats y otros. Normalmente los recogen repartidores de terceros, pero también pueden ser Pick-Up del huésped.
 
-Si necesitas encontrar un pedido Pick-Up que aún necesita pago, presiona "All Checks" en la esquina superior derecha de la pantalla y ve a la pestaña "Open Orders".
-
 Opciones de Comida
-
-Una de las funciones más usadas al tomar pedidos es el botón "Dining Option". Aquí es donde puedes cambiar entre "Eat In", "Take Out", "Pick Up" y otros. Si olvidas cambiar a la opción correcta, notifica a la cocina y escribe la opción correcta en el ticket.
 
 Descuentos, Anulaciones y Cortesías
 
 A continuación, las formas de aplicar un descuento o anular un pedido o artículo.
 
-Presiona Discount para aplicar descuentos a un solo artículo o a toda la cuenta.
-
 O
-
-Selecciona el/los artículo(s) en la cuenta y presiona Discount.
 
 Descuentos, Anulaciones y Cortesías
 continuación
-
-Paso 1: Para anular un artículo, selecciónalo desde la pantalla izquierda
-
-Paso 2: Presiona el botón Void en la esquina superior derecha
-
-Paso 3: Finalmente, selecciona la razón de la anulación
-
-Cuando empieces a tomar pedidos, no olvides sonreír y ser amable. Eres la primera representación de la marca Rachel's Kitchen que verán nuestros huéspedes, ¡da una buena impresión!
-
-Antes de cobrar a un huésped, pregunta "¿Tiene una Cuenta de Huésped Preferido?"
-
-Si la respuesta es no, continúa con
-"¿Le gustaría inscribirse en una cuenta?"
 
 Reembolsos
 
 Procesar un reembolso es un proceso de varios pasos: anular el pago, y luego anular el pedido
 
-Paso 1: Localiza el pedido que deseas reembolsar y selecciona "Update Check"
-
-Paso 2: Confirma que deseas "Edit Check"
-
-Paso 3: Presiona el menú de tres puntos en la esquina superior derecha del pedido y selecciona "Void Order"
-
-Paso 4: Asegúrate de que el pago esté resaltado, luego selecciona "Void"
-
-Paso 5: Confirma seleccionando "Process Void"
-
-Paso 6: Selecciona el menú desplegable en la esquina superior derecha del pedido y selecciona Void para cerrar el pedido reembolsado
-
 Programa de Huésped Preferido
 
 Con nuestro Programa de Huésped Preferido, los huéspedes pueden ganar puntos por cada pedido que realicen, recibir ofertas exclusivas, y canjear recompensas. Se gana un punto por cada dólar gastado, y los puntos expiran después de 6 meses de inactividad.
-
-Canje de 50 Puntos — CUALQUIER BEBIDA MEDIANA
-Incluye Café, Soda, Té o Limonada Fresca
-
-Canje de 100 Puntos — Cualquier Producto de Panadería
-Incluye Galleta o Barra de Postre
-
-Canje de 150 Puntos — Cualquier Jugo Fresco o Smoothie
-Incluye cualquier Jugo o Smoothie Mediano
-Hasta $8
-
-Canje de 300 Puntos — Cualquier Platillo Principal
-Incluye cualquier Platillo Principal o Platillo Infantil
-Hasta $18
 
 Programa de Huésped Preferido
 
 Es muy sencillo agregar los puntos de un huésped a su pedido. Para aprender cómo, sigue las instrucciones paso a paso a continuación.
 
-Paso 1: Selecciona Rewards
-
-Paso 2: Busca al cliente
-
-Paso 3: Selecciona "Look Up" e ingresa el número de teléfono
-
-Paso 4: Selecciona la cuenta
-
-Paso 5: Selecciona rewards si el huésped desea canjear
-
 Programa de Huésped Preferido
-
-Si un huésped no tiene una cuenta existente pero desea registrarse, los pasos son exactamente los mismos que para agregar una cuenta a un pedido. Al final, en lugar de seleccionar una cuenta existente, seleccionarás la que acabas de crear.
 
 Cómo Leer Tickets
 
-Cuando se agregan extras de un ingrediente, aparecerán como se muestra. Cada artículo que aparece debajo del artículo original del menú se considera un extra.
-
-A la izquierda se muestra un ticket con artículos extra. La Chinese Salad ya viene con Chinese Dressing y Grilled Chicken, así que lo leeríamos como:
-1 Chinese Salad, Extra Dressing, Extra Grilled Chicken
-
-Este ticket se leería como:
-1 Chinese Chicken Salad, 2 Extra Dressings, Extra Grilled Chicken
-
 Procedimiento de Cierre
 
-1. Abre el menú del POS y selecciona
-"Cash Drawers"
-
-2. Presiona "Close" en el POS que estás usando, asegúrate de que sea el correcto.
-
-3. Cuenta cada billete y moneda e ingresa el conteo total de la caja.
-Esto incluye el efectivo inicial y el efectivo recibido durante el día.
-El monto total debe coincidir con el
-Expected Balance
-
 Procedimiento de Cierre
-Continuación
-
-4. Una vez contadas todas las monedas y billetes, presiona "Done Counting".
-
-5. Close Drawer
-
-6. Regresa al menú principal del POS y selecciona
-"Close Out Day"
-
-7. Sigue las indicaciones para cada paso si es necesario. Luego:
-
-- Capture Manually
-- Print Report
-- End Day`,
+Continuación`,
       questions: [
         {
           text: "¿Cuántos puntos necesitas para canjear un producto de panadería?",
@@ -1679,8 +1491,6 @@ All these guidelines must be followed
 
 Food Safety
 
-You must monitor food quality from all aspects at all times. Make sure you see your team washing hands frequently, changing gloves when needed and keeping a clean workspace. Always check temperatures and keep an eye on portions, cook times and plating. Communicate with your team if any adjustments need to be made.
-
 The same standards apply to the entire team. Whether making juices & smoothies or running food, everyone must follow the same guidelines.
 
 Training
@@ -1864,8 +1674,6 @@ Se espera que todos los miembros del equipo se vean limpios y presentables en to
 Todas estas pautas deben seguirse
 
 Seguridad Alimenticia
-
-Debes supervisar la calidad de los alimentos desde todos los aspectos en todo momento. Asegúrate de ver a tu equipo lavarse las manos frecuentemente, cambiar guantes cuando sea necesario y mantener un espacio de trabajo limpio. Siempre revisa las temperaturas y vigila las porciones, los tiempos de cocción y el emplatado. Comunícate con tu equipo si se necesita hacer algún ajuste.
 
 Los mismos estándares aplican para todo el equipo. Ya sea preparando jugos y smoothies o llevando comida, todos deben seguir las mismas pautas.
 
@@ -2066,26 +1874,11 @@ Once you've entered the order into your POS, compare to ensure items, item count
 
 Discounts & Fees
 
-Always make sure to apply the EZ Cater Discount to the entire order, not by item
-
 Remember to add the corresponding Delivery Fee to the order as well
-
-Step 1: Select Service Charge under the Actions Panel
-
-Step 2: Add the appropriate Delivery Fee
 
 Charging & Tips
 
-After following the previous steps; confirming the order is correct and adding all necessary discounts and fees, select "EZ Cater Payment" on the Payment Screen
-
-After EZ Cater Payment is selected, the screen will show a tip prompt.
-If a tip was added to the EZ Cater order, this is where you can add it
-
-Enter the tip amount on the Customer Facing screen
-
 Assigning a Driver
-
-You can assign your own in-house drivers to EZ Cater orders in several ways. All assignments should be made before the driver leaves the store so tracking and customer updates work correctly
 
 Drivers can view and accept orders through a text link, scanning the QR Code on the order sheet, or logging in on the Driver app
 
@@ -2213,26 +2006,11 @@ Una vez que hayas ingresado el pedido en tu POS, compáralo para asegurarte de q
 
 Descuentos y Cargos
 
-Siempre asegúrate de aplicar el Descuento de EZ Cater a todo el pedido, no por artículo
-
 Recuerda agregar el Cargo de Entrega correspondiente al pedido también
-
-Paso 1: Selecciona Service Charge bajo el Panel de Acciones
-
-Paso 2: Agrega el Cargo de Entrega apropiado
 
 Cobros y Propinas
 
-Después de seguir los pasos anteriores; confirmando que el pedido es correcto y agregando todos los descuentos y cargos necesarios, selecciona "EZ Cater Payment" en la Pantalla de Pago
-
-Después de seleccionar EZ Cater Payment, la pantalla mostrará una solicitud de propina.
-Si se agregó una propina al pedido de EZ Cater, aquí es donde puedes agregarla
-
-Ingresa el monto de la propina en la pantalla orientada al cliente
-
 Asignar un Conductor
-
-Puedes asignar a tus propios conductores internos a los pedidos de EZ Cater de varias maneras. Todas las asignaciones deben hacerse antes de que el conductor salga de la tienda para que el rastreo y las actualizaciones al cliente funcionen correctamente
 
 Los conductores pueden ver y aceptar pedidos a través de un enlace de texto, escaneando el Código QR en la hoja del pedido, o iniciando sesión en la aplicación Driver
 

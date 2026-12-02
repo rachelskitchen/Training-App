@@ -65,6 +65,7 @@ model Image {
   content   ModuleContent @relation(fields: [contentId], references: [id], onDelete: Cascade)
   contentId String
   url       String
+  caption   String?
   order     Int           @default(0)
 }
 

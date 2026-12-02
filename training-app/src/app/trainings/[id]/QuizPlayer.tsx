@@ -15,6 +15,11 @@ type Video = {
   embedUrl: string | null;
 };
 
+type Slide = {
+  url: string;
+  caption: string | null;
+};
+
 export function QuizPlayer({
   moduleId,
   readingContent,
@@ -25,7 +30,7 @@ export function QuizPlayer({
 }: {
   moduleId: string;
   readingContent: string | null;
-  images: string[];
+  images: Slide[];
   videos: Video[];
   questions: Question[];
   passedAlready: boolean;
@@ -51,51 +56,34 @@ export function QuizPlayer({
   const paragraphs = readingContent
     ? readingContent.split(/\n\s*\n/).map((p) => p.trim())
     : [];
-  const pairedWithImages = images.length > 0 && images.length === paragraphs.length;
 
   return (
     <div className="flex flex-col gap-6 p-4">
-      {pairedWithImages ? (
-        <div className="flex flex-col gap-5">
+      {readingContent && (
+        <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
           {paragraphs.map((paragraph, i) => (
+            <p key={i}>{paragraph}</p>
+          ))}
+        </div>
+      )}
+
+      {images.length > 0 && (
+        <div className="flex flex-col gap-5">
+          {images.map((image, i) => (
             <div
               key={i}
               className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src={images[i]}
-                alt=""
-                className="w-full rounded-lg"
-              />
-              <p className="text-sm leading-relaxed text-gray-700">{paragraph}</p>
+              <img src={image.url} alt="" className="w-full rounded-lg" />
+              {image.caption && (
+                <p className="text-sm leading-relaxed text-gray-700">
+                  {image.caption}
+                </p>
+              )}
             </div>
           ))}
         </div>
-      ) : (
-        <>
-          {images.length > 0 && (
-            <div className="flex flex-col gap-3">
-              {images.map((url, i) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={i}
-                  src={url}
-                  alt=""
-                  className="w-full rounded-xl border border-gray-200"
-                />
-              ))}
-            </div>
-          )}
-
-          {readingContent && (
-            <div className="flex flex-col gap-3 rounded-xl border border-gray-200 p-4 text-sm leading-relaxed text-gray-700">
-              {paragraphs.map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
-              ))}
-            </div>
-          )}
-        </>
       )}
 
       <div className="flex flex-col gap-4">
