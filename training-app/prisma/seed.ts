@@ -364,6 +364,89 @@ async function main() {
     "Guest Service Standards",
     "FOH",
     {
+      readingContent: `Training Guide: Day OneGuest Service Standards
+
+Welcome to the Rachel's Kitchen Team! On your first day of training you'll be learning about guest service and how to run food to tables.
+
+By the end of your shift, you should be familiar with the following:
+
+- How to read a ticket and understand modifications
+- Proper dialogue when interacting with guests
+- How to Check Orders
+- Bagging Take-Out Orders
+
+Guest Interaction
+Part 1
+
+Welcome every guest with a smile and a friendly "Hello, welcome to Rachel's Kitchen Express". As a guest leaves, thank them for their business. A simple "Thank you" as they leave is appropriate.
+
+Address the guest as "Sir", "Ma'am" , or "Miss". Using nicknames or terms of endearment with guests such as "Lady", "Dude" or "Honey" is strictly prohibited.
+
+When known, use the guests name at least twice during your interaction.
+
+Example: "Hello Mr. Smith, what can I get for you today?" "Thank you for coming in Mr. Smith I hope to see you soon."
+
+When in conversation with guests, represent Rachel's Kitchen in a positive manner. Negative comments about management policy or discussing any complaint with a guest about your job or work environment at Rachel's Kitchen are prohibited.
+
+Guest Interaction
+Part 2
+
+When a guest asks for directions such as where the restroom is, gesture with an open hand, rather than pointing. Pointing is seen as rude and abrupt. Use landmarks to direct the guest.
+Example: "The restroom is right down the hallway, ma'am."
+
+Own the guest relationship; let the guest know they can come to you with any comments, concerns, or general questions. If you can't answer the question, let the guest know.Example: "I don't know the answer to that question but let me try to find out for you."
+
+Remember that you're always "on stage" when you are on shift and in view of guests. Maintain a positive attitude and body language; make eye contact with guests, smile and be friendly.
+
+Taking Orders
+
+- Answer the phone within 3 rings when possible.
+- If taking phone orders identify your restaurant and your first name using the Rachel's Kitchen standard greeting
+Example: "Rachel's Kitchen Express, this is Jennifer, how can I help you?"
+
+- Do not place a guest on hold without asking permission to do so.
+Example: "Rachel's Kitchen Express, can you please hold?"
+
+- When taking an order, always repeat the order to the guest and double check that everything is correct.
+
+- Always ask if a guest would like Utensils and Condiments for Take-Out orders.
+
+Focus on what you CAN do to satisfy a guests request. Saying "no" and not offering an alternative to meet their needs is not acceptable. Take personal responsibility to see that the guest is satisfied.
+
+Suggestive Selling
+If a guest asks for water, ask if they'd like a bottle
+When they order soda or tea, suggest a large
+When they order a smoothie, suggest adding protein
+Remember, you are pivotal in the success of Rachel's Kitchen!
+
+Delivering Food to Tables
+
+- Check items thoroughly and confirm they match the ticket, double check that they are made accurately and that they follow all special instructions
+- Each entree receives one napkin
+- Each order of Fries or Sweet Potato Tots receives ketchup
+- Each Salad or Grain Bowl receives one set of utensils
+- When arriving at the table, let the guest know the name of the item
+- Before leaving, ask if they need anything else
+- After delivering food to a table, follow up after 2-3 minutes to ask if the guest is enjoying everything or if they need anything else. Waiting too long will cause frustration if they need something... extra dressing, ketchup, napkins, etc...
+- Try your best to get as much feedback as possible
+
+Bagging Take Out Orders
+
+- Check items thoroughly and confirm they match the ticket , double check that they are made accurately and follow all special instructions
+- Upon pickup, ask if guests would like Utensils and Condiments for their order
+- Online orders should have Condiments and Utensils included
+- Orders with Fries or Sweet potato Tots receive 3 Ketchup Packets
+- Salads and Grain Bowls receive 1 set of Utensils each
+- Make sure orders are always given to the correct person. Call out the order name loud and clear, then read the order back to the guest
+
+Lobby Checks
+
+- Lobby checks need to be done at least every 30 minutes
+- Lobby checks include restocking, cleaning drink stations, bussing tables, spot sweeping and table touches
+- Tables should be cleaned and cleared immediately after guests leave
+- Wipe tables with a clean and properly sanitized towel
+- Before leaving a table, make sure seats are clean and in place and sweep any trash or crumbs off the floor
+- Always wash hands after cleaning`,
       questions: [
         {
           text: "What is the correct way to answer a phone call?",
@@ -498,6 +581,89 @@ async function main() {
       ],
     },
     {
+      readingContent: `Guía de Capacitación: Día Uno — Estándares de Servicio al Huésped
+
+¡Bienvenido al equipo de Rachel's Kitchen! En tu primer día de capacitación aprenderás sobre el servicio al huésped y cómo llevar comida a las mesas.
+
+Al final de tu turno, deberás estar familiarizado con lo siguiente:
+
+- Cómo leer un ticket y entender las modificaciones
+- El diálogo adecuado al interactuar con los huéspedes
+- Cómo revisar pedidos
+- Cómo empacar pedidos para llevar
+
+Interacción con el Huésped
+Parte 1
+
+Recibe a cada huésped con una sonrisa y un amigable "Hola, bienvenido a Rachel's Kitchen Express". Cuando un huésped se va, agradécele por su visita. Un simple "Gracias" al irse es apropiado.
+
+Dirígete al huésped como "Señor", "Señora" o "Señorita". Usar apodos o términos cariñosos con los huéspedes como "linda", "amigo" o "cariño" está estrictamente prohibido.
+
+Cuando conozcas el nombre del huésped, úsalo al menos dos veces durante tu interacción.
+
+Ejemplo: "Hola Sr. Smith, ¿qué le puedo traer hoy?" "Gracias por venir, Sr. Smith, espero verlo pronto."
+
+Cuando converses con los huéspedes, representa a Rachel's Kitchen de manera positiva. Los comentarios negativos sobre políticas de la gerencia o hablar con un huésped sobre alguna queja de tu trabajo o ambiente laboral en Rachel's Kitchen están prohibidos.
+
+Interacción con el Huésped
+Parte 2
+
+Cuando un huésped pregunte por direcciones, como dónde está el baño, haz un gesto con la mano abierta en lugar de señalar. Señalar se considera grosero y brusco. Usa puntos de referencia para dirigir al huésped.
+Ejemplo: "El baño está al fondo del pasillo, señora."
+
+Haz tuya la relación con el huésped; hazle saber que puede acudir a ti con cualquier comentario, inquietud o pregunta general. Si no puedes responder la pregunta, dile al huésped. Ejemplo: "No sé la respuesta a esa pregunta, pero déjeme averiguarlo por usted."
+
+Recuerda que siempre estás "en escena" cuando estás en turno y a la vista de los huéspedes. Mantén una actitud y lenguaje corporal positivos; haz contacto visual con los huéspedes, sonríe y sé amable.
+
+Tomar Pedidos
+
+- Contesta el teléfono dentro de 3 timbres cuando sea posible.
+- Si tomas pedidos por teléfono, identifica tu restaurante y tu primer nombre usando el saludo estándar de Rachel's Kitchen
+Ejemplo: "Rachel's Kitchen Express, habla Jennifer, ¿en qué puedo ayudarle?"
+
+- No pongas a un huésped en espera sin pedir permiso primero.
+Ejemplo: "Rachel's Kitchen Express, ¿puede esperar un momento?"
+
+- Al tomar un pedido, siempre repítelo al huésped y verifica que todo esté correcto.
+
+- Siempre pregunta si un huésped desea utensilios y condimentos para pedidos para llevar.
+
+Enfócate en lo que SÍ puedes hacer para satisfacer la solicitud de un huésped. Decir "no" sin ofrecer una alternativa para satisfacer sus necesidades no es aceptable. Toma responsabilidad personal para asegurarte de que el huésped quede satisfecho.
+
+Venta Sugestiva
+Si un huésped pide agua, pregunta si le gustaría una botella
+Cuando pida soda o té, sugiere uno grande
+Cuando pida un smoothie, sugiere agregar proteína
+¡Recuerda, eres fundamental para el éxito de Rachel's Kitchen!
+
+Entregar Comida a las Mesas
+
+- Revisa los artículos cuidadosamente y confirma que coincidan con el ticket, verifica que estén hechos correctamente y que sigan todas las instrucciones especiales
+- Cada platillo principal recibe una servilleta
+- Cada orden de papas fritas o camote frito recibe ketchup
+- Cada ensalada o grain bowl recibe un set de utensilios
+- Al llegar a la mesa, dile al huésped el nombre del platillo
+- Antes de retirarte, pregunta si necesita algo más
+- Después de entregar la comida a una mesa, da seguimiento a los 2-3 minutos para preguntar si el huésped está disfrutando todo o si necesita algo más. Esperar demasiado causará frustración si necesitan algo... aderezo extra, ketchup, servilletas, etc.
+- Haz tu mejor esfuerzo para obtener la mayor cantidad de comentarios posible
+
+Empacar Pedidos para Llevar
+
+- Revisa los artículos cuidadosamente y confirma que coincidan con el ticket, verifica que estén hechos correctamente y sigan todas las instrucciones especiales
+- Al recoger, pregunta si los huéspedes desean utensilios y condimentos para su pedido
+- Los pedidos en línea deben incluir condimentos y utensilios
+- Los pedidos con papas fritas o camote frito reciben 3 paquetes de ketchup
+- Las ensaladas y grain bowls reciben 1 set de utensilios cada una
+- Asegúrate de que los pedidos siempre se entreguen a la persona correcta. Anuncia el nombre del pedido en voz alta y clara, luego repite el pedido al huésped
+
+Revisiones del Lobby
+
+- Las revisiones del lobby deben hacerse al menos cada 30 minutos
+- Las revisiones del lobby incluyen reabastecimiento, limpieza de estaciones de bebidas, limpieza de mesas, barrido puntual y toques de mesa
+- Las mesas deben limpiarse y despejarse inmediatamente después de que los huéspedes se van
+- Limpia las mesas con un paño limpio y debidamente sanitizado
+- Antes de dejar una mesa, asegúrate de que los asientos estén limpios y en su lugar, y barre cualquier basura o migajas del piso
+- Siempre lávate las manos después de limpiar`,
       questions: [
         {
           text: "¿Cuál es la forma correcta de contestar una llamada telefónica?",
@@ -792,6 +958,149 @@ async function main() {
     "POS & Preferred Guest",
     "FOH",
     {
+      readingContent: `POS & Preferred Guest Training
+
+By the end of your fourth day as part of the Rachel's Kitchen Team, you should be familiar with the following:
+
+- Taking orders in person and on the phone
+- How to redeem Preferred Guest Points
+- How to sign up guests for a Preferred Guest Account
+- How to load gift cards
+
+At the start of your shift the Manager on Duty will guide you through use of the POS. This is where you will spend most of your day. You will eventually be left to take orders on your own, but don't be afraid to ask questions or ask for help. It's the best way to learn!
+
+During slower periods you may be pulled aside or relieved from the POS to assist in other areas, like taking food out to tables, doing lobby checks, or making a juice or smoothie.
+
+Take-Out Orders
+
+Take-Out orders can be taken in many different ways:
+- To-Go: Order is taken in store
+- Pick-Up: Order is placed over the phone to be picked up by the guest
+- Online Pick-Up: Order is placed on our website to be picked up by the guest
+- Online Delivery: Order is placed on our website to be picked up by a 3rd party
+- Rails: All other 3rd party orders go through Rails; Doordash, Uber Eats and others. These ae usually picked up by 3rd party drivers but can also be guest Pick-Up.
+
+If you need to find a Pick-Up Order that still needs to be paid for, press "All Checks" at the top right of the screen and go to the "Open Orders" tab.
+
+Dining Options
+
+One of the most used functions when taking orders will be the "Dining Option" button. This is where you can change from "Eat In", "Take Out", "Pick Up" and others. If you forget to change to the correct "Dining Option", notify the kitchen and write the correct option on the ticket.
+
+Discounts, Voids and Comps
+
+Below are the ways to discount or void an order or item
+
+Press Discount to apply discounts to a single item or the whole check.
+
+Or
+
+Select the item(s) on the check and press Discount.
+
+Discounts, Voids and Comps
+continued
+
+Step 1: To Void an Item, select it from the left hand screen
+
+Step 2: Press the Void button on the top right
+
+Step 3: Finally, select the reason for the Void
+
+When you begin taking orders, don't forget to smile and be friendly. You are the first representation of the Rachel's Kitchen brand that our guests will see, make a good impression!
+
+Before checking out a guest, ask "Do you have a Preferred Guest Account?"
+
+If the answer is no, follow up with
+"Would you like to sign up for an account?"
+
+Refunds
+
+Processing refunds is a multi-step process; voiding payment, then voiding the order
+
+Step 1: Locate the order you wish to refund and select "Update Check"
+
+Step 2: Confirm you wish to "Edit Check"
+
+Step 3: Press the three drop menu buttons on the top right of the order and select "Void Order"
+
+Step 4: Make sure the payment is highlighted, then select "Void"
+
+Step 5: Confirm by selecting "Process Void"
+
+Step 6: Select the drop menu at the top right of the order and select Void to close out the refunded order
+
+Preferred Guest Program
+
+With our Preferred Guest Program guests can earn points for every order they place, receive exclusive offers, and redeem rewards. One point is earned for every dollar spent and points expire after 6 months of inactivity.
+
+50 Point Redemption — ANY MEDIUM DRINK
+Includes Coffee, Soda, Tea or Fresh Lemonade
+
+100 Point Redemption — Any Bakery Good
+Includes Cookie or Dessert Bar
+
+150 Point Redemption — Any Fresh Juice or Smoothie
+Includes any Medium Juice or Smoothie
+Up To $8
+
+300 Point Redemption — Any Entree
+Includes any Entree or Kids Meal
+Up To $18
+
+Preferred Guest Program
+
+It's very simple to add a guests points for their order. To learn how, follow the step by step instructions below.
+
+Step 1: Select Rewards
+
+Step 2: Look Up Customer
+
+Step 3: Select "Look Up" and enter phone number
+
+Step 4: Select Account
+
+Step 5: Select rewards if the guest chooses to redeem
+
+Preferred Guest Program
+
+If a guest does not have an existing account but would like to register, the steps are the exact same as adding an account to an order. At the end, instead of selecting an existing account, you'll select the one created.
+
+How To Read Tickets
+
+When adding extras of an ingredient, they will appear as pictured. Each item shown below the original menu item is considered an extra.
+
+Pictured left is a ticket with extra items. The Chinese Salad already comes with Chinese Dressing and Grilled Chicken, so we would read this as:
+1 Chinese Salad, Extra Dressing, Extra Grilled Chicken
+
+This ticket would be read as:
+1 Chinese Chicken Salad, 2 Extra Dressings, Extra Grilled Chicken
+
+Closing Procedure
+
+1. Open the POS menu screen and select
+"Cash Drawers"
+
+2. Press "Close" on the POS you're using, make sure it's the correct one.
+
+3. Count each bill and coin and enter each count for the total amount in the till.
+That includes starting cash and cash received throughout the day.
+The total amount should reflect the
+Expected Balance
+
+Closing Procedure
+Continued
+
+4. Once all coins and cash are counted , press "Done Counting".
+
+5. Close Drawer
+
+6. Return to the main POS menu and select
+"Close Out Day"
+
+7. Follow the prompts for each step if necessary. Then:
+
+- Capture Manually
+- Print Report
+- End Day`,
       questions: [
         {
           text: "How many points do you need to redeem a Bakery Item?",
@@ -826,6 +1135,149 @@ async function main() {
       ],
     },
     {
+      readingContent: `POS y Huésped Preferido
+
+Al final de tu cuarto día como parte del equipo de Rachel's Kitchen, deberás estar familiarizado con lo siguiente:
+
+- Tomar pedidos en persona y por teléfono
+- Cómo canjear Puntos de Huésped Preferido
+- Cómo inscribir huéspedes en una Cuenta de Huésped Preferido
+- Cómo cargar tarjetas de regalo
+
+Al inicio de tu turno, el Gerente en Turno te guiará en el uso del POS. Aquí es donde pasarás la mayor parte de tu día. Eventualmente tomarás pedidos por tu cuenta, pero no temas hacer preguntas o pedir ayuda. ¡Es la mejor forma de aprender!
+
+Durante los periodos más tranquilos, es posible que te asignen a otras áreas, como llevar comida a las mesas, hacer revisiones del lobby, o preparar un jugo o smoothie.
+
+Pedidos para Llevar
+
+Los pedidos para llevar pueden tomarse de muchas formas distintas:
+- To-Go: el pedido se toma en la tienda
+- Pick-Up: el pedido se hace por teléfono para que el huésped lo recoja
+- Online Pick-Up: el pedido se hace en nuestro sitio web para que el huésped lo recoja
+- Online Delivery: el pedido se hace en nuestro sitio web para que lo recoja un tercero
+- Rails: todos los demás pedidos de terceros pasan por Rails; DoorDash, Uber Eats y otros. Normalmente los recogen repartidores de terceros, pero también pueden ser Pick-Up del huésped.
+
+Si necesitas encontrar un pedido Pick-Up que aún necesita pago, presiona "All Checks" en la esquina superior derecha de la pantalla y ve a la pestaña "Open Orders".
+
+Opciones de Comida
+
+Una de las funciones más usadas al tomar pedidos es el botón "Dining Option". Aquí es donde puedes cambiar entre "Eat In", "Take Out", "Pick Up" y otros. Si olvidas cambiar a la opción correcta, notifica a la cocina y escribe la opción correcta en el ticket.
+
+Descuentos, Anulaciones y Cortesías
+
+A continuación, las formas de aplicar un descuento o anular un pedido o artículo.
+
+Presiona Discount para aplicar descuentos a un solo artículo o a toda la cuenta.
+
+O
+
+Selecciona el/los artículo(s) en la cuenta y presiona Discount.
+
+Descuentos, Anulaciones y Cortesías
+continuación
+
+Paso 1: Para anular un artículo, selecciónalo desde la pantalla izquierda
+
+Paso 2: Presiona el botón Void en la esquina superior derecha
+
+Paso 3: Finalmente, selecciona la razón de la anulación
+
+Cuando empieces a tomar pedidos, no olvides sonreír y ser amable. Eres la primera representación de la marca Rachel's Kitchen que verán nuestros huéspedes, ¡da una buena impresión!
+
+Antes de cobrar a un huésped, pregunta "¿Tiene una Cuenta de Huésped Preferido?"
+
+Si la respuesta es no, continúa con
+"¿Le gustaría inscribirse en una cuenta?"
+
+Reembolsos
+
+Procesar un reembolso es un proceso de varios pasos: anular el pago, y luego anular el pedido
+
+Paso 1: Localiza el pedido que deseas reembolsar y selecciona "Update Check"
+
+Paso 2: Confirma que deseas "Edit Check"
+
+Paso 3: Presiona el menú de tres puntos en la esquina superior derecha del pedido y selecciona "Void Order"
+
+Paso 4: Asegúrate de que el pago esté resaltado, luego selecciona "Void"
+
+Paso 5: Confirma seleccionando "Process Void"
+
+Paso 6: Selecciona el menú desplegable en la esquina superior derecha del pedido y selecciona Void para cerrar el pedido reembolsado
+
+Programa de Huésped Preferido
+
+Con nuestro Programa de Huésped Preferido, los huéspedes pueden ganar puntos por cada pedido que realicen, recibir ofertas exclusivas, y canjear recompensas. Se gana un punto por cada dólar gastado, y los puntos expiran después de 6 meses de inactividad.
+
+Canje de 50 Puntos — CUALQUIER BEBIDA MEDIANA
+Incluye Café, Soda, Té o Limonada Fresca
+
+Canje de 100 Puntos — Cualquier Producto de Panadería
+Incluye Galleta o Barra de Postre
+
+Canje de 150 Puntos — Cualquier Jugo Fresco o Smoothie
+Incluye cualquier Jugo o Smoothie Mediano
+Hasta $8
+
+Canje de 300 Puntos — Cualquier Platillo Principal
+Incluye cualquier Platillo Principal o Platillo Infantil
+Hasta $18
+
+Programa de Huésped Preferido
+
+Es muy sencillo agregar los puntos de un huésped a su pedido. Para aprender cómo, sigue las instrucciones paso a paso a continuación.
+
+Paso 1: Selecciona Rewards
+
+Paso 2: Busca al cliente
+
+Paso 3: Selecciona "Look Up" e ingresa el número de teléfono
+
+Paso 4: Selecciona la cuenta
+
+Paso 5: Selecciona rewards si el huésped desea canjear
+
+Programa de Huésped Preferido
+
+Si un huésped no tiene una cuenta existente pero desea registrarse, los pasos son exactamente los mismos que para agregar una cuenta a un pedido. Al final, en lugar de seleccionar una cuenta existente, seleccionarás la que acabas de crear.
+
+Cómo Leer Tickets
+
+Cuando se agregan extras de un ingrediente, aparecerán como se muestra. Cada artículo que aparece debajo del artículo original del menú se considera un extra.
+
+A la izquierda se muestra un ticket con artículos extra. La Chinese Salad ya viene con Chinese Dressing y Grilled Chicken, así que lo leeríamos como:
+1 Chinese Salad, Extra Dressing, Extra Grilled Chicken
+
+Este ticket se leería como:
+1 Chinese Chicken Salad, 2 Extra Dressings, Extra Grilled Chicken
+
+Procedimiento de Cierre
+
+1. Abre el menú del POS y selecciona
+"Cash Drawers"
+
+2. Presiona "Close" en el POS que estás usando, asegúrate de que sea el correcto.
+
+3. Cuenta cada billete y moneda e ingresa el conteo total de la caja.
+Esto incluye el efectivo inicial y el efectivo recibido durante el día.
+El monto total debe coincidir con el
+Expected Balance
+
+Procedimiento de Cierre
+Continuación
+
+4. Una vez contadas todas las monedas y billetes, presiona "Done Counting".
+
+5. Close Drawer
+
+6. Regresa al menú principal del POS y selecciona
+"Close Out Day"
+
+7. Sigue las indicaciones para cada paso si es necesario. Luego:
+
+- Capture Manually
+- Print Report
+- End Day`,
       questions: [
         {
           text: "¿Cuántos puntos necesitas para canjear un producto de panadería?",
@@ -1211,6 +1663,108 @@ async function main() {
     "General Manager Responsibilities & Expectations",
     "General Manager",
     {
+      readingContent: `Your Role
+
+A General Manager's role is to manage the day to day operations of a restaurant. Duties include (but are not limited to) hiring, training, managing team members, overseeing budget, quality control, ensuring compliance with health and safety policy and procedures, marketing and enforcing all company policies.
+
+Hygiene in the Workplace
+
+All team members are expected to appear clean and presentable at all times. This includes:
+
+- Hair being properly and neatly restrained, no loose hairs or fly-aways
+- Nails being kept short and clean
+- Full clean uniform on: Rachel's Kitchen shirt, black pants, Rachel's Kitchen cap or visor and black non-slip shoes
+- Ensure the team knows how often hands should be washed and for how long
+All these guidelines must be followed
+
+Food Safety
+
+You must monitor food quality from all aspects at all times. Make sure you see your team washing hands frequently, changing gloves when needed and keeping a clean workspace. Always check temperatures and keep an eye on portions, cook times and plating. Communicate with your team if any adjustments need to be made.
+
+The same standards apply to the entire team. Whether making juices & smoothies or running food, everyone must follow the same guidelines.
+
+Training
+
+Training is not over once someone is past their first few weeks. Occasionally you may have to retrain someone on something they're struggling with even if they've been on the team for a long time.
+
+For example, a team member who's been working for 2 years now is making too much when blending smoothies. This team member needs to be reminded and retrained on measurements and recipes for all smoothies until they can make the correct amount consistently again. If a team member gets into the habit of leaving foods in the fryer unattended often, or leaves them in for too long resulting in overcooked foods, they need to be retrained and taught how to manage their time while food is cooking.
+
+Training can also be smaller details; like a team member needing to be a little faster, more organized, or not as messy. Bring it to their attention, provide them with tips and let them know when they have visibly improved.
+Be hands on when training and explain as thoroughly as possible. Don't just have the team refer to guides, do your best to teach through example!
+
+Training your team to the best of your ability means you'll always have a great and dependable team to work with!
+
+Scheduling & Labor
+
+Scheduling is an important duty for several reasons. Being in control of the schedule helps with making sure you can set solid team during busier hours and helps you manage labor. Labor is expected to be kept below 28%. In order to achieve this consider how many people are truly needed for one shift.
+
+Example:
+If 4 people are needed for a morning shift and closing shift, consider scheduling 3 people for each shift, and a mid-shift. Rather than have 8 people scheduled you would have brought it down to 7. If you're there to help the team, someone could come in later or end their shift early to minimize total hours.
+
+Division of Time
+
+Being General Manager, there are several things for you to keep an eye on so it's important to manage your time well. The easiest way to be able to monitor your team and look over everything is to split your time. Ideally, it should be split this way:
+
+70% of your time should be spent on day-to-day operations. This includes working all stations and tasks.
+
+- Salad & Grain Bowl Station
+- Sandwich & Wrap Station
+- Juice & Smoothie Station
+- Coffees
+- Drive Through
+- Register
+- Prep
+- Dishes
+- Inventory Management
+
+10% of your time should be spent on paperwork, and the other 20% should be spent on marketing.
+
+Time spent working with your teams will help you see first hand who needs help in what areas.
+
+Marketing
+
+Something that has helped every single one of our Rachel's Kitchen locations is in person marketing. Marketing is an excellent way to bring in more business. Something as simple as going to an office or other business nearby, introducing yourself, offering samples and having a short conversation could bring more people into your store. On occasion this even creates new regular customers!
+
+Marketing won't only help regular sales, it also provides the opportunity to find new catering customers. reach out to people in your area, become well known and help your store become a staple in your community!
+
+Slack
+
+Slack is the app used by corporate (RDR) for ongoing communication with all locations. You'll receive messages about seasonal specials, guest promotions, online store reviews and more. These messages are location specific and require your attention and involvement.
+
+Forms
+
+Below are the forms available to you in the Kiwi Library
+
+- Employee Warning Form
+A write up form to keep record of warnings and consequences
+- Reference Check Form
+A form to send to an applicant's previous employer
+- Employee Performance Review
+For thoroughly evaluating a team members work performance and knowledge
+
+- Termination Report
+To keep record of terminations
+
+Corrections
+What to do if :
+
+Freezer Stops Working
+Keep the door closed as often as possible. Place bags of ice inside and if possible keep smaller amounts of berries and yogurt inside. Immediately contact someone to repair it.
+
+Menu Boards Stop Working
+
+- Try reconnecting to the WIFI.
+
+- If that isn't an option the next step is to disconnect the JBC box, placed either below or behind the TV. Wait 60 seconds then plug it back in.
+
+- Switch the power cord with one from a working screen. If it works, you need to replace the power cord.
+
+- Switch the HDMI with one from a working screen. If it works, you need to replace the HDMI cord.
+
+- If none of the above work after testing them all, please contact corporate.
+
+Smoothie Station Stops Working
+If the smoothie station can no longer hold foods at 41 degrees or less, bring everything down to half stocked- half the amount of bags and containers filled half way. Place ice wherever space has been made available and try to keep the door and top cover closed as often as possible. Immediately contact someone to repair it.`,
       questions: [
         {
           text: "What percentage should labor be kept below?",
@@ -1295,6 +1849,108 @@ async function main() {
       ],
     },
     {
+      readingContent: `Tu Rol
+
+El rol de un Gerente General es manejar las operaciones diarias de un restaurante. Las responsabilidades incluyen (pero no se limitan a) contratación, capacitación, manejo de miembros del equipo, supervisión del presupuesto, control de calidad, asegurar el cumplimiento de las políticas y procedimientos de salud y seguridad, mercadeo y hacer cumplir todas las políticas de la empresa.
+
+Higiene en el Lugar de Trabajo
+
+Se espera que todos los miembros del equipo se vean limpios y presentables en todo momento. Esto incluye:
+
+- Cabello debidamente y pulcramente sujeto, sin mechones sueltos
+- Uñas cortas y limpias
+- Uniforme completo y limpio: camisa de Rachel's Kitchen, pantalón negro, gorra o visera de Rachel's Kitchen, y zapatos negros antideslizantes
+- Asegurarse de que el equipo sepa con qué frecuencia deben lavarse las manos y por cuánto tiempo
+Todas estas pautas deben seguirse
+
+Seguridad Alimenticia
+
+Debes supervisar la calidad de los alimentos desde todos los aspectos en todo momento. Asegúrate de ver a tu equipo lavarse las manos frecuentemente, cambiar guantes cuando sea necesario y mantener un espacio de trabajo limpio. Siempre revisa las temperaturas y vigila las porciones, los tiempos de cocción y el emplatado. Comunícate con tu equipo si se necesita hacer algún ajuste.
+
+Los mismos estándares aplican para todo el equipo. Ya sea preparando jugos y smoothies o llevando comida, todos deben seguir las mismas pautas.
+
+Capacitación
+
+La capacitación no termina una vez que alguien pasa sus primeras semanas. Ocasionalmente tendrás que volver a capacitar a alguien en algo con lo que tiene dificultades, incluso si lleva mucho tiempo en el equipo.
+
+Por ejemplo, un miembro del equipo que lleva 2 años trabajando está preparando demasiada cantidad al licuar smoothies. Este miembro del equipo necesita que se le recuerde y se le vuelva a capacitar en medidas y recetas para todos los smoothies hasta que pueda hacer la cantidad correcta de manera consistente. Si un miembro del equipo adquiere el hábito de dejar comida desatendida en la freidora con frecuencia, o la deja demasiado tiempo resultando en comida sobrecocida, necesita ser recapacitado y enseñado a manejar su tiempo mientras la comida se cocina.
+
+La capacitación también puede ser sobre detalles más pequeños; como que un miembro del equipo necesite ser un poco más rápido, más organizado, o menos desordenado. Hazlo notar, dale consejos y hazle saber cuando haya mejorado visiblemente.
+Sé práctico al capacitar y explica con la mayor claridad posible. No solo hagas que el equipo consulte las guías, haz tu mejor esfuerzo por enseñar con el ejemplo.
+
+Capacitar a tu equipo lo mejor posible significa que siempre tendrás un equipo excelente y confiable con quien trabajar.
+
+Horarios y Mano de Obra
+
+Hacer los horarios es una responsabilidad importante por varias razones. Tener control del horario ayuda a asegurar un equipo sólido durante las horas más ocupadas y te ayuda a manejar la mano de obra. Se espera que la mano de obra se mantenga por debajo del 28%. Para lograrlo, considera cuántas personas realmente se necesitan para un turno.
+
+Ejemplo:
+Si se necesitan 4 personas para el turno de la mañana y el turno de cierre, considera programar 3 personas por turno y un turno intermedio. En lugar de tener 8 personas programadas, lo habrías reducido a 7. Si estás ahí para ayudar al equipo, alguien podría llegar más tarde o terminar su turno antes para minimizar el total de horas.
+
+División del Tiempo
+
+Como Gerente General, hay varias cosas que debes vigilar, así que es importante manejar bien tu tiempo. La forma más fácil de poder supervisar a tu equipo y revisar todo es dividiendo tu tiempo. Idealmente, debería dividirse así:
+
+El 70% de tu tiempo debe dedicarse a las operaciones del día a día. Esto incluye trabajar en todas las estaciones y tareas.
+
+- Estación de Ensaladas y Grain Bowls
+- Estación de Sándwiches y Wraps
+- Estación de Jugos y Smoothies
+- Cafés
+- Drive Through
+- Caja Registradora
+- Prep
+- Platos
+- Manejo de Inventario
+
+El 10% de tu tiempo debe dedicarse a papeleo, y el otro 20% debe dedicarse a mercadeo.
+
+El tiempo trabajando con tus equipos te ayudará a ver de primera mano quién necesita ayuda en qué áreas.
+
+Mercadeo
+
+Algo que ha ayudado a cada una de nuestras ubicaciones de Rachel's Kitchen es el mercadeo en persona. El mercadeo es una excelente forma de atraer más negocio. Algo tan simple como ir a una oficina u otro negocio cercano, presentarte, ofrecer muestras y tener una breve conversación podría traer más personas a tu tienda. ¡En ocasiones esto incluso crea nuevos clientes habituales!
+
+El mercadeo no solo ayuda a las ventas regulares, también brinda la oportunidad de encontrar nuevos clientes de catering. Acércate a las personas en tu área, date a conocer y ayuda a que tu tienda se convierta en un referente en tu comunidad.
+
+Slack
+
+Slack es la aplicación que usa corporativo (RDR) para la comunicación continua con todas las ubicaciones. Recibirás mensajes sobre especiales de temporada, promociones para huéspedes, reseñas de la tienda en línea y más. Estos mensajes son específicos de cada ubicación y requieren tu atención e involucramiento.
+
+Formularios
+
+A continuación, los formularios disponibles para ti en la Biblioteca de Kiwi
+
+- Formulario de Advertencia al Empleado
+Un formulario de amonestación para llevar registro de advertencias y consecuencias
+- Formulario de Verificación de Referencias
+Un formulario para enviar al empleador anterior de un solicitante
+- Evaluación de Desempeño del Empleado
+Para evaluar a fondo el desempeño laboral y conocimiento de un miembro del equipo
+
+- Reporte de Terminación
+Para llevar registro de las terminaciones
+
+Correcciones
+Qué hacer si:
+
+El Congelador Deja de Funcionar
+Mantén la puerta cerrada tanto como sea posible. Coloca bolsas de hielo adentro y, si es posible, mantén cantidades más pequeñas de moras y yogur adentro. Contacta de inmediato a alguien para repararlo.
+
+Los Menús Digitales Dejan de Funcionar
+
+- Intenta reconectarte al WIFI.
+
+- Si esa no es una opción, el siguiente paso es desconectar la caja JBC, ubicada debajo o detrás de la pantalla. Espera 60 segundos y vuelve a conectarla.
+
+- Cambia el cable de corriente por uno de una pantalla que funcione. Si funciona, necesitas reemplazar el cable de corriente.
+
+- Cambia el cable HDMI por uno de una pantalla que funcione. Si funciona, necesitas reemplazar el cable HDMI.
+
+- Si nada de lo anterior funciona después de probarlo todo, por favor contacta a corporativo.
+
+La Estación de Smoothies Deja de Funcionar
+Si la estación de smoothies ya no puede mantener los alimentos a 41 grados o menos, reduce todo a la mitad: la mitad de las bolsas y contenedores llenos hasta la mitad. Coloca hielo donde haya espacio disponible y trata de mantener la puerta y la cubierta superior cerradas tanto como sea posible. Contacta de inmediato a alguien para repararlo.`,
       questions: [
         {
           text: "¿Por debajo de qué porcentaje se debe mantener la mano de obra?",
@@ -1384,29 +2040,79 @@ async function main() {
     "EZ Cater Guide",
     "General Manager",
     {
-      readingContent: `EZ Cater is a 3rd party platform used to place and manage catering orders. It can be used to accept orders, and view and update ongoing deliveries for our guests. To manage these orders, go to ezmanage.ezcater.com or download the EZManage app. Once signed in, you'll be able to view and manage your location's caterings.
+      readingContent: `What is EZ Cater?
 
-When an order is requested from your store you'll receive a text, push notification, or email. Orders accepted within 15 minutes of being received help boost your store in the search rankings, allowing more potential guests to see your store. Once accepted, you'll be able to assign a driver for the delivery and create a PDF of the order for your team.
+EZ Cater is a 3rd party platform used to place and manage catering orders.
+EZ Cater can be used to Accept Orders, View and Update Ongoing Deliveries for our Guests.
 
-Review Your Order: it's best to keep the order open when entering it into the POS to avoid any errors. Once you've entered the order into your POS, compare it to ensure items, item count, and any extra notes are all accurate.
+To manage these orders, you must go to ezmanage.ezcater,com or download the EZManage app.
 
-Always make sure to apply the EZ Cater Discount to the entire order, not by item. Remember to add the corresponding delivery fee to the order as well.
+Once signed in you'll be able to view and manage your locations caterings.
 
-Step 1: Select Service Charge under the Actions Panel.
+Receiving & Accepting Orders
 
-Step 2: Add the appropriate Delivery Fee.
+When an order is requested from your store you'll receive a Text, Push Notification or Email.
 
-After following the previous steps — confirming the order is correct and adding all necessary discounts and fees — select "EZ Cater Payment" on the Payment Screen.
+Orders that are accepted within 15 minutes of being received help boost your store in the search rankings, allowing more potential guests to see your store.
 
-After EZ Cater Payment is selected, the screen will show a tip prompt. If a tip was added to the EZ Cater order, this is where you can add it.
+Once accepted you'll be able to assign a driver for the delivery and create a PDF fo the order for your team.
 
-Enter the tip amount on the Customer Facing screen.
+Entering Orders
 
-You can assign your own in-house drivers to EZ Cater orders in several ways. All assignments should be made before the driver leaves the store so tracking and customer updates work correctly.
+Review Your Order
+It's best to keep the order open when entering into the POS to avoid any errors.
 
-Drivers can view and accept orders through a text link, scanning the QR Code on the order sheet, or logging in on the Driver app. From there, drivers assigned must provide delivery updates — Start Delivery, Delivery Complete. These updates affect your location's EZ Cater Stats.
+Once you've entered the order into your POS, compare to ensure items, item count and any extra notes are all accurate.
 
-EZ Cater tracks operational metrics for every location on a rolling 90-day basis, showing how reliably you're serving EZ Cater customers compared to EZ Cater standards. Stores that meet the standards become Reliability Rockstars, which elevates search ranking — guests are more likely to click, order, and reorder from locations they see as highly dependable. These stats are reviewed in your Operations Review with the RDR team. Delivery Updates (made by the driver at the start and end of a delivery) affect both the On Time Delivery stat and the Delivery Tracking stat. On Time Acceptance measures the percentage of orders accepted within a certain window during your operating hours — orders placed more than 24 hours in advance have a 4-hour acceptance window, while orders placed less than 24 hours in advance have a 30-minute acceptance window.`,
+Discounts & Fees
+
+Always make sure to apply the EZ Cater Discount to the entire order, not by item
+
+Remember to add the corresponding Delivery Fee to the order as well
+
+Step 1: Select Service Charge under the Actions Panel
+
+Step 2: Add the appropriate Delivery Fee
+
+Charging & Tips
+
+After following the previous steps; confirming the order is correct and adding all necessary discounts and fees, select "EZ Cater Payment" on the Payment Screen
+
+After EZ Cater Payment is selected, the screen will show a tip prompt.
+If a tip was added to the EZ Cater order, this is where you can add it
+
+Enter the tip amount on the Customer Facing screen
+
+Assigning a Driver
+
+You can assign your own in-house drivers to EZ Cater orders in several ways. All assignments should be made before the driver leaves the store so tracking and customer updates work correctly
+
+Drivers can view and accept orders through a text link, scanning the QR Code on the order sheet, or logging in on the Driver app
+
+From there, drivers assigned must provide delivery updates
+Start Delivery
+Delivery Complete
+
+These updates affect your location's EZ Cater Stats
+
+EZ Cater Stats
+
+EZ Cater tracks certain Operational Metrics for every location. These metrics are calculated on a rolling 90 day basis and give you a current view of how reliably you’re serving EZ Cater customers and how you compare to EZ Cater standards.
+
+Stores who meet the metric standards become Reliability Rockstars.
+
+Reliability Rockstar status elevates your search ranking, helping you to land higher in search results. Customers are more likely to click, order, and reorder from locations they see as highly dependable.
+
+There stats will be reviewed in your Operations Review with the RDR Team
+
+Delivery Updates
+Delivery Updates are made by the driver at the start and end of a delivery. A driver's updates affect both the On Time Delivery stat and the Delivery Tracking stat.
+
+On Time Acceptance
+On Time Acceptance is the percentage of orders accepted within a certain window of time. This metric is measured only during your operating hours. If an order is placed after hours, the acceptance window will begin when you open the next day.
+
+- Orders placed more than 24 hours in advance: 4 hour acceptance window
+- Orders placed less than 24 hours in advance: 30 minute acceptance window`,
       questions: [
         {
           text: "What's EZ Cater?",
@@ -1481,29 +2187,79 @@ EZ Cater tracks operational metrics for every location on a rolling 90-day basis
       ],
     },
     {
-      readingContent: `EZ Cater es una plataforma de terceros usada para colocar y manejar pedidos de catering. Puede usarse para aceptar pedidos, y ver y actualizar entregas en curso para los huéspedes. Para manejar estos pedidos, ve a ezmanage.ezcater.com o descarga la aplicación EZManage. Una vez que inicies sesión, podrás ver y manejar los catering de tu ubicación.
+      readingContent: `¿Qué es EZ Cater?
 
-Cuando se solicita un pedido desde tu tienda, recibirás un texto, notificación push, o correo electrónico. Los pedidos aceptados dentro de 15 minutos de ser recibidos ayudan a mejorar la posición de tu tienda en los resultados de búsqueda, permitiendo que más huéspedes potenciales vean tu tienda. Una vez aceptado, podrás asignar un conductor para la entrega y crear un PDF del pedido para tu equipo.
+EZ Cater es una plataforma de terceros usada para colocar y manejar pedidos de catering.
+EZ Cater se puede usar para Aceptar Pedidos, Ver y Actualizar las Entregas en Curso de nuestros Huéspedes.
 
-Revisa Tu Pedido: es mejor mantener el pedido abierto al ingresarlo en el POS para evitar errores. Una vez que hayas ingresado el pedido en tu POS, compáralo para asegurarte de que los artículos, la cantidad de artículos, y cualquier nota adicional sean precisos.
+Para manejar estos pedidos, debes ir a ezmanage.ezcater.com o descargar la aplicación EZManage.
 
-Siempre asegúrate de aplicar el Descuento de EZ Cater a todo el pedido, no por artículo. Recuerda agregar el cargo de entrega correspondiente al pedido también.
+Una vez que inicies sesión, podrás ver y manejar los catering de tu ubicación.
 
-Paso 1: Selecciona Service Charge bajo el Panel de Acciones.
+Recibir y Aceptar Pedidos
 
-Paso 2: Agrega el Cargo de Entrega apropiado.
+Cuando se solicita un pedido desde tu tienda, recibirás un Texto, Notificación Push o Correo Electrónico.
 
-Después de seguir los pasos anteriores — confirmando que el pedido es correcto y agregando todos los descuentos y cargos necesarios — selecciona "EZ Cater Payment" en la Pantalla de Pago.
+Los pedidos aceptados dentro de 15 minutos de ser recibidos ayudan a mejorar la posición de tu tienda en los resultados de búsqueda, permitiendo que más huéspedes potenciales vean tu tienda.
 
-Después de seleccionar EZ Cater Payment, la pantalla mostrará una solicitud de propina. Si se agregó una propina al pedido de EZ Cater, aquí es donde puedes agregarla.
+Una vez aceptado, podrás asignar un conductor para la entrega y crear un PDF del pedido para tu equipo.
 
-Ingresa el monto de la propina en la pantalla orientada al cliente.
+Ingresar Pedidos
 
-Puedes asignar a tus propios conductores internos a los pedidos de EZ Cater de varias maneras. Todas las asignaciones deben hacerse antes de que el conductor salga de la tienda para que el rastreo y las actualizaciones al cliente funcionen correctamente.
+Revisa Tu Pedido
+Es mejor mantener el pedido abierto al ingresarlo en el POS para evitar errores.
 
-Los conductores pueden ver y aceptar pedidos a través de un enlace de texto, escaneando el Código QR en la hoja del pedido, o iniciando sesión en la aplicación Driver. A partir de ahí, los conductores asignados deben proporcionar actualizaciones de entrega — Start Delivery, Delivery Complete. Estas actualizaciones afectan las Estadísticas de EZ Cater de tu ubicación.
+Una vez que hayas ingresado el pedido en tu POS, compáralo para asegurarte de que los artículos, la cantidad de artículos y cualquier nota adicional sean precisos.
 
-EZ Cater rastrea métricas operativas para cada ubicación en una base continua de 90 días, mostrando qué tan confiablemente estás sirviendo a los clientes de EZ Cater comparado con los estándares de EZ Cater. Las tiendas que cumplen con los estándares se convierten en Reliability Rockstars, lo cual eleva la posición en búsquedas — los huéspedes tienen más probabilidades de hacer clic, pedir, y volver a pedir de ubicaciones que ven como altamente confiables. Estas estadísticas se revisan en tu Revisión de Operaciones con el equipo de RDR. Las Actualizaciones de Entrega (hechas por el conductor al inicio y fin de una entrega) afectan tanto la estadística de Entrega a Tiempo como la de Rastreo de Entrega. La Aceptación a Tiempo mide el porcentaje de pedidos aceptados dentro de una ventana de tiempo durante tu horario de operación — los pedidos colocados con más de 24 horas de anticipación tienen una ventana de aceptación de 4 horas, mientras que los pedidos colocados con menos de 24 horas de anticipación tienen una ventana de aceptación de 30 minutos.`,
+Descuentos y Cargos
+
+Siempre asegúrate de aplicar el Descuento de EZ Cater a todo el pedido, no por artículo
+
+Recuerda agregar el Cargo de Entrega correspondiente al pedido también
+
+Paso 1: Selecciona Service Charge bajo el Panel de Acciones
+
+Paso 2: Agrega el Cargo de Entrega apropiado
+
+Cobros y Propinas
+
+Después de seguir los pasos anteriores; confirmando que el pedido es correcto y agregando todos los descuentos y cargos necesarios, selecciona "EZ Cater Payment" en la Pantalla de Pago
+
+Después de seleccionar EZ Cater Payment, la pantalla mostrará una solicitud de propina.
+Si se agregó una propina al pedido de EZ Cater, aquí es donde puedes agregarla
+
+Ingresa el monto de la propina en la pantalla orientada al cliente
+
+Asignar un Conductor
+
+Puedes asignar a tus propios conductores internos a los pedidos de EZ Cater de varias maneras. Todas las asignaciones deben hacerse antes de que el conductor salga de la tienda para que el rastreo y las actualizaciones al cliente funcionen correctamente
+
+Los conductores pueden ver y aceptar pedidos a través de un enlace de texto, escaneando el Código QR en la hoja del pedido, o iniciando sesión en la aplicación Driver
+
+A partir de ahí, los conductores asignados deben proporcionar actualizaciones de entrega
+Start Delivery
+Delivery Complete
+
+Estas actualizaciones afectan las Estadísticas de EZ Cater de tu ubicación
+
+Estadísticas de EZ Cater
+
+EZ Cater rastrea ciertas métricas operativas para cada ubicación. Estas métricas se calculan sobre una base continua de 90 días y te dan una vista actual de qué tan confiablemente estás sirviendo a los clientes de EZ Cater y cómo te comparas con los estándares de EZ Cater.
+
+Las tiendas que cumplen con los estándares de las métricas se convierten en Reliability Rockstars.
+
+El estatus de Reliability Rockstar eleva tu posición en búsquedas, ayudándote a aparecer más arriba en los resultados. Es más probable que los clientes hagan clic, pidan y vuelvan a pedir de ubicaciones que ven como altamente confiables.
+
+Estas estadísticas se revisarán en tu Revisión de Operaciones con el equipo de RDR
+
+Actualizaciones de Entrega
+Las Actualizaciones de Entrega las hace el conductor al inicio y fin de una entrega. Las actualizaciones de un conductor afectan tanto la estadística de Entrega a Tiempo como la de Rastreo de Entrega.
+
+Aceptación a Tiempo
+La Aceptación a Tiempo es el porcentaje de pedidos aceptados dentro de una ventana de tiempo determinada. Esta métrica se mide únicamente durante tu horario de operación. Si un pedido se coloca fuera de horario, la ventana de aceptación comenzará cuando abras al día siguiente.
+
+- Pedidos colocados con más de 24 horas de anticipación: ventana de aceptación de 4 horas
+- Pedidos colocados con menos de 24 horas de anticipación: ventana de aceptación de 30 minutos`,
       questions: [
         {
           text: "¿Qué es EZ Cater?",
