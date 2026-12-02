@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState, useTransition } from "react";
+import { useEffect, useMemo, useState, useTransition } from "react";
 import { submitQuiz, type SubmitResult } from "./actions";
 
 type Question = {
@@ -44,8 +44,15 @@ function buildPages(
   return pages;
 }
 
+function pageText(page: ContentPage): string {
+  if (page.kind === "intro") return page.paragraphs.join(". ");
+  if (page.kind === "image") return page.image.caption ?? "";
+  return "";
+}
+
 export function QuizPlayer({
   moduleId,
+  language,
   readingContent,
   images,
   videos,
@@ -53,6 +60,7 @@ export function QuizPlayer({
   passedAlready,
 }: {
   moduleId: string;
+  language: "EN" | "ES";
   readingContent: string | null;
   images: Slide[];
   videos: Video[];
@@ -89,6 +97,10 @@ export function QuizPlayer({
       {!onQuiz && pages.length > 0 && (
         <>
           <PageView page={pages[pageIndex]} />
+          <ReadAloudButton
+            text={pageText(pages[pageIndex])}
+            lang={language === "ES" ? "es-ES" : "en-US"}
+          />
           <div className="flex items-center justify-between pt-2">
             <button
               type="button"
@@ -265,5 +277,51 @@ function PageView({ page }: { page: ContentPage }) {
         </a>
       )}
     </div>
+  );
+}
+
+function ReadAloudButton({ text, lang }: { text: string; lang: string }) {
+  const [supported, setSupported] = useState(false);
+  const [speaking, setSpeaking] = useState(false);
+
+  useEffect(() => {
+    setSupported(typeof window !== "undefined" && "speechSynthesis" in window);
+  }, []);
+
+  useEffect(() => {
+    window.speechSynthesis?.cancel();
+    setSpeaking(false);
+  }, [text]);
+
+  useEffect(() => {
+    return () => {
+      window.speechSynthesis?.cancel();
+    };
+  }, []);
+
+  if (!supported || !text) return null;
+
+  function toggle() {
+    if (speaking) {
+      window.speechSynthesis.cancel();
+      setSpeaking(false);
+      return;
+    }
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = lang;
+    utterance.onend = () => setSpeaking(false);
+    utterance.onerror = () => setSpeaking(false);
+    window.speechSynthesis.speak(utterance);
+    setSpeaking(true);
+  }
+
+  return (
+    <button
+      type="button"
+      onClick={toggle}
+      className="self-start rounded-lg border border-gray-300 px-3 py-1.5 text-sm font-medium text-gray-700"
+    >
+      {speaking ? "⏸ Stop" : "🔊 Listen"}
+    </button>
   );
 }
