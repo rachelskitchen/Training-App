@@ -1,16 +1,19 @@
 import { prisma } from "@/lib/prisma";
+import { getCurrentDailyExercise } from "@/lib/dailyExercise";
 
 export default async function ResultsPage() {
-  const [employees, modules] = await Promise.all([
+  const [employees, modules, dailyExercise] = await Promise.all([
     prisma.employee.findMany({
       where: { role: "EMPLOYEE" },
       include: {
         restaurant: true,
         attempts: true,
+        dailyExerciseCompletions: true,
       },
       orderBy: { name: "asc" },
     }),
     prisma.trainingModule.findMany({ orderBy: { createdAt: "asc" } }),
+    getCurrentDailyExercise(),
   ]);
 
   function statusFor(employeeId: string, moduleId: string, attempts: { employeeId: string; moduleId: string; passed: boolean }[]) {
@@ -19,6 +22,15 @@ export default async function ResultsPage() {
     );
     if (relevant.length === 0) return "Not started";
     return relevant.some((a) => a.passed) ? "Passed" : "Retake needed";
+  }
+
+  function dailyStatusFor(
+    completions: { dailyExerciseId: string }[]
+  ) {
+    if (!dailyExercise) return "Not scheduled";
+    return completions.some((c) => c.dailyExerciseId === dailyExercise.id)
+      ? "Done"
+      : "Not done";
   }
 
   return (
@@ -33,6 +45,7 @@ export default async function ResultsPage() {
                 {m.title}
               </th>
             ))}
+            <th className="px-3 py-2">Daily Exercise</th>
           </tr>
         </thead>
         <tbody>
@@ -58,11 +71,29 @@ export default async function ResultsPage() {
                   </td>
                 );
               })}
+              <td className="px-3 py-2">
+                {(() => {
+                  const status = dailyStatusFor(e.dailyExerciseCompletions);
+                  return (
+                    <span
+                      className={`rounded-full px-2 py-1 text-xs font-semibold ${
+                        status === "Done"
+                          ? "bg-green-100 text-green-700"
+                          : status === "Not done"
+                            ? "bg-yellow-100 text-yellow-700"
+                            : "bg-gray-100 text-gray-600"
+                      }`}
+                    >
+                      {status}
+                    </span>
+                  );
+                })()}
+              </td>
             </tr>
           ))}
           {employees.length === 0 && (
             <tr>
-              <td className="px-3 py-4 text-sm text-gray-500" colSpan={2 + modules.length}>
+              <td className="px-3 py-4 text-sm text-gray-500" colSpan={3 + modules.length}>
                 No employees yet.
               </td>
             </tr>

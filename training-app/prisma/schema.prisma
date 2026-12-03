@@ -21,15 +21,16 @@ model Restaurant {
 }
 
 model Employee {
-  id           String     @id @default(cuid())
-  name         String
-  email        String     @unique
-  pinHash      String
-  role         Role       @default(EMPLOYEE)
-  restaurant   Restaurant @relation(fields: [restaurantId], references: [id])
-  restaurantId String
-  attempts     Attempt[]
-  createdAt    DateTime   @default(now())
+  id                       String                    @id @default(cuid())
+  name                     String
+  email                    String                    @unique
+  pinHash                  String
+  role                     Role                      @default(EMPLOYEE)
+  restaurant               Restaurant                @relation(fields: [restaurantId], references: [id])
+  restaurantId             String
+  attempts                 Attempt[]
+  dailyExerciseCompletions DailyExerciseCompletion[]
+  createdAt                DateTime                  @default(now())
 }
 
 model TrainingModule {
@@ -99,4 +100,26 @@ model Attempt {
   passed     Boolean
   answers    String // JSON-encoded array of chosen indices
   createdAt  DateTime       @default(now())
+}
+
+model DailyExercise {
+  id          String                    @id @default(cuid())
+  date        DateTime                  @unique
+  titleEn     String
+  titleEs     String
+  bodyEn      String
+  bodyEs      String
+  createdAt   DateTime                  @default(now())
+  completions DailyExerciseCompletion[]
+}
+
+model DailyExerciseCompletion {
+  id              String        @id @default(cuid())
+  employee        Employee      @relation(fields: [employeeId], references: [id])
+  employeeId      String
+  dailyExercise   DailyExercise @relation(fields: [dailyExerciseId], references: [id], onDelete: Cascade)
+  dailyExerciseId String
+  completedAt     DateTime      @default(now())
+
+  @@unique([employeeId, dailyExerciseId])
 }

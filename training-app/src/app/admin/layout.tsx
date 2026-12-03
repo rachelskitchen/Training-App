@@ -32,6 +32,7 @@ export default async function AdminLayout({
       <nav className="flex gap-4 border-b border-gray-200 px-4 py-2 text-sm font-medium">
         <a href="/admin/employees">Employees</a>
         <a href="/admin/modules">Training content</a>
+        <a href="/admin/daily">Daily exercise</a>
         <a href="/admin/results">Results</a>
       </nav>
 

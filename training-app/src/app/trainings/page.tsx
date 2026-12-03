@@ -25,7 +25,12 @@ export default async function TrainingsPage() {
 
   return (
     <main className="mx-auto min-h-dvh max-w-sm">
-      <TopBar title="Your Trainings" language={language} name={employee.name} />
+      <TopBar
+        title="Your Trainings"
+        language={language}
+        name={employee.name}
+        backHref="/home"
+      />
 
       <div className="flex flex-col gap-5 p-4">
         {[...grouped.entries()].map(([category, items]) => (

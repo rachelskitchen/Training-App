@@ -8,5 +8,5 @@ export default async function Home() {
     redirect("/login");
   }
 
-  redirect(session.role === "ADMIN" ? "/admin" : "/trainings");
+  redirect(session.role === "ADMIN" ? "/admin" : "/home");
 }

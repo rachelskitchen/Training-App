@@ -29,7 +29,7 @@ export async function requireEmployee() {
 export async function requireAdmin() {
   const employee = await requireEmployee();
   if (employee.role !== "ADMIN") {
-    redirect("/trainings");
+    redirect("/home");
   }
   return employee;
 }

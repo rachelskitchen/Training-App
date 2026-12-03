@@ -30,7 +30,7 @@ export async function login(
   session.role = employee.role;
   await session.save();
 
-  redirect(employee.role === "ADMIN" ? "/admin" : "/trainings");
+  redirect(employee.role === "ADMIN" ? "/admin" : "/home");
 }
 
 export async function logout() {
