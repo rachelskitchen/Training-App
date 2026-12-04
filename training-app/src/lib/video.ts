@@ -1,4 +1,14 @@
-export function toEmbedUrl(url: string): string | null {
+export function toEmbedUrl(input: string): string | null {
+  // People often paste a whole "share" message (title + link on another
+  // line, or extra wording around it), not a bare URL — pull the link out
+  // of whatever was pasted instead of requiring it to be the only thing there.
+  const trimmed = input.trim();
+  const match = trimmed.match(/https?:\/\/\S+/);
+  let url = match ? match[0] : trimmed;
+  if (!/^https?:\/\//i.test(url)) {
+    url = `https://${url}`;
+  }
+
   try {
     const u = new URL(url);
 
