@@ -45,11 +45,19 @@ export function DailyExerciseForm() {
         />
       </label>
       <label className="flex flex-col gap-1 text-sm">
-        Body (English)
+        Video link (English)
+        <input
+          name="videoUrlEn"
+          required
+          placeholder="https://youtu.be/..."
+          className="rounded-lg border border-gray-300 px-3 py-2"
+        />
+      </label>
+      <label className="flex flex-col gap-1 text-sm">
+        Notes (English) — optional
         <textarea
           name="bodyEn"
-          required
-          rows={4}
+          rows={3}
           className="rounded-lg border border-gray-300 px-3 py-2"
         />
       </label>
@@ -63,11 +71,19 @@ export function DailyExerciseForm() {
         />
       </label>
       <label className="flex flex-col gap-1 text-sm">
-        Contenido (Español)
+        Enlace de video (Español)
+        <input
+          name="videoUrlEs"
+          required
+          placeholder="https://youtu.be/..."
+          className="rounded-lg border border-gray-300 px-3 py-2"
+        />
+      </label>
+      <label className="flex flex-col gap-1 text-sm">
+        Notas (Español) — opcional
         <textarea
           name="bodyEs"
-          required
-          rows={4}
+          rows={3}
           className="rounded-lg border border-gray-300 px-3 py-2"
         />
       </label>

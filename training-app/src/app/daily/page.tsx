@@ -3,6 +3,7 @@ import { getSession } from "@/lib/session";
 import { prisma } from "@/lib/prisma";
 import { TopBar } from "@/components/TopBar";
 import { getCurrentDailyExercise } from "@/lib/dailyExercise";
+import { toEmbedUrl } from "@/lib/video";
 import { markDailyExerciseDone } from "./actions";
 
 const copy = {
@@ -60,9 +61,28 @@ export default async function DailyExercisePage() {
             <h2 className="text-lg font-semibold">
               {language === "EN" ? exercise.titleEn : exercise.titleEs}
             </h2>
-            <p className="whitespace-pre-wrap text-sm text-gray-700">
-              {language === "EN" ? exercise.bodyEn : exercise.bodyEs}
-            </p>
+
+            {(() => {
+              const videoUrl =
+                language === "EN" ? exercise.videoUrlEn : exercise.videoUrlEs;
+              const embedUrl = toEmbedUrl(videoUrl);
+              return embedUrl ? (
+                <div className="aspect-video w-full overflow-hidden rounded-xl bg-black">
+                  <iframe
+                    src={embedUrl}
+                    className="h-full w-full"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowFullScreen
+                  />
+                </div>
+              ) : null;
+            })()}
+
+            {(language === "EN" ? exercise.bodyEn : exercise.bodyEs) && (
+              <p className="whitespace-pre-wrap text-sm text-gray-700">
+                {language === "EN" ? exercise.bodyEn : exercise.bodyEs}
+              </p>
+            )}
 
             {completion ? (
               <span className="self-start rounded-full bg-green-100 px-3 py-1 text-xs font-semibold text-green-700">
