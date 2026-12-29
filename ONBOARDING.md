@@ -65,7 +65,7 @@ the Vercel project in step 4.
 
 ## 7. Git workflow
 
-Push straight to `master`, same as it's been so far — no PR/review step for
+Push straight to `main`, same as it's been so far — no PR/review step for
 now. Just loop Kent in on what you're working on so you don't both touch the
 same files at the same time.
 
