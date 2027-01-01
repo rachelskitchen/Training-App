@@ -2,6 +2,7 @@ export default function AdminHome() {
   const links = [
     { href: "/admin/employees", label: "Add or view employees" },
     { href: "/admin/modules", label: "Add a training module" },
+    { href: "/admin/daily-question", label: "Schedule the question of the day" },
     { href: "/admin/results", label: "See who's completed what" },
   ];
 

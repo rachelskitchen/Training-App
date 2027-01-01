@@ -1,5 +1,6 @@
 import { prisma } from "@/lib/prisma";
 import { getCurrentDailyExercise } from "@/lib/dailyExercise";
+import { getStreaks } from "@/lib/dailyQuestion";
 
 export default async function ResultsPage() {
   const [employees, modules, dailyExercise] = await Promise.all([
@@ -15,6 +16,7 @@ export default async function ResultsPage() {
     prisma.trainingModule.findMany({ orderBy: { createdAt: "asc" } }),
     getCurrentDailyExercise(),
   ]);
+  const streaks = await getStreaks(employees.map((e) => e.id));
 
   function statusFor(employeeId: string, moduleId: string, attempts: { employeeId: string; moduleId: string; passed: boolean }[]) {
     const relevant = attempts.filter(
@@ -46,6 +48,7 @@ export default async function ResultsPage() {
               </th>
             ))}
             <th className="px-3 py-2">Daily Exercise</th>
+            <th className="px-3 py-2 whitespace-nowrap">Daily streak</th>
           </tr>
         </thead>
         <tbody>
@@ -89,11 +92,17 @@ export default async function ResultsPage() {
                   );
                 })()}
               </td>
+              <td className="px-3 py-2 whitespace-nowrap">
+                🔥 {streaks.get(e.id)?.current ?? 0}
+                <span className="ml-1 text-xs text-gray-500">
+                  (best {streaks.get(e.id)?.best ?? 0})
+                </span>
+              </td>
             </tr>
           ))}
           {employees.length === 0 && (
             <tr>
-              <td className="px-3 py-4 text-sm text-gray-500" colSpan={3 + modules.length}>
+              <td className="px-3 py-4 text-sm text-gray-500" colSpan={4 + modules.length}>
                 No employees yet.
               </td>
             </tr>

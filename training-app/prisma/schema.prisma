@@ -30,6 +30,7 @@ model Employee {
   restaurantId             String
   attempts                 Attempt[]
   dailyExerciseCompletions DailyExerciseCompletion[]
+  dailyAnswers             DailyAnswer[]
   createdAt                DateTime                  @default(now())
 }
 
@@ -124,4 +125,41 @@ model DailyExerciseCompletion {
   completedAt     DateTime      @default(now())
 
   @@unique([employeeId, dailyExerciseId])
+}
+
+// One "question of the day", written by head office in both languages.
+// `date` is a calendar day ("YYYY-MM-DD") in the restaurants' time zone, so
+// "today" means the same thing for everyone regardless of server location.
+model DailyQuestion {
+  id             String        @id @default(cuid())
+  date           String        @unique
+  textEn         String
+  choicesEn      String // JSON-encoded array of choice strings
+  correctIndexEn Int
+  textEs         String
+  choicesEs      String // JSON-encoded array of choice strings
+  correctIndexEs Int
+  createdAt      DateTime      @default(now())
+  answers        DailyAnswer[]
+}
+
+// One row per employee per daily question: each employee gets a single answer
+// per day. A correct answer extends their streak; a wrong one resets it.
+model DailyAnswer {
+  id             String        @id @default(cuid())
+  employee       Employee      @relation(fields: [employeeId], references: [id], onDelete: Cascade)
+  employeeId     String
+  question       DailyQuestion @relation(fields: [questionId], references: [id], onDelete: Cascade)
+  questionId     String
+  date           String // copy of the question's date, for streak lookups
+  tries          Int           @default(0)
+  correct        Boolean       @default(false)
+  completedAt    DateTime?
+  // What they picked, so a wrong answer can be shown again later. The choices
+  // can be in a different order per language. Empty for older answers.
+  chosenIndex    Int?
+  chosenLanguage Language?
+
+  @@unique([employeeId, questionId])
+  @@index([employeeId, date])
 }

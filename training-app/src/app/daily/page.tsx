@@ -2,6 +2,7 @@ import { requireEmployee } from "@/lib/auth";
 import { getSession } from "@/lib/session";
 import { prisma } from "@/lib/prisma";
 import { TopBar } from "@/components/TopBar";
+import { DailyStreakCard, StreakLeaderboard } from "@/components/DailyStreakCard";
 import { getCurrentDailyExercise } from "@/lib/dailyExercise";
 import { toEmbedUrl } from "@/lib/video";
 import { markDailyExerciseDone } from "./actions";
@@ -50,6 +51,13 @@ export default async function DailyExercisePage() {
       />
 
       <div className="flex flex-col gap-4 p-4">
+        <DailyStreakCard employeeId={employee.id} language={language} />
+        <StreakLeaderboard
+          employeeId={employee.id}
+          restaurantId={employee.restaurantId}
+          language={language}
+        />
+
         {!exercise && (
           <p className="px-2 py-6 text-center text-sm text-gray-500">
             {t.empty}

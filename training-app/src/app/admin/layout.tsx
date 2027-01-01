@@ -33,6 +33,7 @@ export default async function AdminLayout({
         <a href="/admin/employees">Employees</a>
         <a href="/admin/modules">Training content</a>
         <a href="/admin/daily">Daily exercise</a>
+        <a href="/admin/daily-question">Daily question</a>
         <a href="/admin/results">Results</a>
       </nav>
 
